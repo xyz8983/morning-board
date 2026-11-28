@@ -1,13 +1,66 @@
 {
-  "generatedAt": "2026-11-28T01:46:39.558Z",
+  "generatedAt": "2026-11-28T20:45:11.890Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6.4,
-    "condition": "Light drizzle",
-    "code": 51,
-    "highC": 13.9,
-    "lowC": 5.4,
-    "rainChance": 48
+    "tempC": 9.2,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 10.3,
+    "lowC": 4.7,
+    "rainChance": 1
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Gaza Conflict",
+          "Humanitarian"
+        ],
+        "summary": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff, raising humanitarian concerns."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Bank Failure",
+          "Economy"
+        ],
+        "summary": "United Fidelity Bank's seizure marks the largest US bank failure this year, impacting financial stability."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Earthquake",
+          "California"
+        ],
+        "summary": "A magnitude 5 earthquake struck the Los Angeles area, causing minor damage and public concern."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Smartphones",
+          "Pricing"
+        ],
+        "summary": "The new Pixel 11 Pro offers flagship features at a significantly lower price point, shifting market trends."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Box Office",
+          "Film"
+        ],
+        "summary": "'Hunger Games: Sunrise on the Reaping' remains the top film at the box office, showing strong audience interest."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football",
+          "Rivalry"
+        ],
+        "summary": "The highly anticipated Michigan versus Ohio State football game is underway, captivating college sports fans."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -43,8 +96,8 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3606.4868,
-        "changePct": 3.7276276534697055
+        "price": 3606.487,
+        "changePct": 3.7276811394123457
       },
       {
         "region": "Asia",
@@ -58,40 +111,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22694.77,
-        "changePct": 3.317718291905675
+        "changePct": 2.1049719034143264
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
+        "joke": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+        "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "actions-speak-louder-than-words",
-    "title": "Actions Speak Louder Than Words",
-    "glossZh": "“行动胜于言辞”。",
-    "interpretationEn": "This phrase originates from 16th-century England, and it means that actions are a more powerful demonstration of one’s intentions and feelings than words. It reminds people not to rely solely on what others say but to look at what they do to truly understand their intentions.",
-    "interpretationZh": "这个短语起源于 16 世纪的英国，意指实际行动比言辞更能表达一个人的真实意图和感受。它提醒人们不要仅仅依赖言辞，而是要通过实际行动来证明自己。",
+    "id": "mans-best-friend",
+    "title": "Man’s best friend",
+    "glossZh": "“人类最好的朋友”。通常用来指狗，因为狗以其忠诚和友好被认为是人类最亲密的动物伙伴。",
+    "interpretationEn": "This phrase can be traced back to the 19th century. It was first used in a court case in the United States, where a Tennessee lawyer declared that the dog was “man’s best friend” in his defense. Since then, the phrase has become popular and is commonly used to describe the selfless companionship and loyalty of dogs to humans.",
+    "interpretationZh": "这个短语可以追溯到 19 世纪。“人的最好朋友” 最早是在美国的法庭案件中使用的，当时一位田纳西州律师在辩护时宣称狗是 “人类最忠诚的朋友”。从那以后，这个短语就流行开来，普遍用于描述狗对人类的无私陪伴和忠诚。",
     "examples": [
       {
-        "en": "He keeps promising to help, but <em>actions speak louder than words</em>; so far, he hasn’t done anything.",
-        "zh": "他说了很多次要帮忙，但行动胜于言辞，到目前为止他什么都没做。"
+        "en": "Dogs are often called <em>man’s best friend</em> because they are so loyal.",
+        "zh": "狗通常被称为人类最好的朋友，因为它们非常忠诚。"
       },
       {
-        "en": "She says she loves him, but since <em>actions speak louder than words</em>, she’s planning a surprise for him this weekend.",
-        "zh": "她说她爱他，但因为行动胜于言辞，她正在计划这个周末给他一个惊喜。"
+        "en": "It’s no wonder that <em>man’s best friend</em> is featured in so many movies and books.",
+        "zh": "难怪人类最好的朋友被描绘在那么多的电影和书籍中。"
       },
       {
-        "en": "In politics, <em>actions speak louder than words</em>; politicians need to show their commitment through their deeds.",
-        "zh": "在政治中，行动胜于言辞：政治家需要通过他们的作为来展示他们的承诺。"
+        "en": "Having a dog as <em>man’s best friend</em> can really brighten up your life.",
+        "zh": "拥有一只狗作为人类最好的朋友真的能让你的生活更加光明。"
       }
     ]
   },
@@ -99,25 +152,40 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Sophie Magdalene of Brandenburg-Kulmbach",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dronning-Sophie-Magdalene.jpg/330px-Dronning-Sophie-Magdalene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Queen of Denmark and Norway from 1730 to 1746",
-        "extract": "Sophie Magdalene of Brandenburg-Kulmbach was Queen of Denmark and Norway by marriage to King Christian VI of Denmark and Norway.",
-        "born": 1700
+        "name": "James Whitelocke",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/SirJamesWhitelocke.jpg/330px-SirJamesWhitelocke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English judge and politician (1570–1632)",
+        "extract": "Sir James Whitelocke SL was an English judge and politician who sat in the House of Commons between 1610 and 1622.",
+        "born": 1570,
+        "highlights": [
+          "English judge.",
+          "Politician.",
+          "Sat in House of Commons (1610-1622)."
+        ]
       },
       {
-        "name": "Margaret Tudor",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Daniel_Mytens_%28c._1590-1647%29_-_Margaret_Tudor%2C_Queen_of_Scotland_%281489-1541%29_-_RCIN_401181_-_Royal_Collection_%28cropped%29_2.jpg/330px-Daniel_Mytens_%28c._1590-1647%29_-_Margaret_Tudor%2C_Queen_of_Scotland_%281489-1541%29_-_RCIN_401181_-_Royal_Collection_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Queen of Scotland from 1503 to 1513",
-        "extract": "Margaret Tudor was Queen of Scotland from 1503 until 1513 as the wife of James IV. She then served as regent of Scotland during her son's minority, and fought to extend her regency. Margaret was the eldest daughter of Henry VII of England and Elizabeth of York, and the elder sister of Henry VIII. Through her descendants, the House of Stuart eventually acceded to the thrones of England and Ireland, culminating in the \"Union of the Crowns\" under her great-grandson James VI and I in 1603 following the death of her niece Elizabeth I.",
-        "born": 1489
+        "name": "Jade Puget",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jade_Puget_Live_in_Columbus.jpg/330px-Jade_Puget_Live_in_Columbus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American musician and producer (born 1973)",
+        "extract": "Jade Errol Puget is an American musician and producer, best known as the guitarist for the rock band AFI, the guitarist/writer for the straight edge hardcore band XTRMST, and the keyboardist/synthesizer operator for the electronic duo Blaqk Audio.",
+        "born": 1973,
+        "highlights": [
+          "Guitarist for rock band AFI.",
+          "Guitarist/writer for XTRMST.",
+          "Keyboardist for electronic duo Blaqk Audio."
+        ]
       },
       {
-        "name": "Rose Bampton",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/3/3f/Rose_Bampton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American opera singer (1907–2007)",
-        "extract": "Rose Bampton was an American opera singer who had an active international career during the 1930s and 1940s. She began her professional career performing mostly minor roles from the mezzo-soprano repertoire in 1929 but later switched to singing primarily leading soprano roles in 1937 until her retirement from the opera stage in 1963.",
-        "born": 1907
+        "name": "Daniel Henney",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/20240514_Daniel_Henney_02.jpg/330px-20240514_Daniel_Henney_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor (born 1979)",
+        "extract": "Daniel Philip Henney is an American actor and model. He first came into international prominence with his television debut as Dr. Henry Kim on the Korean drama My Lovely Sam Soon (2005).",
+        "born": 1979,
+        "highlights": [
+          "American actor and model.",
+          "Debuted as Dr. Henry Kim.",
+          "Gained prominence with My Lovely Sam Soon."
+        ]
       }
     ]
   }
