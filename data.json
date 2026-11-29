@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T20:45:11.890Z",
+  "generatedAt": "2026-11-29T00:12:48.094Z",
   "weather": {
     "location": "New York City",
-    "tempC": 9.2,
+    "tempC": 7.4,
     "condition": "Overcast",
     "code": 3,
-    "highC": 10.3,
+    "highC": 10.4,
     "lowC": 4.7,
     "rainChance": 1
   },
@@ -15,50 +15,46 @@
       {
         "keywords": [
           "World",
-          "Gaza Conflict",
-          "Humanitarian"
+          "Afghanistan",
+          "Violence"
         ],
-        "summary": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff, raising humanitarian concerns."
+        "summary": "An explosion at an Afghan school killed 10 and wounded 110, highlighting ongoing regional instability."
+      },
+      {
+        "keywords": [
+          "World",
+          "Israel Politics"
+        ],
+        "summary": "Israeli PM Netanyahu offered a rival a leadership role to form a unity government amid political pressure."
+      },
+      {
+        "keywords": [
+          "US/National",
+          "Earthquake",
+          "California"
+        ],
+        "summary": "A magnitude 5 earthquake and aftershock rattled Southern California, causing potential disruption."
       },
       {
         "keywords": [
           "Business",
-          "Bank Failure",
-          "Economy"
+          "Consumer Spending"
         ],
-        "summary": "United Fidelity Bank's seizure marks the largest US bank failure this year, impacting financial stability."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Earthquake",
-          "California"
-        ],
-        "summary": "A magnitude 5 earthquake struck the Los Angeles area, causing minor damage and public concern."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Smartphones",
-          "Pricing"
-        ],
-        "summary": "The new Pixel 11 Pro offers flagship features at a significantly lower price point, shifting market trends."
+        "summary": "Black Friday shoppers spent heavily on technology, showing strong consumer demand despite budget concerns."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box Office",
-          "Film"
+          "Box Office"
         ],
-        "summary": "'Hunger Games: Sunrise on the Reaping' remains the top film at the box office, showing strong audience interest."
+        "summary": "'Hunger Games: Sunrise on the Reaping' continues to dominate the box office, showing strong audience engagement."
       },
       {
         "keywords": [
           "Sports",
-          "College Football",
-          "Rivalry"
+          "College Football"
         ],
-        "summary": "The highly anticipated Michigan versus Ohio State football game is underway, captivating college sports fans."
+        "summary": "Scuffles broke out during Ohio State's dominant 45-0 victory over Michigan in a heated rivalry game."
       }
     ]
   },
@@ -118,33 +114,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
+        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
+        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "mans-best-friend",
-    "title": "Man’s best friend",
-    "glossZh": "“人类最好的朋友”。通常用来指狗，因为狗以其忠诚和友好被认为是人类最亲密的动物伙伴。",
-    "interpretationEn": "This phrase can be traced back to the 19th century. It was first used in a court case in the United States, where a Tennessee lawyer declared that the dog was “man’s best friend” in his defense. Since then, the phrase has become popular and is commonly used to describe the selfless companionship and loyalty of dogs to humans.",
-    "interpretationZh": "这个短语可以追溯到 19 世纪。“人的最好朋友” 最早是在美国的法庭案件中使用的，当时一位田纳西州律师在辩护时宣称狗是 “人类最忠诚的朋友”。从那以后，这个短语就流行开来，普遍用于描述狗对人类的无私陪伴和忠诚。",
+    "id": "the-last-minute",
+    "title": "The last minute",
+    "glossZh": "“最后一刻” 或 “紧要关头”。",
+    "interpretationEn": "This phrase metaphorically describes the scenario where time is almost running out, particularly when approaching a deadline or finishing a task. In modern English, “<em>the last minute</em>” is used to describe situations where something is completed or decided at the very last moment, often implying a sense of urgency or haste.",
+    "interpretationZh": "这个短语源于形象地描述时间快要用尽的情景，特别是即将到截止期限或完成某项任务的最后时刻。在现代英语中，“the last minute” 用来形容事情在最后关头才完成或者才决定的情况，常常包含紧张、仓促的含义。",
     "examples": [
       {
-        "en": "Dogs are often called <em>man’s best friend</em> because they are so loyal.",
-        "zh": "狗通常被称为人类最好的朋友，因为它们非常忠诚。"
+        "en": "He always does his homework at <em>the last minute</em>.",
+        "zh": "他总是在最后一刻才做作业。"
       },
       {
-        "en": "It’s no wonder that <em>man’s best friend</em> is featured in so many movies and books.",
-        "zh": "难怪人类最好的朋友被描绘在那么多的电影和书籍中。"
+        "en": "The project was finished just in <em>the last minute</em>.",
+        "zh": "这个项目是在最后一刻才完成的。"
       },
       {
-        "en": "Having a dog as <em>man’s best friend</em> can really brighten up your life.",
-        "zh": "拥有一只狗作为人类最好的朋友真的能让你的生活更加光明。"
+        "en": "She bought the tickets at <em>the last minute</em>.",
+        "zh": "她在最后一刻才买了票。"
       }
     ]
   },
@@ -152,39 +148,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "James Whitelocke",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/SirJamesWhitelocke.jpg/330px-SirJamesWhitelocke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English judge and politician (1570–1632)",
-        "extract": "Sir James Whitelocke SL was an English judge and politician who sat in the House of Commons between 1610 and 1622.",
-        "born": 1570,
+        "name": "Chirlane McCray",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/ChirlaneMcCray.jpg/330px-ChirlaneMcCray.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American writer and political figure",
+        "extract": "Chirlane Irene McCray is an American writer, editor, and activist. She is married to former New York City Mayor Bill de Blasio and had been described as de Blasio's \"closest advisor.\" They separated in 2023, but have announced no plans to divorce. She chaired the Mayor's Fund to Advance New York City and was appointed by her husband to lead a billion-dollar initiative called ThriveNYC. She has also published poetry and worked in politics as a speechwriter.",
+        "born": 1954,
         "highlights": [
-          "English judge.",
-          "Politician.",
-          "Sat in House of Commons (1610-1622)."
+          "American writer, editor, and activist.",
+          "Chaired Mayor's Fund; led ThriveNYC initiative.",
+          "Married to former NYC Mayor Bill de Blasio."
         ]
       },
       {
-        "name": "Jade Puget",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jade_Puget_Live_in_Columbus.jpg/330px-Jade_Puget_Live_in_Columbus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American musician and producer (born 1973)",
-        "extract": "Jade Errol Puget is an American musician and producer, best known as the guitarist for the rock band AFI, the guitarist/writer for the straight edge hardcore band XTRMST, and the keyboardist/synthesizer operator for the electronic duo Blaqk Audio.",
-        "born": 1973,
+        "name": "Siobhan-Marie O'Connor",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kazan_2015_-_Victory_Ceremony_200m_individual_medley_W.JPG/330px-Kazan_2015_-_Victory_Ceremony_200m_individual_medley_W.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English swimmer (born 1995)",
+        "extract": "Siobhan-Marie O'Connor is a former English competitive swimmer who has represented Great Britain at the Olympic Games, the FINA World Aquatics Championships and the LEN European Aquatics Championships, and England at the Commonwealth Games. A specialist in the 200 metres individual medley, she is the 2014 and 2018 Commonwealth Games champion in the event, and has won silver medals in the same event at the 2016 Summer Olympics, the 2015 World Aquatics Championships, 2016 European Aquatics Championships, the 2014 World Short-Course Championships and the 2013 and 2015 European Short Course Championships – on each occasion behind World and Olympic champion Katinka Hosszú. With six Commonwealth Games medals in total from 2014, O'Connor was England's most decorated athlete at those Games.",
+        "born": 1995,
         "highlights": [
-          "Guitarist for rock band AFI.",
-          "Guitarist/writer for XTRMST.",
-          "Keyboardist for electronic duo Blaqk Audio."
+          "English competitive swimmer.",
+          "2014 and 2018 Commonwealth Games champion.",
+          "Won silver at 2016 Olympics in 200m medley."
         ]
       },
       {
-        "name": "Daniel Henney",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/20240514_Daniel_Henney_02.jpg/330px-20240514_Daniel_Henney_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actor (born 1979)",
-        "extract": "Daniel Philip Henney is an American actor and model. He first came into international prominence with his television debut as Dr. Henry Kim on the Korean drama My Lovely Sam Soon (2005).",
-        "born": 1979,
+        "name": "Diego Boneta",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diego_Boneta_by_Gage_Skidmore.jpg/330px-Diego_Boneta_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Mexican actor and singer (born 1993)",
+        "extract": "Diego Andrés González Boneta is a Mexican actor, producer and singer. \nHe gained wider recognition after starring in Rock of Ages (2012) alongside Tom Cruise and in the Netflix biographical series Luis Miguel: The Series (2018). He also starred in the romantic comedy films Father of the Bride (2022), and At Midnight (2023).",
+        "born": 1990,
         "highlights": [
-          "American actor and model.",
-          "Debuted as Dr. Henry Kim.",
-          "Gained prominence with My Lovely Sam Soon."
+          "Mexican actor, producer and singer.",
+          "Starred in Rock of Ages (2012).",
+          "Starred in Netflix series Luis Miguel: The Series."
         ]
       }
     ]
