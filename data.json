@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T00:12:48.094Z",
+  "generatedAt": "2026-11-29T21:09:30.201Z",
   "weather": {
     "location": "New York City",
-    "tempC": 7.4,
+    "tempC": 11.6,
     "condition": "Overcast",
     "code": 3,
-    "highC": 10.4,
-    "lowC": 4.7,
-    "rainChance": 1
+    "highC": 13,
+    "lowC": 4.3,
+    "rainChance": 3
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,46 +15,44 @@
       {
         "keywords": [
           "World",
-          "Afghanistan",
-          "Violence"
+          "Spain Politics"
         ],
-        "summary": "An explosion at an Afghan school killed 10 and wounded 110, highlighting ongoing regional instability."
+        "summary": "Spain's conservative Popular Party and Vox are expected to form a government, shifting the nation rightward."
       },
       {
         "keywords": [
           "World",
           "Israel Politics"
         ],
-        "summary": "Israeli PM Netanyahu offered a rival a leadership role to form a unity government amid political pressure."
-      },
-      {
-        "keywords": [
-          "US/National",
-          "Earthquake",
-          "California"
-        ],
-        "summary": "A magnitude 5 earthquake and aftershock rattled Southern California, causing potential disruption."
+        "summary": "Talks to form an Israeli unity government failed, indicating continued political instability for the nation."
       },
       {
         "keywords": [
           "Business",
           "Consumer Spending"
         ],
-        "summary": "Black Friday shoppers spent heavily on technology, showing strong consumer demand despite budget concerns."
+        "summary": "Consumers increased Black Friday spending, showing resilience despite economic worries and inflation."
+      },
+      {
+        "keywords": [
+          "US Politics",
+          "Business Ethics"
+        ],
+        "summary": "A House Republican questioned former President Trump's alleged intervention in an Nvidia executive's reinstatement."
       },
       {
         "keywords": [
           "Entertainment",
           "Box Office"
         ],
-        "summary": "'Hunger Games: Sunrise on the Reaping' continues to dominate the box office, showing strong audience engagement."
+        "summary": "\"The Hunger Games\" led the Thanksgiving box office, while Disney's \"Hexed\" performed poorly."
       },
       {
         "keywords": [
           "Sports",
           "College Football"
         ],
-        "summary": "Scuffles broke out during Ohio State's dominant 45-0 victory over Michigan in a heated rivalry game."
+        "summary": "Alabama's football loss to Auburn signals the potential end of its dominant Saban-era dynasty."
       }
     ]
   },
@@ -72,7 +70,7 @@
         "name": "Nasdaq",
         "symbol": "^IXIC",
         "price": 24129.5,
-        "changePct": 2.3051875740673324
+        "changePct": 2.305200586793752
       },
       {
         "region": "Europe",
@@ -100,7 +98,7 @@
         "name": "CSI 300",
         "symbol": "000300.SS",
         "price": 4063.064,
-        "changePct": 4.166483465927083
+        "changePct": 4.166438066426521
       },
       {
         "region": "Asia",
@@ -114,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
+        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
+        "joke": "\"We messed up the keming again guys.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "the-last-minute",
-    "title": "The last minute",
-    "glossZh": "“最后一刻” 或 “紧要关头”。",
-    "interpretationEn": "This phrase metaphorically describes the scenario where time is almost running out, particularly when approaching a deadline or finishing a task. In modern English, “<em>the last minute</em>” is used to describe situations where something is completed or decided at the very last moment, often implying a sense of urgency or haste.",
-    "interpretationZh": "这个短语源于形象地描述时间快要用尽的情景，特别是即将到截止期限或完成某项任务的最后时刻。在现代英语中，“the last minute” 用来形容事情在最后关头才完成或者才决定的情况，常常包含紧张、仓促的含义。",
+    "id": "idle-hands-are-the-devils-tools",
+    "title": "Idle hands are the devil’s tools",
+    "glossZh": "“懒惰生事端” 或 “无所事事易生恶念”。",
+    "interpretationEn": "This idiom originates from ancient wisdom suggesting that when people have nothing to do, they are more likely to get into trouble and engage in negative behaviors. Historically, this phrase traces back to medieval times and even earlier religious teachings, which emphasize the importance of hard work and staying busy, warning against the dangers of idleness.",
+    "interpretationZh": "这个习语源自古老的智慧，即当人们无事可做时，容易滋生麻烦和负面行为。这一短语在历史上可以追溯到中世纪和更早的宗教教义，强调勤劳和忙碌的重要性，并警惕懒惰带来的风险。",
     "examples": [
       {
-        "en": "He always does his homework at <em>the last minute</em>.",
-        "zh": "他总是在最后一刻才做作业。"
+        "en": "My grandmother used to say, <i>idle hands are the devil’s tools</i> whenever I complained about being bored.",
+        "zh": "每当我抱怨无聊时，我的奶奶总是说，懒惰生事端。"
       },
       {
-        "en": "The project was finished just in <em>the last minute</em>.",
-        "zh": "这个项目是在最后一刻才完成的。"
+        "en": "The teacher gave us extra assignments, saying that <i>idle hands are the devil’s tools</i>.",
+        "zh": "老师给了我们额外的作业，并说懒惰生事端。"
       },
       {
-        "en": "She bought the tickets at <em>the last minute</em>.",
-        "zh": "她在最后一刻才买了票。"
+        "en": "Parents often encourage their children to find a hobby because they believe <i>idle hands are the devil’s tools</i>.",
+        "zh": "父母们经常鼓励孩子们找到一个爱好，因为他们相信懒惰生事端。"
       }
     ]
   },
@@ -148,39 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Chirlane McCray",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/ChirlaneMcCray.jpg/330px-ChirlaneMcCray.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American writer and political figure",
-        "extract": "Chirlane Irene McCray is an American writer, editor, and activist. She is married to former New York City Mayor Bill de Blasio and had been described as de Blasio's \"closest advisor.\" They separated in 2023, but have announced no plans to divorce. She chaired the Mayor's Fund to Advance New York City and was appointed by her husband to lead a billion-dollar initiative called ThriveNYC. She has also published poetry and worked in politics as a speechwriter.",
-        "born": 1954,
+        "name": "Larry Joe Campbell",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Larry_Joe_Campbell_cropped.png/330px-Larry_Joe_Campbell_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor (born 1970)",
+        "extract": "Larry Joe Campbell is an American actor. He is best known for his role as Andy on the ABC sitcom According to Jim.",
+        "born": 1970,
         "highlights": [
-          "American writer, editor, and activist.",
-          "Chaired Mayor's Fund; led ThriveNYC initiative.",
-          "Married to former NYC Mayor Bill de Blasio."
+          "American actor.",
+          "Best known as Andy on \"According to Jim\"."
         ]
       },
       {
-        "name": "Siobhan-Marie O'Connor",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kazan_2015_-_Victory_Ceremony_200m_individual_medley_W.JPG/330px-Kazan_2015_-_Victory_Ceremony_200m_individual_medley_W.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English swimmer (born 1995)",
-        "extract": "Siobhan-Marie O'Connor is a former English competitive swimmer who has represented Great Britain at the Olympic Games, the FINA World Aquatics Championships and the LEN European Aquatics Championships, and England at the Commonwealth Games. A specialist in the 200 metres individual medley, she is the 2014 and 2018 Commonwealth Games champion in the event, and has won silver medals in the same event at the 2016 Summer Olympics, the 2015 World Aquatics Championships, 2016 European Aquatics Championships, the 2014 World Short-Course Championships and the 2013 and 2015 European Short Course Championships – on each occasion behind World and Olympic champion Katinka Hosszú. With six Commonwealth Games medals in total from 2014, O'Connor was England's most decorated athlete at those Games.",
-        "born": 1995,
+        "name": "James Rosenquist",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/James_rosenquist1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American painter (1933–2017)",
+        "extract": "James Albert Rosenquist was an American artist and one of the proponents of the pop art movement. Drawing from his background working in sign painting, Rosenquist's pieces often explored the role of advertising and consumer culture in art and society, utilizing techniques he learned making commercial art to depict popular cultural icons and mundane everyday objects. While his works have often been compared to those from other key figures of the pop art movement, such as Andy Warhol and Roy Lichtenstein, Rosenquist's pieces were unique in the way that they often employed elements of surrealism using fragments of advertisements and cultural imagery to emphasize the overwhelming nature of ads. He was a 2001 inductee into the Florida Artists Hall of Fame.",
+        "born": 1933,
         "highlights": [
-          "English competitive swimmer.",
-          "2014 and 2018 Commonwealth Games champion.",
-          "Won silver at 2016 Olympics in 200m medley."
+          "American artist, proponent of the pop art movement.",
+          "Explored advertising and consumer culture in art.",
+          "Inducted into Florida Artists Hall of Fame in 2001."
         ]
       },
       {
-        "name": "Diego Boneta",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diego_Boneta_by_Gage_Skidmore.jpg/330px-Diego_Boneta_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Mexican actor and singer (born 1993)",
-        "extract": "Diego Andrés González Boneta is a Mexican actor, producer and singer. \nHe gained wider recognition after starring in Rock of Ages (2012) alongside Tom Cruise and in the Netflix biographical series Luis Miguel: The Series (2018). He also starred in the romantic comedy films Father of the Bride (2022), and At Midnight (2023).",
-        "born": 1990,
+        "name": "Joe Weider",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/6/6c/Joe_Weider.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Canadian bodybuilder and businessman (1919–2013)",
+        "extract": "Josef Weider was a Canadian publisher and entrepreneur who co-founded the International Federation of BodyBuilders (IFBB) alongside his brother Ben Weider. He was also the creator of Mr. Olympia, Ms. Olympia, and the Masters Olympia bodybuilding contests. He was the publisher of various bodybuilding and fitness-related magazines, most notably Muscle & Fitness, Flex, Men's Fitness, and Shape, and the manufacturer of a line of fitness equipment and fitness supplements. In 2014, he was inducted into the International Sports Hall of Fame.",
+        "born": 1919,
         "highlights": [
-          "Mexican actor, producer and singer.",
-          "Starred in Rock of Ages (2012).",
-          "Starred in Netflix series Luis Miguel: The Series."
+          "Co-founded International Federation of BodyBuilders (IFBB).",
+          "Creator of Mr. Olympia and Ms. Olympia contests.",
+          "Publisher of Muscle & Fitness, Flex, Men's Fitness."
         ]
       }
     ]
