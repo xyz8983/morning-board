@@ -1,14 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:09:30.201Z",
-  "weather": {
-    "location": "New York City",
-    "tempC": 11.6,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 13,
-    "lowC": 4.3,
-    "rainChance": 3
-  },
+  "generatedAt": "2026-11-30T01:04:05.184Z",
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
@@ -17,42 +8,42 @@
           "World",
           "Spain Politics"
         ],
-        "summary": "Spain's conservative Popular Party and Vox are expected to form a government, shifting the nation rightward."
+        "summary": "Early election results in Spain indicate a right-wing bloc is ahead, signaling a potential shift in government."
       },
       {
         "keywords": [
           "World",
-          "Israel Politics"
+          "Israel Government"
         ],
-        "summary": "Talks to form an Israeli unity government failed, indicating continued political instability for the nation."
+        "summary": "Eisenkot ended talks with Netanyahu, complicating efforts to form a stable Israeli government."
+      },
+      {
+        "keywords": [
+          "US Politics",
+          "AI Regulation"
+        ],
+        "summary": "A US Republican warned that global dangers arise without international guardrails for artificial intelligence."
       },
       {
         "keywords": [
           "Business",
           "Consumer Spending"
         ],
-        "summary": "Consumers increased Black Friday spending, showing resilience despite economic worries and inflation."
+        "summary": "Black Friday sales increased almost 6%, driven by tech purchases, indicating strong consumer spending."
       },
       {
         "keywords": [
-          "US Politics",
-          "Business Ethics"
+          "Business",
+          "Political Ethics"
         ],
-        "summary": "A House Republican questioned former President Trump's alleged intervention in an Nvidia executive's reinstatement."
+        "summary": "A House Republican questioned Trump's alleged intervention in Nvidia's CEO reinstatement, raising ethical concerns."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box Office"
+          "Music Legend"
         ],
-        "summary": "\"The Hunger Games\" led the Thanksgiving box office, while Disney's \"Hexed\" performed poorly."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "College Football"
-        ],
-        "summary": "Alabama's football loss to Auburn signals the potential end of its dominant Saban-era dynasty."
+        "summary": "Mike Love, a co-founder of The Beach Boys, died at 85, leaving a significant musical legacy."
       }
     ]
   },
@@ -112,33 +103,33 @@
   "joke": {
     "items": [
       {
-        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
         "source": "JokeAPI"
       },
       {
-        "joke": "\"We messed up the keming again guys.\"",
+        "joke": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "idle-hands-are-the-devils-tools",
-    "title": "Idle hands are the devil’s tools",
-    "glossZh": "“懒惰生事端” 或 “无所事事易生恶念”。",
-    "interpretationEn": "This idiom originates from ancient wisdom suggesting that when people have nothing to do, they are more likely to get into trouble and engage in negative behaviors. Historically, this phrase traces back to medieval times and even earlier religious teachings, which emphasize the importance of hard work and staying busy, warning against the dangers of idleness.",
-    "interpretationZh": "这个习语源自古老的智慧，即当人们无事可做时，容易滋生麻烦和负面行为。这一短语在历史上可以追溯到中世纪和更早的宗教教义，强调勤劳和忙碌的重要性，并警惕懒惰带来的风险。",
+    "id": "clear-the-air",
+    "title": "Clear the air",
+    "glossZh": "“消除误会” 或 “澄清事实”。",
+    "interpretationEn": "This idiom originates from a metaphor which compares misunderstandings or a tense atmosphere to dust or smoke in the air. By clarifying facts or resolving differences, it’s like clearing impurities from the air, making everything clearer. In modern society, it is commonly used to describe solving misunderstandings or conflicts through discussion or explanation, thus restoring normal relations.",
+    "interpretationZh": "这个短语起源于一个比喻，将误会或紧张气氛比作空气中的尘埃或烟雾。通过澄清事实或解决分歧，就像清除空气中的杂质一样，使一切变得更加清晰和明了。在现代社会，这个短语通常用来形容通过对话或解释，解决彼此之间的误解或矛盾，使关系恢复正常。",
     "examples": [
       {
-        "en": "My grandmother used to say, <i>idle hands are the devil’s tools</i> whenever I complained about being bored.",
-        "zh": "每当我抱怨无聊时，我的奶奶总是说，懒惰生事端。"
+        "en": "We had a long meeting to <em>clear the air</em> about the project’s failure.",
+        "zh": "我们开了一个长会来消除对项目失败的误会。"
       },
       {
-        "en": "The teacher gave us extra assignments, saying that <i>idle hands are the devil’s tools</i>.",
-        "zh": "老师给了我们额外的作业，并说懒惰生事端。"
+        "en": "After their argument, they needed to sit down and <em>clear the air</em>.",
+        "zh": "在争论之后，他们需要坐下来消除误会。"
       },
       {
-        "en": "Parents often encourage their children to find a hobby because they believe <i>idle hands are the devil’s tools</i>.",
-        "zh": "父母们经常鼓励孩子们找到一个爱好，因为他们相信懒惰生事端。"
+        "en": "It’s important to <em>clear the air</em> if there’s any confusion or tension in the team.",
+        "zh": "如果团队中有任何困惑或紧张情绪，澄清误会是很重要的。"
       }
     ]
   },
@@ -146,38 +137,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Larry Joe Campbell",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Larry_Joe_Campbell_cropped.png/330px-Larry_Joe_Campbell_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actor (born 1970)",
-        "extract": "Larry Joe Campbell is an American actor. He is best known for his role as Andy on the ABC sitcom According to Jim.",
-        "born": 1970,
+        "name": "Count Franz Philipp von Lamberg",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Franz_Lamberg_1791_1848.jpg/330px-Franz_Lamberg_1791_1848.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Austrian soldier and statesman (1791–1848)",
+        "extract": "Count Franz Philipp von Lamberg was an Austrian soldier, statesman, journalist and writer, who held the military rank of field marshal. He had a short but important role in the Hungarian Revolution of 1848.",
+        "born": 1791,
         "highlights": [
-          "American actor.",
-          "Best known as Andy on \"According to Jim\"."
+          "Austrian field marshal and statesman.",
+          "Also a journalist and writer.",
+          "Important role in Hungarian Revolution of 1848."
         ]
       },
       {
-        "name": "James Rosenquist",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/James_rosenquist1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American painter (1933–2017)",
-        "extract": "James Albert Rosenquist was an American artist and one of the proponents of the pop art movement. Drawing from his background working in sign painting, Rosenquist's pieces often explored the role of advertising and consumer culture in art and society, utilizing techniques he learned making commercial art to depict popular cultural icons and mundane everyday objects. While his works have often been compared to those from other key figures of the pop art movement, such as Andy Warhol and Roy Lichtenstein, Rosenquist's pieces were unique in the way that they often employed elements of surrealism using fragments of advertisements and cultural imagery to emphasize the overwhelming nature of ads. He was a 2001 inductee into the Florida Artists Hall of Fame.",
-        "born": 1933,
+        "name": "Jędrzej Śniadecki",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/J%C4%99drzej_%C5%9Aniadecki.PNG/330px-J%C4%99drzej_%C5%9Aniadecki.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Polish writer and physician (1768–1838)",
+        "extract": "Jędrzej Śniadecki was a Polish writer, physician, chemist, biologist and philosopher. His achievements include being the first person who linked rickets to lack of sunlight. He also created modern Polish terminology in the field of chemistry.",
+        "born": 1768,
         "highlights": [
-          "American artist, proponent of the pop art movement.",
-          "Explored advertising and consumer culture in art.",
-          "Inducted into Florida Artists Hall of Fame in 2001."
+          "Polish writer, physician, chemist, biologist, philosopher.",
+          "Linked rickets to lack of sunlight.",
+          "Created modern Polish chemistry terminology."
         ]
       },
       {
-        "name": "Joe Weider",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/6/6c/Joe_Weider.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Canadian bodybuilder and businessman (1919–2013)",
-        "extract": "Josef Weider was a Canadian publisher and entrepreneur who co-founded the International Federation of BodyBuilders (IFBB) alongside his brother Ben Weider. He was also the creator of Mr. Olympia, Ms. Olympia, and the Masters Olympia bodybuilding contests. He was the publisher of various bodybuilding and fitness-related magazines, most notably Muscle & Fitness, Flex, Men's Fitness, and Shape, and the manufacturer of a line of fitness equipment and fitness supplements. In 2014, he was inducted into the International Sports Hall of Fame.",
-        "born": 1919,
+        "name": "James Hamilton, 3rd Duke of Abercorn",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lord_Abercorn.png/330px-Lord_Abercorn.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British peer (1869–1953)",
+        "extract": "James Albert Edward Hamilton, 3rd Duke of Abercorn, styled Marquess of Hamilton between 1885 and 1913, was a British peer and Unionist politician. He was the first Governor of Northern Ireland, a post he held between 1922 and 1945.",
+        "born": 1869,
         "highlights": [
-          "Co-founded International Federation of BodyBuilders (IFBB).",
-          "Creator of Mr. Olympia and Ms. Olympia contests.",
-          "Publisher of Muscle & Fitness, Flex, Men's Fitness."
+          "British peer and Unionist politician.",
+          "First Governor of Northern Ireland.",
+          "Held post from 1922 to 1945."
         ]
       }
     ]
