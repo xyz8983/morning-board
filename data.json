@@ -1,61 +1,54 @@
 {
-  "generatedAt": "2026-12-01T03:34:04.650Z",
-  "weather": {
-    "location": "New York City",
-    "tempC": 4.7,
-    "condition": "Light rain",
-    "code": 61,
-    "highC": 14.2,
-    "lowC": 4,
-    "rainChance": 100
-  },
+  "generatedAt": "2026-12-01T08:49:34.385Z",
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
           "World",
-          "Diplomacy"
+          "North Korea",
+          "China"
         ],
-        "summary": "North Korea's Kim Jong Un met with China's Xi Jinping, signaling potential shifts in regional geopolitics."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Cybersecurity",
-          "AI"
-        ],
-        "summary": "An AI developed by Anthropic discovered vulnerabilities in encryption standards designed to resist quantum attacks."
-      },
-      {
-        "keywords": [
-          "World",
-          "Politics",
-          "Spain"
-        ],
-        "summary": "Spain faces a political shift as right-wing parties seek a coalition after Sánchez resigned following election losses."
+        "summary": "North Korean leader Kim Jong Un's first state visit to China could reshape regional diplomacy."
       },
       {
         "keywords": [
           "US Politics",
-          "Justice",
-          "Execution"
+          "Weather",
+          "California"
         ],
-        "summary": "A judge delayed the execution of the Fort Hood shooter, raising questions about legal process and justice."
+        "summary": "A powerful storm threatens Los Angeles with life-threatening flooding, prompting emergency preparations."
+      },
+      {
+        "keywords": [
+          "World",
+          "Spain Politics"
+        ],
+        "summary": "Spain's Prime Minister resigned after an election loss, impacting the country's political future."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Google",
+          "AI"
+        ],
+        "summary": "Google's stock jumped after announcing plans to transform Search into a personal knowledge agent."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Congress",
+          "US Politics"
+        ],
+        "summary": "Nvidia CEO testimony and a potential government shutdown will dominate Congress's agenda this week."
       },
       {
         "keywords": [
           "Entertainment",
-          "Social Justice"
+          "Legal",
+          "Society"
         ],
-        "summary": "An accuser of Russell Brand criticized the use of \"rape myths\" in court, highlighting legal system concerns."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "Obituary"
-        ],
-        "summary": "Former NFL Pro Bowl defensive tackle Haloti Ngata passed away at 42, mourning by the sports community."
+        "summary": "A Russell Brand accuser criticized the use of rape myths in court, sparking legal debate."
       }
     ]
   },
@@ -79,69 +72,69 @@
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6092.09,
-        "changePct": 0.04746107863102423
+        "price": 6106.31,
+        "changePct": 0.23341743145620392
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10695.16,
-        "changePct": -0.034115943735795254
+        "price": 10742.78,
+        "changePct": 0.44524813093026006
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3657.1343,
-        "changePct": -0.4723890827690414
+        "price": 3653.2224,
+        "changePct": -0.5788500517159904
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4083.7578,
-        "changePct": -0.7427382104108436
+        "price": 4082.2678,
+        "changePct": -0.7789532180850172
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22718.63,
-        "changePct": -0.8025349275164219
+        "price": 22800.89,
+        "changePct": -0.4433590671382943
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
+        "joke": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
+        "joke": "I'd tell you a joke about NAT but I would have to translate.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "give-someone-a-piece-of-my-mind",
-    "title": "Give someone a piece of my mind",
-    "glossZh": "“严厉斥责某人” 或 “直言不讳地批评某人”。",
-    "interpretationEn": "This phrase can be traced back to the 16th century, when “giving someone a piece of one’s mind” meant giving them a very direct personal opinion, often negative or angry. In modern English, this phrase is typically used to describe expressing strong discontent or disapproval toward someone’s behavior or attitude.",
-    "interpretationZh": "这个短语可以追溯到 16 世纪，当时 “给某人一块自己的心情” 意味着给他们一种非常直接的个人意见，通常是负面的或愤怒的。在现代英语中，这个短语通常用来描述表达某人对某人行为或态度的强烈不满。",
+    "id": "second-rate-or-third--or-fourth-rate",
+    "title": "Second-rate (or third- or fourth-rate)",
+    "glossZh": "“二流的”（或者 “三流的” 或 “四流的”），意指某物或某人不够优质或处于下层次的水平。",
+    "interpretationEn": "This idiom originates from the grading system for objects or works of art, where “first-rate” is the highest level, followed by “second-rate”. When something or someone is referred to as “second-rate” or a lower rank, it generally means their quality or capability is not top-notch. Such phrases are used to describe the evaluation of goods, services, or individual competence in a specific field.",
+    "interpretationZh": "这个短语源自于物品或艺术作品的分类习惯，其中 “第一流” 是最高等级，接下来是 “第二流”。当一个物品或人被称为 “第二流” 或更低级别时，通常意味着他们的质量或者能力未能达到最佳水平。这类短语用于表达对商品、服务或某个领域内个体能力的评价。",
     "examples": [
       {
-        "en": "After being late again, his boss gave him a piece of her mind.",
-        "zh": "在他再次迟到后，他的老板严厉斥责了他。"
+        "en": "The movie was <em>second-rate</em> and barely kept my attention.",
+        "zh": "这部电影真是二流，几乎没有吸引我的注意力。"
       },
       {
-        "en": "She gave the rude customer a piece of her mind.",
-        "zh": "她严厉斥责了那个无礼的顾客。"
+        "en": "They hired a <em>third-rate</em> contractor who did a poor job.",
+        "zh": "他们雇了一个三流的承包商，结果工作做得很差。"
       },
       {
-        "en": "He decided to give his roommate a piece of his mind about the mess.",
-        "zh": "他决定严厉批评他的室友关于房间的混乱。"
+        "en": "His <em>fourth-rate</em> performance at the concert was disappointing.",
+        "zh": "他在音乐会上的四流表演真让人失望。"
       }
     ]
   },
@@ -149,40 +142,25 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Gary Peters",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gary_Peters_official_photo_115th_congress.jpg/330px-Gary_Peters_official_photo_115th_congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American politician and naval officer (born 1958)",
-        "extract": "Gary Charles Peters is an American politician, lawyer, and former naval officer serving as the senior United States senator from Michigan, a seat he has held since 2015. A member of the Democratic Party, he was the U.S. representative for Michigan's 14th congressional district, which included the eastern half of Detroit, the Grosse Pointes, Hamtramck, Southfield, and Pontiac, from 2009 to 2015.",
-        "born": 1958,
-        "highlights": [
-          "American politician, lawyer, and former naval officer.",
-          "Serving as the senior United States senator from Michigan.",
-          "Former U.S. representative for Michigan's 14th congressional district."
-        ]
+        "name": "Verónica Forqué",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Preg%C3%B3n_de_%22La_Noche_de_los_Teatros%22_%2846785085594%29_%28cropped%29.jpg/330px-Preg%C3%B3n_de_%22La_Noche_de_los_Teatros%22_%2846785085594%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Spanish actress (1955–2021)",
+        "extract": "Verónica Forqué Vázquez-Vigo was a Spanish stage, film and television actress. She was a four-time Goya Award winner, the most award-winning actress alongside Carmen Maura. She had a knack for characters \"between ridiculous and tender, stunned and vehement\".",
+        "born": 1955
       },
       {
-        "name": "Alexandra of Denmark",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Queen_Alexandra_Portrait_1913.jpg/330px-Queen_Alexandra_Portrait_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Queen of the United Kingdom from 1901 to 1910",
-        "extract": "Alexandra of Denmark was Queen of the United Kingdom and the British Dominions, and Empress of India, from 22 January 1901 to 6 May 1910 as the wife of King Edward VII.",
-        "born": 1844,
-        "highlights": [
-          "Queen of the United Kingdom and British Dominions.",
-          "Empress of India from 1901 to 1910.",
-          "Wife of King Edward VII."
-        ]
+        "name": "George Foster (baseball)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/George_Foster_%285937514923%29_%28cropped%29.jpg/330px-George_Foster_%285937514923%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American baseball player and scout (born 1948)",
+        "extract": "George Arthur Foster is an American former professional baseball player and scout. He played in Major League Baseball as an outfielder from 1969 through 1986, most notably as an integral member of the Cincinnati Reds, with whom he won two World Series championships, in 1975 and 1976. He also played for the San Francisco Giants, New York Mets and the Chicago White Sox.",
+        "born": 1948
       },
       {
-        "name": "Jan Długosz",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Jan_Dlugosz_%2892089616%29.jpg/330px-Jan_Dlugosz_%2892089616%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Polish priest and historian (1415–1480)",
-        "extract": "Jan Długosz, also known in Latin as Johannes Longinus, was a Polish priest, chronicler, diplomat, soldier, and secretary to Bishop Zbigniew Oleśnicki of Kraków. He is considered Poland's first historian.",
-        "born": 1415,
-        "highlights": [
-          "Polish priest, chronicler, diplomat, soldier.",
-          "Secretary to Bishop Zbigniew Oleśnicki of Kraków.",
-          "Considered Poland's first historian."
-        ]
+        "name": "Salvatore Schillaci",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Salvatore_Schillaci.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Italian footballer (1964–2024)",
+        "extract": "Salvatore Schillaci, also known as Totò Schillaci, was an Italian professional footballer who played as a striker. During his club career, he played for Messina (1982–1989), Juventus (1989–1992), Internazionale (1992–1994) and Júbilo Iwata (1994–1997).",
+        "born": 1964
       }
     ]
   }
