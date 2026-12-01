@@ -1,49 +1,61 @@
 {
-  "generatedAt": "2026-11-30T01:04:05.184Z",
+  "generatedAt": "2026-12-01T03:34:04.650Z",
+  "weather": {
+    "location": "New York City",
+    "tempC": 4.7,
+    "condition": "Light rain",
+    "code": 61,
+    "highC": 14.2,
+    "lowC": 4,
+    "rainChance": 100
+  },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
           "World",
-          "Spain Politics"
+          "Diplomacy"
         ],
-        "summary": "Early election results in Spain indicate a right-wing bloc is ahead, signaling a potential shift in government."
+        "summary": "North Korea's Kim Jong Un met with China's Xi Jinping, signaling potential shifts in regional geopolitics."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Cybersecurity",
+          "AI"
+        ],
+        "summary": "An AI developed by Anthropic discovered vulnerabilities in encryption standards designed to resist quantum attacks."
       },
       {
         "keywords": [
           "World",
-          "Israel Government"
+          "Politics",
+          "Spain"
         ],
-        "summary": "Eisenkot ended talks with Netanyahu, complicating efforts to form a stable Israeli government."
+        "summary": "Spain faces a political shift as right-wing parties seek a coalition after Sánchez resigned following election losses."
       },
       {
         "keywords": [
           "US Politics",
-          "AI Regulation"
+          "Justice",
+          "Execution"
         ],
-        "summary": "A US Republican warned that global dangers arise without international guardrails for artificial intelligence."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Consumer Spending"
-        ],
-        "summary": "Black Friday sales increased almost 6%, driven by tech purchases, indicating strong consumer spending."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Political Ethics"
-        ],
-        "summary": "A House Republican questioned Trump's alleged intervention in Nvidia's CEO reinstatement, raising ethical concerns."
+        "summary": "A judge delayed the execution of the Fort Hood shooter, raising questions about legal process and justice."
       },
       {
         "keywords": [
           "Entertainment",
-          "Music Legend"
+          "Social Justice"
         ],
-        "summary": "Mike Love, a co-founder of The Beach Boys, died at 85, leaving a significant musical legacy."
+        "summary": "An accuser of Russell Brand criticized the use of \"rape myths\" in court, highlighting legal system concerns."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "Obituary"
+        ],
+        "summary": "Former NFL Pro Bowl defensive tackle Haloti Ngata passed away at 42, mourning by the sports community."
       }
     ]
   },
@@ -53,83 +65,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7297.49,
-        "changePct": 1.5970139695215508
+        "price": 7344.73,
+        "changePct": 0.647345868236884
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24129.5,
-        "changePct": 2.305200586793752
+        "price": 24479.207,
+        "changePct": 1.449292359974299
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6089.2,
-        "changePct": 1.2379587480090584
+        "price": 6092.09,
+        "changePct": 0.04746107863102423
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10698.81,
-        "changePct": 0.8436937403975778
+        "price": 10695.16,
+        "changePct": -0.034115943735795254
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3606.487,
-        "changePct": 3.7276811394123457
+        "price": 3657.1343,
+        "changePct": -0.4723890827690414
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4063.064,
-        "changePct": 4.166438066426521
+        "price": 4083.7578,
+        "changePct": -0.7427382104108436
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22694.77,
-        "changePct": 2.1049719034143264
+        "price": 22718.63,
+        "changePct": -0.8025349275164219
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "clear-the-air",
-    "title": "Clear the air",
-    "glossZh": "“消除误会” 或 “澄清事实”。",
-    "interpretationEn": "This idiom originates from a metaphor which compares misunderstandings or a tense atmosphere to dust or smoke in the air. By clarifying facts or resolving differences, it’s like clearing impurities from the air, making everything clearer. In modern society, it is commonly used to describe solving misunderstandings or conflicts through discussion or explanation, thus restoring normal relations.",
-    "interpretationZh": "这个短语起源于一个比喻，将误会或紧张气氛比作空气中的尘埃或烟雾。通过澄清事实或解决分歧，就像清除空气中的杂质一样，使一切变得更加清晰和明了。在现代社会，这个短语通常用来形容通过对话或解释，解决彼此之间的误解或矛盾，使关系恢复正常。",
+    "id": "give-someone-a-piece-of-my-mind",
+    "title": "Give someone a piece of my mind",
+    "glossZh": "“严厉斥责某人” 或 “直言不讳地批评某人”。",
+    "interpretationEn": "This phrase can be traced back to the 16th century, when “giving someone a piece of one’s mind” meant giving them a very direct personal opinion, often negative or angry. In modern English, this phrase is typically used to describe expressing strong discontent or disapproval toward someone’s behavior or attitude.",
+    "interpretationZh": "这个短语可以追溯到 16 世纪，当时 “给某人一块自己的心情” 意味着给他们一种非常直接的个人意见，通常是负面的或愤怒的。在现代英语中，这个短语通常用来描述表达某人对某人行为或态度的强烈不满。",
     "examples": [
       {
-        "en": "We had a long meeting to <em>clear the air</em> about the project’s failure.",
-        "zh": "我们开了一个长会来消除对项目失败的误会。"
+        "en": "After being late again, his boss gave him a piece of her mind.",
+        "zh": "在他再次迟到后，他的老板严厉斥责了他。"
       },
       {
-        "en": "After their argument, they needed to sit down and <em>clear the air</em>.",
-        "zh": "在争论之后，他们需要坐下来消除误会。"
+        "en": "She gave the rude customer a piece of her mind.",
+        "zh": "她严厉斥责了那个无礼的顾客。"
       },
       {
-        "en": "It’s important to <em>clear the air</em> if there’s any confusion or tension in the team.",
-        "zh": "如果团队中有任何困惑或紧张情绪，澄清误会是很重要的。"
+        "en": "He decided to give his roommate a piece of his mind about the mess.",
+        "zh": "他决定严厉批评他的室友关于房间的混乱。"
       }
     ]
   },
@@ -137,39 +149,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Count Franz Philipp von Lamberg",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Franz_Lamberg_1791_1848.jpg/330px-Franz_Lamberg_1791_1848.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Austrian soldier and statesman (1791–1848)",
-        "extract": "Count Franz Philipp von Lamberg was an Austrian soldier, statesman, journalist and writer, who held the military rank of field marshal. He had a short but important role in the Hungarian Revolution of 1848.",
-        "born": 1791,
+        "name": "Gary Peters",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gary_Peters_official_photo_115th_congress.jpg/330px-Gary_Peters_official_photo_115th_congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American politician and naval officer (born 1958)",
+        "extract": "Gary Charles Peters is an American politician, lawyer, and former naval officer serving as the senior United States senator from Michigan, a seat he has held since 2015. A member of the Democratic Party, he was the U.S. representative for Michigan's 14th congressional district, which included the eastern half of Detroit, the Grosse Pointes, Hamtramck, Southfield, and Pontiac, from 2009 to 2015.",
+        "born": 1958,
         "highlights": [
-          "Austrian field marshal and statesman.",
-          "Also a journalist and writer.",
-          "Important role in Hungarian Revolution of 1848."
+          "American politician, lawyer, and former naval officer.",
+          "Serving as the senior United States senator from Michigan.",
+          "Former U.S. representative for Michigan's 14th congressional district."
         ]
       },
       {
-        "name": "Jędrzej Śniadecki",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/J%C4%99drzej_%C5%9Aniadecki.PNG/330px-J%C4%99drzej_%C5%9Aniadecki.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Polish writer and physician (1768–1838)",
-        "extract": "Jędrzej Śniadecki was a Polish writer, physician, chemist, biologist and philosopher. His achievements include being the first person who linked rickets to lack of sunlight. He also created modern Polish terminology in the field of chemistry.",
-        "born": 1768,
+        "name": "Alexandra of Denmark",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Queen_Alexandra_Portrait_1913.jpg/330px-Queen_Alexandra_Portrait_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Queen of the United Kingdom from 1901 to 1910",
+        "extract": "Alexandra of Denmark was Queen of the United Kingdom and the British Dominions, and Empress of India, from 22 January 1901 to 6 May 1910 as the wife of King Edward VII.",
+        "born": 1844,
         "highlights": [
-          "Polish writer, physician, chemist, biologist, philosopher.",
-          "Linked rickets to lack of sunlight.",
-          "Created modern Polish chemistry terminology."
+          "Queen of the United Kingdom and British Dominions.",
+          "Empress of India from 1901 to 1910.",
+          "Wife of King Edward VII."
         ]
       },
       {
-        "name": "James Hamilton, 3rd Duke of Abercorn",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lord_Abercorn.png/330px-Lord_Abercorn.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British peer (1869–1953)",
-        "extract": "James Albert Edward Hamilton, 3rd Duke of Abercorn, styled Marquess of Hamilton between 1885 and 1913, was a British peer and Unionist politician. He was the first Governor of Northern Ireland, a post he held between 1922 and 1945.",
-        "born": 1869,
+        "name": "Jan Długosz",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Jan_Dlugosz_%2892089616%29.jpg/330px-Jan_Dlugosz_%2892089616%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Polish priest and historian (1415–1480)",
+        "extract": "Jan Długosz, also known in Latin as Johannes Longinus, was a Polish priest, chronicler, diplomat, soldier, and secretary to Bishop Zbigniew Oleśnicki of Kraków. He is considered Poland's first historian.",
+        "born": 1415,
         "highlights": [
-          "British peer and Unionist politician.",
-          "First Governor of Northern Ireland.",
-          "Held post from 1922 to 1945."
+          "Polish priest, chronicler, diplomat, soldier.",
+          "Secretary to Bishop Zbigniew Oleśnicki of Kraków.",
+          "Considered Poland's first historian."
         ]
       }
     ]
