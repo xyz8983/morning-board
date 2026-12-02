@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-02T11:34:32.016Z",
+  "generatedAt": "2026-12-02T15:24:32.775Z",
   "weather": {
     "location": "New York City",
-    "tempC": 0.7,
+    "tempC": 6.1,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.7,
-    "lowC": 0.2,
-    "rainChance": 1
+    "highC": 8.2,
+    "lowC": 0.8,
+    "rainChance": 0
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
+          "World",
+          "India Politics"
+        ],
+        "summary": "India passed a landmark bill to reserve one-third of parliamentary seats for women, reshaping national governance."
+      },
+      {
+        "keywords": [
           "Business",
           "Warren Buffett"
         ],
-        "summary": "Legendary billionaire investor Warren Buffett has passed away at the age of 96, marking the end of an era for global financial markets."
+        "summary": "Business leaders worldwide are mourning the death of legendary investor Warren Buffett, known as the Oracle of Omaha."
       },
       {
         "keywords": [
-          "World",
-          "Ukraine Conflict"
+          "Technology",
+          "Nvidia Chips"
         ],
-        "summary": "A barrage of Russian drones and missiles damaged the UK ambassador's residence in Kyiv, escalating international tensions."
+        "summary": "Nvidia reversed previous denials, confirming that some of its advanced AI chips were improperly diverted to China."
       },
       {
         "keywords": [
-          "Business",
-          "Stock Market"
+          "US Politics",
+          "California Storm"
         ],
-        "summary": "US stock markets declined as regulatory scrutiny and lawmaker criticism surrounding Nvidia's leadership rattled investor confidence."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "MLB"
-        ],
-        "summary": "Major League Baseball locked out its players amid a severe salary cap dispute, threatening the entirety of the 2027 season."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Michael Caine"
-        ],
-        "summary": "Renowned actor Michael Caine has died, prompting widespread tributes from prominent Hollywood stars and colleagues."
+        "summary": "A severe storm triggered dangerous flash flooding and emergency water rescues across large parts of southern California."
       },
       {
         "keywords": [
           "Tech",
-          "Meta"
+          "Local AI"
         ],
-        "summary": "Meta is reportedly developing a new social application aimed at connecting users for real-world interactions."
+        "summary": "Experts suggest that decentralized local AI models could help mitigate many of the privacy and security issues plaguing current systems."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football"
+        ],
+        "summary": "Alabama's early exit from the College Football Playoff places coach Kalen DeBoer's program under intense early pressure."
       }
     ]
   },
@@ -62,29 +62,29 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7404.2,
-        "changePct": 0.8096962039448728
+        "price": 7390.41,
+        "changePct": -0.18624564436400912
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24800.047,
-        "changePct": 1.31066337238784
+        "price": 24583.734,
+        "changePct": -0.8722281856965768
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6179.77,
-        "changePct": 0.6910137257713539
+        "price": 6212.12,
+        "changePct": 1.2181133255992842
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10853.4,
-        "changePct": 0.6305752504081931
+        "price": 10921.06,
+        "changePct": 1.2579053701349703
       },
       {
         "region": "Asia",
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+        "joke": "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote.",
         "source": "JokeAPI"
       },
       {
-        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+        "joke": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "white-lie",
-    "title": "White lie",
-    "glossZh": "“善意的谎言” 或 “无伤大雅的谎言”。",
-    "interpretationEn": "This phrase appeared in the 19th century and is defined as a harmless or trivial lie told to avoid hurting someone’s feelings or for the sake of kindness. Unlike malicious lies, white lies are considered benign and are not intended for deception or personal gain.",
-    "interpretationZh": "这个短语最早出现在 19 世纪，其定义为一种无恶意、为了好意或避免伤害他人感情而说的谎言。与恶意的谎言相对，白色谎言被认为是善意的，并非为了欺骗或谋取个人利益。",
+    "id": "it-is-always-darkest-before-the-dawn",
+    "title": "It is always darkest before the dawn",
+    "glossZh": "“黎明前的黑暗” 或者 “最黑暗的时刻往往在黎明到来之前”。",
+    "interpretationEn": "This phrase originates from the natural observation that the darkest part of the night is right before dawn. It is used metaphorically to suggest that in the most difficult or challenging times, things will get better soon, and hope or a new beginning is near.",
+    "interpretationZh": "这个短语起源于对自然现象的观察，即夜晚最黑暗的时刻通常是黎明破晓之前。它用来比喻在最艰难、最困难的时刻之后，情况会开始好转，光明和希望即将到来。",
     "examples": [
       {
-        "en": "She told a <em>white lie</em> to spare his feelings.",
-        "zh": "她说了一个善意的谎言来避免伤害他的感情。"
+        "en": "Remember, it’s always darkest before the dawn; things will get better soon.",
+        "zh": "记住，黎明前总是最黑暗的；情况很快就会好转。"
       },
       {
-        "en": "It’s just a <em>white lie</em>; you don’t need to worry about it.",
-        "zh": "这只是一个无伤大雅的谎言，你不用担心。"
+        "en": "Even though things are tough now, it’s always darkest before the dawn.",
+        "zh": "即使现在情况很糟糕，黎明前总是最黑暗的。"
       },
       {
-        "en": "Sometimes a <em>white lie</em> can prevent unnecessary drama.",
-        "zh": "有时候，善意的谎言可以避免不必要的麻烦。"
+        "en": "Don’t lose hope; it’s always darkest before the dawn.",
+        "zh": "不要失去希望，黎明前总是最黑暗的。"
       }
     ]
   },
@@ -146,37 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Thomas Bruce, 1st Earl of Elgin",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Thomas_Bruce.jpg/330px-Thomas_Bruce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Scottish nobleman (1599–1663)",
-        "extract": "Thomas Bruce, 1st Earl of Elgin, 3rd Lord Bruce of Kinloss, of Houghton House in the parish of Maulden in Bedfordshire, was a Scottish nobleman.",
-        "born": 1599,
+        "name": "Joe Lo Truglio",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Joe_Lo_Truglio_The_State-16_%28cropped%29.jpg/330px-Joe_Lo_Truglio_The_State-16_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor and comedian (born 1970)",
+        "extract": "Joe Lo Truglio is an American actor and comedian. Best known for his role as Charles Boyle on the Fox/NBC sitcom Brooklyn Nine-Nine, he also was a cast member on the television series The State and Reno 911!. His notable film roles include Wet Hot American Summer, I Love You, Man, Superbad, Paul, Role Models, and Wanderlust.",
+        "born": 1970,
         "highlights": [
-          "Scottish nobleman",
-          "1st Earl of Elgin",
-          "3rd Lord Bruce of Kinloss"
+          "Starred as Charles Boyle on Brooklyn Nine-Nine",
+          "Cast member on The State and Reno 911!",
+          "Appeared in films like Superbad and Wet Hot American Summer"
         ]
       },
       {
-        "name": "Herta Hammerbacher",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/4/41/Herta_Hammerbacher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "German professor and landscape architect (1900–1985)",
-        "extract": "Herta Hammersbacher (2 December 1900 in Nuremberg – 25 May 1985 in Niederpöcking near Starnberg) was a German landscape architect who taught for more than 20 years at the TU Berlin.",
-        "born": 1900,
+        "name": "Penelope Spheeris",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Penelope_Spheeris.jpg/330px-Penelope_Spheeris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American film director and producer (born 1945)",
+        "extract": "Penelope Spheeris is an American filmmaker. Her best-known works include The Decline of Western Civilization trilogy of music documentaries (1981–98), each covering an aspect of Los Angeles underground culture, and has been referred to as a \"rock 'n roll anthropologist\". She is also known for directing the comedy films Wayne's World, Dudes (1987) and The Beverly Hillbillies (1993).",
+        "born": 1945,
         "highlights": [
-          "German landscape architect",
-          "Taught for over 20 years at TU Berlin"
+          "Directed The Decline of Western Civilization documentary trilogy",
+          "Referred to as a rock 'n roll anthropologist",
+          "Directed the hit comedy film Wayne's World"
         ]
       },
       {
-        "name": "Carol Shea-Porter",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Carol_Shea-Porter_official_photo.jpg/330px-Carol_Shea-Porter_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American politician (born 1952)",
-        "extract": "Carol Shea-Porter is an American politician and member of the Democratic Party who is the former member of the United States House of Representatives for New Hampshire's 1st congressional district. She held the seat from 2007 to 2011, 2013 to 2015, and 2017 to 2019.",
-        "born": 1952,
+        "name": "Pierre Waldeck-Rousseau",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pierre_Waldeck-Rousseau_by_Nadar.jpg/330px-Pierre_Waldeck-Rousseau_by_Nadar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Prime Minister of France from 1899 to 1902",
+        "extract": "Pierre Marie René Ernest Waldeck-Rousseau was a French Republican politician who served as the Prime Minister of France from 1899 to 1902. He served as Minister of the Interior at the same time, having previously occupied the latter office in 1881-1882 and 1883-1885.",
+        "born": 1846,
         "highlights": [
-          "Former US Representative for New Hampshire",
-          "Member of the Democratic Party"
+          "Served as Prime Minister of France from 1899 to 1902",
+          "Held office as Minister of the Interior multiple times",
+          "Prominent French Republican politician"
         ]
       }
     ]
