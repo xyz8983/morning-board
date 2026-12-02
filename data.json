@@ -1,54 +1,58 @@
 {
-  "generatedAt": "2026-12-01T08:49:34.385Z",
+  "generatedAt": "2026-12-02T11:34:32.016Z",
+  "weather": {
+    "location": "New York City",
+    "tempC": 0.7,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 8.7,
+    "lowC": 0.2,
+    "rainChance": 1
+  },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "World",
-          "North Korea",
-          "China"
+          "Business",
+          "Warren Buffett"
         ],
-        "summary": "North Korean leader Kim Jong Un's first state visit to China could reshape regional diplomacy."
-      },
-      {
-        "keywords": [
-          "US Politics",
-          "Weather",
-          "California"
-        ],
-        "summary": "A powerful storm threatens Los Angeles with life-threatening flooding, prompting emergency preparations."
+        "summary": "Legendary billionaire investor Warren Buffett has passed away at the age of 96, marking the end of an era for global financial markets."
       },
       {
         "keywords": [
           "World",
-          "Spain Politics"
+          "Ukraine Conflict"
         ],
-        "summary": "Spain's Prime Minister resigned after an election loss, impacting the country's political future."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Google",
-          "AI"
-        ],
-        "summary": "Google's stock jumped after announcing plans to transform Search into a personal knowledge agent."
+        "summary": "A barrage of Russian drones and missiles damaged the UK ambassador's residence in Kyiv, escalating international tensions."
       },
       {
         "keywords": [
           "Business",
-          "Congress",
-          "US Politics"
+          "Stock Market"
         ],
-        "summary": "Nvidia CEO testimony and a potential government shutdown will dominate Congress's agenda this week."
+        "summary": "US stock markets declined as regulatory scrutiny and lawmaker criticism surrounding Nvidia's leadership rattled investor confidence."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "MLB"
+        ],
+        "summary": "Major League Baseball locked out its players amid a severe salary cap dispute, threatening the entirety of the 2027 season."
       },
       {
         "keywords": [
           "Entertainment",
-          "Legal",
-          "Society"
+          "Michael Caine"
         ],
-        "summary": "A Russell Brand accuser criticized the use of rape myths in court, sparking legal debate."
+        "summary": "Renowned actor Michael Caine has died, prompting widespread tributes from prominent Hollywood stars and colleagues."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Meta"
+        ],
+        "summary": "Meta is reportedly developing a new social application aimed at connecting users for real-world interactions."
       }
     ]
   },
@@ -58,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7344.73,
-        "changePct": 0.647345868236884
+        "price": 7404.2,
+        "changePct": 0.8096962039448728
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24479.207,
-        "changePct": 1.449292359974299
+        "price": 24800.047,
+        "changePct": 1.31066337238784
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6106.31,
-        "changePct": 0.23341743145620392
+        "price": 6179.77,
+        "changePct": 0.6910137257713539
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10742.78,
-        "changePct": 0.44524813093026006
+        "price": 10853.4,
+        "changePct": 0.6305752504081931
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3653.2224,
-        "changePct": -0.5788500517159904
+        "price": 3667.755,
+        "changePct": -0.18329074238873075
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4082.2678,
-        "changePct": -0.7789532180850172
+        "price": 4076.092,
+        "changePct": -0.15128355861416
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22800.89,
-        "changePct": -0.4433590671382943
+        "price": 22663.35,
+        "changePct": -1.0437770713986434
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
+        "joke": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I'd tell you a joke about NAT but I would have to translate.",
+        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "second-rate-or-third--or-fourth-rate",
-    "title": "Second-rate (or third- or fourth-rate)",
-    "glossZh": "“二流的”（或者 “三流的” 或 “四流的”），意指某物或某人不够优质或处于下层次的水平。",
-    "interpretationEn": "This idiom originates from the grading system for objects or works of art, where “first-rate” is the highest level, followed by “second-rate”. When something or someone is referred to as “second-rate” or a lower rank, it generally means their quality or capability is not top-notch. Such phrases are used to describe the evaluation of goods, services, or individual competence in a specific field.",
-    "interpretationZh": "这个短语源自于物品或艺术作品的分类习惯，其中 “第一流” 是最高等级，接下来是 “第二流”。当一个物品或人被称为 “第二流” 或更低级别时，通常意味着他们的质量或者能力未能达到最佳水平。这类短语用于表达对商品、服务或某个领域内个体能力的评价。",
+    "id": "white-lie",
+    "title": "White lie",
+    "glossZh": "“善意的谎言” 或 “无伤大雅的谎言”。",
+    "interpretationEn": "This phrase appeared in the 19th century and is defined as a harmless or trivial lie told to avoid hurting someone’s feelings or for the sake of kindness. Unlike malicious lies, white lies are considered benign and are not intended for deception or personal gain.",
+    "interpretationZh": "这个短语最早出现在 19 世纪，其定义为一种无恶意、为了好意或避免伤害他人感情而说的谎言。与恶意的谎言相对，白色谎言被认为是善意的，并非为了欺骗或谋取个人利益。",
     "examples": [
       {
-        "en": "The movie was <em>second-rate</em> and barely kept my attention.",
-        "zh": "这部电影真是二流，几乎没有吸引我的注意力。"
+        "en": "She told a <em>white lie</em> to spare his feelings.",
+        "zh": "她说了一个善意的谎言来避免伤害他的感情。"
       },
       {
-        "en": "They hired a <em>third-rate</em> contractor who did a poor job.",
-        "zh": "他们雇了一个三流的承包商，结果工作做得很差。"
+        "en": "It’s just a <em>white lie</em>; you don’t need to worry about it.",
+        "zh": "这只是一个无伤大雅的谎言，你不用担心。"
       },
       {
-        "en": "His <em>fourth-rate</em> performance at the concert was disappointing.",
-        "zh": "他在音乐会上的四流表演真让人失望。"
+        "en": "Sometimes a <em>white lie</em> can prevent unnecessary drama.",
+        "zh": "有时候，善意的谎言可以避免不必要的麻烦。"
       }
     ]
   },
@@ -142,25 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Verónica Forqué",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Preg%C3%B3n_de_%22La_Noche_de_los_Teatros%22_%2846785085594%29_%28cropped%29.jpg/330px-Preg%C3%B3n_de_%22La_Noche_de_los_Teatros%22_%2846785085594%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Spanish actress (1955–2021)",
-        "extract": "Verónica Forqué Vázquez-Vigo was a Spanish stage, film and television actress. She was a four-time Goya Award winner, the most award-winning actress alongside Carmen Maura. She had a knack for characters \"between ridiculous and tender, stunned and vehement\".",
-        "born": 1955
+        "name": "Thomas Bruce, 1st Earl of Elgin",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Thomas_Bruce.jpg/330px-Thomas_Bruce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Scottish nobleman (1599–1663)",
+        "extract": "Thomas Bruce, 1st Earl of Elgin, 3rd Lord Bruce of Kinloss, of Houghton House in the parish of Maulden in Bedfordshire, was a Scottish nobleman.",
+        "born": 1599,
+        "highlights": [
+          "Scottish nobleman",
+          "1st Earl of Elgin",
+          "3rd Lord Bruce of Kinloss"
+        ]
       },
       {
-        "name": "George Foster (baseball)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/George_Foster_%285937514923%29_%28cropped%29.jpg/330px-George_Foster_%285937514923%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American baseball player and scout (born 1948)",
-        "extract": "George Arthur Foster is an American former professional baseball player and scout. He played in Major League Baseball as an outfielder from 1969 through 1986, most notably as an integral member of the Cincinnati Reds, with whom he won two World Series championships, in 1975 and 1976. He also played for the San Francisco Giants, New York Mets and the Chicago White Sox.",
-        "born": 1948
+        "name": "Herta Hammerbacher",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/4/41/Herta_Hammerbacher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "German professor and landscape architect (1900–1985)",
+        "extract": "Herta Hammersbacher (2 December 1900 in Nuremberg – 25 May 1985 in Niederpöcking near Starnberg) was a German landscape architect who taught for more than 20 years at the TU Berlin.",
+        "born": 1900,
+        "highlights": [
+          "German landscape architect",
+          "Taught for over 20 years at TU Berlin"
+        ]
       },
       {
-        "name": "Salvatore Schillaci",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Salvatore_Schillaci.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Italian footballer (1964–2024)",
-        "extract": "Salvatore Schillaci, also known as Totò Schillaci, was an Italian professional footballer who played as a striker. During his club career, he played for Messina (1982–1989), Juventus (1989–1992), Internazionale (1992–1994) and Júbilo Iwata (1994–1997).",
-        "born": 1964
+        "name": "Carol Shea-Porter",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Carol_Shea-Porter_official_photo.jpg/330px-Carol_Shea-Porter_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American politician (born 1952)",
+        "extract": "Carol Shea-Porter is an American politician and member of the Democratic Party who is the former member of the United States House of Representatives for New Hampshire's 1st congressional district. She held the seat from 2007 to 2011, 2013 to 2015, and 2017 to 2019.",
+        "born": 1952,
+        "highlights": [
+          "Former US Representative for New Hampshire",
+          "Member of the Democratic Party"
+        ]
       }
     ]
   }
