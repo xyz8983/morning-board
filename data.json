@@ -1,23 +1,40 @@
 {
-  "generatedAt": "2026-12-03T15:37:24.738Z",
+  "generatedAt": "2026-12-03T20:03:41.876Z",
+  "weather": {
+    "location": "New York City",
+    "tempC": 12.5,
+    "condition": "Fog",
+    "code": 45,
+    "highC": 12.9,
+    "lowC": 3,
+    "rainChance": 0
+  },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
           "Business",
-          "Cybersecurity",
-          "AI"
+          "Artificial Intelligence",
+          "Nvidia"
         ],
-        "summary": "U.S. agencies and tech giants urge critical cybersecurity upgrades to address growing risks from advanced artificial intelligence."
+        "summary": "Nvidia's CEO testified before Congress as lawmakers examine the immense economic and societal influence of the artificial intelligence boom."
       },
       {
         "keywords": [
-          "US/Politics",
-          "Sanctions",
-          "Energy"
+          "World",
+          "Vatican",
+          "Abuse Investigation"
         ],
-        "summary": "New Jersey blocks Russian diesel tankers, challenging a controversial trade agreement as illegal."
+        "summary": "The Vatican reported a surge in abuse cases within religious orders, highlighting systemic oversight failures among superiors."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Cybersecurity",
+          "Encryption"
+        ],
+        "summary": "Technology companies warned that rapid advances in artificial intelligence are threatening global encryption standards and digital security."
       },
       {
         "keywords": [
@@ -25,31 +42,23 @@
           "Israel Politics",
           "Netanyahu"
         ],
-        "summary": "Gadi Eisenkot overcomes political hurdles in Israel to unify opposition efforts aimed at ousting Prime Minister Netanyahu."
+        "summary": "Gadi Eisenkot advanced efforts to unite political opposition against Israeli Prime Minister Benjamin Netanyahu amid coalition struggles."
       },
       {
         "keywords": [
-          "Tech",
-          "Apple",
-          "Hardware"
+          "US/Politics",
+          "Legal Battle",
+          "Jared Kushner"
         ],
-        "summary": "Apple faces retail screen shortages, further complicating the rocky rollout of its new iPhone Duo."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Tribute",
-          "Cinema"
-        ],
-        "summary": "Vin Diesel published an emotional public tribute honoring legendary actor Michael Caine for his mentorship."
+        "summary": "Jared Kushner filed a lawsuit against a book publisher over claims regarding billions in questionable Gulf payments."
       },
       {
         "keywords": [
           "Sports",
-          "College Football",
-          "Alabama"
+          "NBA",
+          "Sacramento Kings"
         ],
-        "summary": "Coach Kalen DeBoer addressed frustrated Alabama fans after an Iron Bowl defeat, acknowledging their anger over the loss."
+        "summary": "The Sacramento Kings fired coach Doug Christie following a disastrous start to the NBA season."
       }
     ]
   },
@@ -59,29 +68,29 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7375.49,
-        "changePct": -0.3481839578666394
+        "price": 7393.79,
+        "changePct": -0.10092876077857357
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24670.227,
-        "changePct": -0.07608647928074179
+        "price": 24717.09,
+        "changePct": 0.11372670562921408
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6213.17,
-        "changePct": 0.041541946900373834
+        "price": 6221.01,
+        "changePct": 0.16777794058213588
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10926.57,
-        "changePct": 0.022610558306856814
+        "price": 10926.52,
+        "changePct": 0.02215285469741281
       },
       {
         "region": "Asia",
@@ -109,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+        "joke": "To whoever stole my copy of Microsoft Office, I will find you. You have my Word!",
         "source": "JokeAPI"
       },
       {
-        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
+        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "beat-someone-to-the-draw",
-    "title": "Beat someone to the draw",
-    "glossZh": "“抢在别人前面” 或 “抢先一步”。",
-    "interpretationEn": "This idiom originates from the Wild West era in the United States, where in a duel, the one who could draw their pistol faster and shoot would win. Thus, the phrase is used to indicate getting ahead of someone in doing something, acting first.",
-    "interpretationZh": "这个短语起源于美国西部的牛仔时期，在决斗中，谁能够更快地从枪套里拔出手枪并射击，就能赢得比赛。因此，这个短语用来表示在某件事情上抢在别人前面，先发制人。",
+    "id": "spin-doctor",
+    "title": "Spin doctor",
+    "glossZh": "“政治公关” 或 “新闻发言人”。",
+    "interpretationEn": "This phrase originates from the field of politics and public relations, particularly referring to professionals who skillfully manage and manipulate adverse news events or scandals to change public perception and minimize negative impact. The term “<em>spin</em>” here represents the twisting or transforming of facts and events.",
+    "interpretationZh": "这个短语起源于政治和公关行业，尤其是指那些专门负责将不利新闻事件或丑闻通过巧妙用词或信息操控得体处理，以改变公众看法、减少负面影响的专业人员。“<em>Spin</em>” 这个词本身在这里代表了扭曲或转变事实、事件的含义。",
     "examples": [
       {
-        "en": "I wanted to surprise her with a gift, but her friend <em>beat me to the draw</em>.",
-        "zh": "我本想送她一份礼物，但她的朋友抢先一步。"
+        "en": "The politician hired a <em>spin doctor</em> to handle the press after the scandal broke.",
+        "zh": "政客在丑闻曝光后雇了一位政治公关来处理媒体。"
       },
       {
-        "en": "He tried to make the proposal, but his colleague <em>beat him to the draw</em>.",
-        "zh": "他打算提出提案，但他的同事抢先一步。"
+        "en": "Every major company has a <em>spin doctor</em> to manage its public image.",
+        "zh": "每个大公司都有一名新闻发言人来管理其公共形象。"
       },
       {
-        "en": "I was going to buy that last ticket, but someone <em>beat me to the draw</em>.",
-        "zh": "我本想买最后一张票，但有人抢先一步。"
+        "en": "The CEO’s <em>spin doctor</em> issued a statement to clarify the misunderstanding.",
+        "zh": "总裁的新闻发言人发布了一份声明来澄清误会。"
       }
     ]
   },
@@ -143,37 +152,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Alice Schwarzer",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2022-11-29-Alice_Schwarzer-Maischberger-3441.jpg/330px-2022-11-29-Alice_Schwarzer-Maischberger-3441.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German journalist, publisher and feminist",
-        "extract": "Alice Sophie Schwarzer is a German journalist and prominent feminist. She is founder and publisher of the German feminist journal Emma. Beginning in France, she became a forerunner of feminist positions against anti-abortion laws, for economic self-sufficiency for women, against pornography, prostitution, female genital mutilation, and for a position on women in Islam. She authored many books, including biographies of Romy Schneider, Marion Dönhoff, and herself.",
-        "born": 1942,
+        "name": "Abdul Haris Nasution",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abdul_Haris_Nasution.jpg/330px-Abdul_Haris_Nasution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Indonesian army general (1918–2000)",
+        "extract": "Abdul Haris Nasution was a high-ranking Indonesian general and politician. He served in the military during the Indonesian National Revolution and remained in the military during the subsequent turmoil of the Parliamentary democracy and Guided Democracy. Following the fall of President Sukarno from power, he became the Speaker of the People's Consultative Assembly under President Suharto. Born into a Batak Muslim family, in the village of Hutapungkut, Dutch East Indies, he studied teaching and enrolled at a military academy in Bandung.",
+        "born": 1918,
         "highlights": [
-          "Prominent German journalist and feminist",
-          "Founder and publisher of the journal Emma",
-          "Authored many books including biographies"
+          "Indonesian general and politician",
+          "Speaker of the People's Consultative Assembly",
+          "Served in Indonesian National Revolution"
         ]
       },
       {
-        "name": "Moyra Fraser",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/6/6c/Moyra_Fraser.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Australian-born English actress and ballet dancer (1923–2009)",
-        "extract": "Moyra Fraser was an Australian-born English actress and ballet dancer, who is best known for playing Penny in the long-running sitcom As Time Goes By.",
-        "born": 1923,
+        "name": "David Villa",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg/330px-Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Spanish professional footballer (born 1981)",
+        "extract": "David Villa Sánchez is a Spanish former professional footballer who played as a striker. Regarded as one of the best strikers of his generation, he is the all-time top goalscorer of the Spain national team. Villa is currently the vice-president of Spanish Tercera Federación club CF Benidorm and a member of the Board of Directors of La Liga club Atlético Madrid.",
+        "born": 1981,
         "highlights": [
-          "Australian-born English actress and ballet dancer",
-          "Played Penny in sitcom As Time Goes By"
+          "Spanish former professional footballer and striker",
+          "All-time top goalscorer of Spain national team",
+          "Vice-president of CF Benidorm"
         ]
       },
       {
-        "name": "William Gropper",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/William_Gropper_1939.jpg/330px-William_Gropper_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American cartoonist and muralist (1897–1977)",
-        "extract": "William Victor Gropper was an American cartoonist, painter, lithographer, and muralist. A committed radical, Gropper is best known for the political work which he contributed to such left wing publications as The Revolutionary Age, The Liberator, The New Masses, The Worker, and Morgen Freiheit.",
-        "born": 1897,
+        "name": "Jean-Luc Godard",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jean-Luc_Godard_at_Berkeley%2C_1968.jpg/330px-Jean-Luc_Godard_at_Berkeley%2C_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "French and Swiss film director (1930–2022)",
+        "extract": "Jean-Luc Godard was a French and Swiss film director, screenwriter, and film critic. He rose to prominence as a pioneer of the French New Wave film movement of the 1960s, alongside such filmmakers as François Truffaut, Agnès Varda, Éric Rohmer and Jacques Demy. He was arguably the most influential French filmmaker of the post-war era. According to AllMovie, his work \"revolutionized the motion picture form\" through its experimentation with narrative, continuity, sound, and camerawork.",
+        "born": 1930,
         "highlights": [
-          "American cartoonist, painter, lithographer, and muralist",
-          "Committed radical contributing to left-wing publications"
+          "Pioneer of the French New Wave",
+          "Influential French filmmaker of post-war era",
+          "Revolutionized the motion picture form"
         ]
       }
     ]
