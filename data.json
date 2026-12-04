@@ -1,66 +1,13 @@
 {
-  "generatedAt": "2026-12-03T20:03:41.876Z",
+  "generatedAt": "2026-12-04T21:22:35.623Z",
   "weather": {
     "location": "New York City",
-    "tempC": 12.5,
-    "condition": "Fog",
-    "code": 45,
-    "highC": 12.9,
-    "lowC": 3,
-    "rainChance": 0
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "Business",
-          "Artificial Intelligence",
-          "Nvidia"
-        ],
-        "summary": "Nvidia's CEO testified before Congress as lawmakers examine the immense economic and societal influence of the artificial intelligence boom."
-      },
-      {
-        "keywords": [
-          "World",
-          "Vatican",
-          "Abuse Investigation"
-        ],
-        "summary": "The Vatican reported a surge in abuse cases within religious orders, highlighting systemic oversight failures among superiors."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Cybersecurity",
-          "Encryption"
-        ],
-        "summary": "Technology companies warned that rapid advances in artificial intelligence are threatening global encryption standards and digital security."
-      },
-      {
-        "keywords": [
-          "World",
-          "Israel Politics",
-          "Netanyahu"
-        ],
-        "summary": "Gadi Eisenkot advanced efforts to unite political opposition against Israeli Prime Minister Benjamin Netanyahu amid coalition struggles."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Legal Battle",
-          "Jared Kushner"
-        ],
-        "summary": "Jared Kushner filed a lawsuit against a book publisher over claims regarding billions in questionable Gulf payments."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "NBA",
-          "Sacramento Kings"
-        ],
-        "summary": "The Sacramento Kings fired coach Doug Christie following a disastrous start to the NBA season."
-      }
-    ]
+    "tempC": 13.1,
+    "condition": "Light rain",
+    "code": 61,
+    "highC": 15.6,
+    "lowC": 6.6,
+    "rainChance": 65
   },
   "market": {
     "indices": [
@@ -68,50 +15,50 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7393.79,
-        "changePct": -0.10092876077857357
+        "price": 7297.07,
+        "changePct": -1.4705683785265402
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24717.09,
-        "changePct": 0.11372670562921408
+        "price": 24186.78,
+        "changePct": -2.3664454313604137
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6221.01,
-        "changePct": 0.16777794058213588
+        "price": 6201.54,
+        "changePct": -0.312971687877053
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10926.52,
-        "changePct": 0.02215285469741281
+        "price": 10976.26,
+        "changePct": 0.4552227058569405
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3664.021,
-        "changePct": 0.295656982059673
+        "price": 3618.689,
+        "changePct": -1.3376320632540426
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4059.932,
-        "changePct": -0.3964581761157576
+        "price": 4005.7913,
+        "changePct": -1.3335468344251318
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22536.62,
-        "changePct": -1.1590770539759503
+        "price": 22272.52,
+        "changePct": -1.7242855188785342
       }
     ]
   },
@@ -122,29 +69,29 @@
         "source": "JokeAPI"
       },
       {
-        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "spin-doctor",
-    "title": "Spin doctor",
-    "glossZh": "“政治公关” 或 “新闻发言人”。",
-    "interpretationEn": "This phrase originates from the field of politics and public relations, particularly referring to professionals who skillfully manage and manipulate adverse news events or scandals to change public perception and minimize negative impact. The term “<em>spin</em>” here represents the twisting or transforming of facts and events.",
-    "interpretationZh": "这个短语起源于政治和公关行业，尤其是指那些专门负责将不利新闻事件或丑闻通过巧妙用词或信息操控得体处理，以改变公众看法、减少负面影响的专业人员。“<em>Spin</em>” 这个词本身在这里代表了扭曲或转变事实、事件的含义。",
+    "id": "scot-free",
+    "title": "Scot-free",
+    "glossZh": "“毫无损伤地” 或 “毫发无损地”。",
+    "interpretationEn": "This phrase originates from Old English “scot,” which means payment or tax. In medieval England, “<em>scot</em>” referred to the obligation of paying a tax for protection or services. If someone managed to evade this responsibility without any punishment or harm, they were said to be “scot-free.”",
+    "interpretationZh": "这个短语源于古英语中的 “<em>scot</em>”，意为支付或征税。在中世纪的英国，“<em>scot</em>” 是指支付税费以换取保护或服务的义务。如果有人能逃脱这种责任，且没有受到任何惩罚或伤害，就被称为 “scot-free”。",
     "examples": [
       {
-        "en": "The politician hired a <em>spin doctor</em> to handle the press after the scandal broke.",
-        "zh": "政客在丑闻曝光后雇了一位政治公关来处理媒体。"
+        "en": "After the trial, he walked away <em>scot-free</em>, despite all the evidence against him.",
+        "zh": "尽管有大量证据对他不利，审判结束后，他还是毫发无损地离开了。"
       },
       {
-        "en": "Every major company has a <em>spin doctor</em> to manage its public image.",
-        "zh": "每个大公司都有一名新闻发言人来管理其公共形象。"
+        "en": "The children broke the vase but managed to get away <em>scot-free</em> because no one saw them.",
+        "zh": "孩子们打碎了花瓶，但因为没人看见，他们毫无损伤地逃脱了。"
       },
       {
-        "en": "The CEO’s <em>spin doctor</em> issued a statement to clarify the misunderstanding.",
-        "zh": "总裁的新闻发言人发布了一份声明来澄清误会。"
+        "en": "It’s surprising how he often gets off <em>scot-free</em>, despite his numerous mistakes.",
+        "zh": "令人惊讶的是，尽管他犯了那么多错误，他却总能毫发无损。"
       }
     ]
   },
@@ -152,39 +99,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Abdul Haris Nasution",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abdul_Haris_Nasution.jpg/330px-Abdul_Haris_Nasution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Indonesian army general (1918–2000)",
-        "extract": "Abdul Haris Nasution was a high-ranking Indonesian general and politician. He served in the military during the Indonesian National Revolution and remained in the military during the subsequent turmoil of the Parliamentary democracy and Guided Democracy. Following the fall of President Sukarno from power, he became the Speaker of the People's Consultative Assembly under President Suharto. Born into a Batak Muslim family, in the village of Hutapungkut, Dutch East Indies, he studied teaching and enrolled at a military academy in Bandung.",
-        "born": 1918,
+        "name": "Dick Ricketts",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dick_Ricketts_Cardinals.jpg/330px-Dick_Ricketts_Cardinals.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American baseball and basketball player (1933–1988)",
+        "extract": "Richard James Ricketts Jr. was an American professional basketball and baseball player. Ricketts was the No. 1 overall pick of the 1955 NBA draft by the St. Louis Hawks out of Duquesne University. Ricketts played professional basketball and baseball simultaneously and retired from basketball to play baseball. He pitched for the St. Louis Cardinals in 1959 and had a 10-season pitching career. He is one of 13 athletes to play in both the NBA and MLB.",
+        "born": 1933,
         "highlights": [
-          "Indonesian general and politician",
-          "Speaker of the People's Consultative Assembly",
-          "Served in Indonesian National Revolution"
+          "No. 1 overall pick in the 1955 NBA draft",
+          "Played both professional basketball and baseball",
+          "Pitched for the St. Louis Cardinals"
         ]
       },
       {
-        "name": "David Villa",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg/330px-Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Spanish professional footballer (born 1981)",
-        "extract": "David Villa Sánchez is a Spanish former professional footballer who played as a striker. Regarded as one of the best strikers of his generation, he is the all-time top goalscorer of the Spain national team. Villa is currently the vice-president of Spanish Tercera Federación club CF Benidorm and a member of the Board of Directors of La Liga club Atlético Madrid.",
-        "born": 1981,
+        "name": "Peta Hiku",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Peta_Hiku_Kiwis.jpg/330px-Peta_Hiku_Kiwis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "New Zealand international rugby league footballer (born 1992)",
+        "extract": "Peta Hiku is a New Zealand rugby league footballer who plays as a centre, winger and fullback for Hull Kingston Rovers in the Super League, and New Zealand and the New Zealand Māori at international level.",
+        "born": 1992,
         "highlights": [
-          "Spanish former professional footballer and striker",
-          "All-time top goalscorer of Spain national team",
-          "Vice-president of CF Benidorm"
+          "New Zealand rugby league footballer",
+          "Plays for Hull Kingston Rovers",
+          "Represents New Zealand at the international level"
         ]
       },
       {
-        "name": "Jean-Luc Godard",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jean-Luc_Godard_at_Berkeley%2C_1968.jpg/330px-Jean-Luc_Godard_at_Berkeley%2C_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "French and Swiss film director (1930–2022)",
-        "extract": "Jean-Luc Godard was a French and Swiss film director, screenwriter, and film critic. He rose to prominence as a pioneer of the French New Wave film movement of the 1960s, alongside such filmmakers as François Truffaut, Agnès Varda, Éric Rohmer and Jacques Demy. He was arguably the most influential French filmmaker of the post-war era. According to AllMovie, his work \"revolutionized the motion picture form\" through its experimentation with narrative, continuity, sound, and camerawork.",
-        "born": 1930,
+        "name": "Wally George",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/d/db/Wallygeorge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American television and radio commentator (1931–2003)",
+        "extract": "Wally George was an American conservative radio and television commentator. Calling himself the \"Father of Combat TV,\" he was a fixture on Southern California television for three decades (1975–2003), most notably as the host of Hot Seat, which began as a local show on KDOC Channel 56, a local Southern California based UHF TV station in Anaheim, Orange County in 1983. His other nicknames were \"Mr. Conservative\" and \"Mr. America\" in the 1980s–1990s and he represented the strong conservative fan base of Orange County and the Coachella Valley of California where he was also on their local TV stations.",
+        "born": 1931,
         "highlights": [
-          "Pioneer of the French New Wave",
-          "Influential French filmmaker of post-war era",
-          "Revolutionized the motion picture form"
+          "American conservative radio and television commentator",
+          "Called himself the Father of Combat TV",
+          "Most notably hosted Hot Seat on KDOC Channel 56"
         ]
       }
     ]
