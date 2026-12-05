@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T01:30:23.804Z",
+  "generatedAt": "2026-12-05T21:08:42.839Z",
   "weather": {
     "location": "New York City",
-    "tempC": 13.1,
-    "condition": "Light drizzle",
-    "code": 51,
-    "highC": 15.6,
-    "lowC": 6.6,
-    "rainChance": 64
+    "tempC": 16.8,
+    "condition": "Heavy drizzle",
+    "code": 55,
+    "highC": 19.4,
+    "lowC": 7.4,
+    "rainChance": 88
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,44 +15,44 @@
       {
         "keywords": [
           "World",
-          "Nuclear Research"
+          "Gambia Election"
         ],
-        "summary": "An explosion at a Russian nuclear research center killed five, though authorities report zero radiation leaks."
+        "summary": "Gambian voters head to the polls as incumbent President Adama Barrow campaigns for a controversial third term."
+      },
+      {
+        "keywords": [
+          "World",
+          "Artificial Intelligence"
+        ],
+        "summary": "The head of British intelligence warns that rapid advancements in artificial intelligence pose severe cyber security risks globally."
       },
       {
         "keywords": [
           "Business",
-          "Nvidia Stock"
+          "Nvidia"
         ],
-        "summary": "Nvidia shares dropped further following a regulatory filing delay, signaling ongoing market volatility for the chipmaker."
+        "summary": "Nvidia CEO Jensen Huang struggled to recall key details during a closed congressional hearing regarding Megaspeed."
       },
       {
         "keywords": [
           "Tech",
-          "Bankruptcy"
+          "Foldable Phones"
         ],
-        "summary": "The game studio founded by PUBG's creator filed for bankruptcy after its generative AI game failed."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "F-16 Crash"
-        ],
-        "summary": "A military pilot was successfully rescued after an F-16 fighter jet crashed near the Strait of Hormuz."
+        "summary": "New iPhone applications are specifically designed to maximize the utility and functionality of foldable screen technology."
       },
       {
         "keywords": [
           "Entertainment",
-          "Legal News"
+          "Box Office"
         ],
-        "summary": "Actress Jaime Pressly was arrested in California on suspicion of driving under the influence."
+        "summary": "The box office faces a slow weekend as older franchises and sequels struggle to generate major ticket sales."
       },
       {
         "keywords": [
           "Sports",
           "College Football"
         ],
-        "summary": "Ohio State withdrew from bowl consideration due to roster depletion from injuries, the transfer portal, and drafts."
+        "summary": "The Texas and Georgia football programs face off in the SEC championship game with high postseason stakes."
       }
     ]
   },
@@ -70,7 +70,7 @@
         "name": "Nasdaq",
         "symbol": "^IXIC",
         "price": 24186.78,
-        "changePct": -2.3664454313604137
+        "changePct": -2.366366608807981
       },
       {
         "region": "Europe",
@@ -84,61 +84,61 @@
         "name": "FTSE 100",
         "symbol": "^FTSE",
         "price": 10976.26,
-        "changePct": 0.4552227058569405
+        "changePct": 0.4554065803322218
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3618.689,
-        "changePct": -1.3376320632540426
+        "changePct": -1.2371930284223376
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4005.7913,
-        "changePct": -1.3335468344251318
+        "price": 4005.791,
+        "changePct": -1.333495897712514
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22272.52,
-        "changePct": -1.7242855188785342
+        "changePct": -1.1717827888856267
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Never date a baker. They're too kneady.",
+        "joke": "Oysters hate to give away their pearls because they are shellfish.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "winging-it",
-    "title": "Winging it",
-    "glossZh": "“即兴发挥” 或 “临时应付”。",
-    "interpretationEn": "This phrase originates from the theater, where it referred to actors who had not rehearsed enough and had to quickly learn their lines in the wings (<em>the areas of the stage out of sight of the audience</em>) and then perform impromptu. In modern usage, it broadly applies to situations where someone acts without full preparation and improvises.",
-    "interpretationZh": "这个短语来源于戏剧领域，最初是指那些没有充分排练、靠在舞台后面迅速学习台词，然后即兴表演的演员。他们在舞台背后的 “翼” 区域准备，因此有了这个说法。在现代用法中，它广泛适用于尚未做好充分准备而即兴完成任务的情境。",
+    "id": "small-world",
+    "title": "Small world",
+    "glossZh": "“世界真小”。",
+    "interpretationEn": "This phrase is used to express surprise when two people meet unexpectedly or discover they have an unforeseen connection. It highlights the astonishment of finding a familiar face or a shared experience in a vast world, making the world seem smaller.",
+    "interpretationZh": "这个短语用来表示当两个人在意想不到的地方遇见，或者发现彼此有某种出乎意料的联系时。这种情况让人感到惊讶，因为原本认为世界很大，不容易遇到熟人或有共同点的人。但通过这种偶然的相遇或发现，反而让人感觉世界变小了。",
     "examples": [
       {
-        "en": "I forgot my speech notes, so I had to <em>wing it</em> during the presentation.",
-        "zh": "我忘了带演讲稿，只好在演讲期间即兴发挥。"
+        "en": "I can’t believe I ran into my old college roommate in Tokyo. <em>Small world</em>!",
+        "zh": "我简直不敢相信我在东京遇见了我以前的大学室友。世界真小！"
       },
       {
-        "en": "She didn’t study for the test and decided to <em>wing it</em> instead.",
-        "zh": "她没有准备考试，决定即兴应付。"
+        "en": "You know John? <em>Small world</em>, I went to high school with him.",
+        "zh": "你认识约翰？世界真小，我和他是高中同学。"
       },
       {
-        "en": "We had no rehearsal, so we just <em>winged it</em> at the wedding ceremony.",
-        "zh": "我们没有排练，所以在婚礼上只能即兴发挥。"
+        "en": "Meeting an old friend on the other side of the globe really makes you think, <em>small world</em>.",
+        "zh": "在地球的另一边遇见一个老朋友真让人觉得，世界真小。"
       }
     ]
   },
@@ -146,38 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "LeGarrette Blount",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LeGarrette_Blount_speaks_at_7vs7_football_camp%2C_Keesler_AFB%2C_Mississippi_2017-07-08_%28cropped%29.jpg/330px-LeGarrette_Blount_speaks_at_7vs7_football_camp%2C_Keesler_AFB%2C_Mississippi_2017-07-08_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American football player (born 1986)",
-        "extract": "LeGarrette Montez Blount is an American former professional football player who was a running back in the National Football League (NFL) for nine seasons. He played college football at the University of Oregon after transferring from East Mississippi Community College. Not selected in the 2010 NFL draft, he began his NFL career as an undrafted free agent.",
-        "born": 1986,
+        "name": "Francisco Javier Arana",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Francisco_Javier_Arana_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Guatemalan military leader (1905–1949)",
+        "extract": "Francisco Javier Arana Castro was a Guatemalan military leader and one of the three members of the revolutionary junta that ruled Guatemala from 20 October 1944 to 15 March 1945 during the early part of the Guatemalan Revolution. A major in the Guatemalan army under the dictator Jorge Ubico, he allied with a progressive faction of the army to topple Ubico's successor Federico Ponce Vaides. He led the three-man junta that oversaw the transition to a democratic government, although he was personally reluctant to allow the elected President Juan José Arévalo to take office in 1945. He served as the Chief of the Armed Forces in the new government until 1949. On 18 July 1949 he was killed in a shootout with supporters of the Arévalo government after he threatened to launch a coup.",
+        "born": 1905,
         "highlights": [
-          "Former NFL running back for nine seasons",
-          "Played college football at University of Oregon",
-          "Began career as an undrafted free agent"
+          "Guatemalan military leader and revolutionary junta member",
+          "Helped topple successor to dictator Jorge Ubico",
+          "Served as Chief of the Armed Forces"
         ]
       },
       {
-        "name": "Clyde Cessna",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Clyde_Vernon_Cessna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American aircraft designer (1879–1954)",
-        "extract": "Clyde Vernon Cessna was an American aircraft designer, aviator, and early aviation entrepreneur. He is best known as the principal founder of the Cessna Aircraft Corporation, which he started in 1927 in Wichita, Kansas.",
-        "born": 1879,
+        "name": "Lauren London",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lauren_London.jpg/330px-Lauren_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actress (born 1984)",
+        "extract": "Lauren Nicole London is an American actress. She is known for her roles in films and televisions shows including ATL (2006), This Christmas (2007), Madea's Big Happy Family (2011), Baggage Claim (2013), The Game (2013–2015), Games People Play (2019), Without Remorse (2021), and You People (2023).",
+        "born": 1984,
         "highlights": [
-          "American aircraft designer, aviator, and entrepreneur",
-          "Principal founder of Cessna Aircraft Corporation"
+          "Starred in the 2006 film ATL",
+          "Acted in television show The Game",
+          "Appeared in the 2023 film You People"
         ]
       },
       {
-        "name": "Lisa Marie (actress)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lisa_Marie_Actress_reading_the_book_Unbound_02.jpg/330px-Lisa_Marie_Actress_reading_the_book_Unbound_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actress and model (born 1968)",
-        "extract": "Lisa Marie Smith, known professionally as Lisa Marie, is an American actress, model and producer. She is best known for her roles with Tim Burton: as Vampira in Ed Wood (1994), the Martian Girl in Mars Attacks! (1996), Lady Crane in Sleepy Hollow (1999), and Nova in Planet of the Apes (2001).",
-        "born": 1968,
+        "name": "Francesco Geminiani",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Francesco_Geminiani.jpg/330px-Francesco_Geminiani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Italian composer and violinist (1687–1762)",
+        "extract": "Francesco Xaverio Geminiani was an Italian violinist, composer, and music theorist. BBC Radio 3 once described him as \"now largely forgotten, but in his time considered almost a musical god, deemed to be the equal of Handel and Corelli\".",
+        "born": 1687,
         "highlights": [
-          "Played Vampira in Ed Wood",
-          "Starred as Martian Girl in Mars Attacks!",
-          "Appeared in Sleepy Hollow and Planet of the Apes"
+          "Italian violinist, composer, and music theorist",
+          "Considered the equal of Handel and Corelli"
         ]
       }
     ]
