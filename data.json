@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-04T21:22:35.623Z",
+  "generatedAt": "2026-12-05T01:30:23.804Z",
   "weather": {
     "location": "New York City",
     "tempC": 13.1,
-    "condition": "Light rain",
-    "code": 61,
+    "condition": "Light drizzle",
+    "code": 51,
     "highC": 15.6,
     "lowC": 6.6,
-    "rainChance": 65
+    "rainChance": 64
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Nuclear Research"
+        ],
+        "summary": "An explosion at a Russian nuclear research center killed five, though authorities report zero radiation leaks."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Nvidia Stock"
+        ],
+        "summary": "Nvidia shares dropped further following a regulatory filing delay, signaling ongoing market volatility for the chipmaker."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Bankruptcy"
+        ],
+        "summary": "The game studio founded by PUBG's creator filed for bankruptcy after its generative AI game failed."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "F-16 Crash"
+        ],
+        "summary": "A military pilot was successfully rescued after an F-16 fighter jet crashed near the Strait of Hormuz."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Legal News"
+        ],
+        "summary": "Actress Jaime Pressly was arrested in California on suspicion of driving under the influence."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football"
+        ],
+        "summary": "Ohio State withdrew from bowl consideration due to roster depletion from injuries, the transfer portal, and drafts."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -65,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "To whoever stole my copy of Microsoft Office, I will find you. You have my Word!",
+        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
         "source": "JokeAPI"
       },
       {
-        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+        "joke": "Never date a baker. They're too kneady.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "scot-free",
-    "title": "Scot-free",
-    "glossZh": "“毫无损伤地” 或 “毫发无损地”。",
-    "interpretationEn": "This phrase originates from Old English “scot,” which means payment or tax. In medieval England, “<em>scot</em>” referred to the obligation of paying a tax for protection or services. If someone managed to evade this responsibility without any punishment or harm, they were said to be “scot-free.”",
-    "interpretationZh": "这个短语源于古英语中的 “<em>scot</em>”，意为支付或征税。在中世纪的英国，“<em>scot</em>” 是指支付税费以换取保护或服务的义务。如果有人能逃脱这种责任，且没有受到任何惩罚或伤害，就被称为 “scot-free”。",
+    "id": "winging-it",
+    "title": "Winging it",
+    "glossZh": "“即兴发挥” 或 “临时应付”。",
+    "interpretationEn": "This phrase originates from the theater, where it referred to actors who had not rehearsed enough and had to quickly learn their lines in the wings (<em>the areas of the stage out of sight of the audience</em>) and then perform impromptu. In modern usage, it broadly applies to situations where someone acts without full preparation and improvises.",
+    "interpretationZh": "这个短语来源于戏剧领域，最初是指那些没有充分排练、靠在舞台后面迅速学习台词，然后即兴表演的演员。他们在舞台背后的 “翼” 区域准备，因此有了这个说法。在现代用法中，它广泛适用于尚未做好充分准备而即兴完成任务的情境。",
     "examples": [
       {
-        "en": "After the trial, he walked away <em>scot-free</em>, despite all the evidence against him.",
-        "zh": "尽管有大量证据对他不利，审判结束后，他还是毫发无损地离开了。"
+        "en": "I forgot my speech notes, so I had to <em>wing it</em> during the presentation.",
+        "zh": "我忘了带演讲稿，只好在演讲期间即兴发挥。"
       },
       {
-        "en": "The children broke the vase but managed to get away <em>scot-free</em> because no one saw them.",
-        "zh": "孩子们打碎了花瓶，但因为没人看见，他们毫无损伤地逃脱了。"
+        "en": "She didn’t study for the test and decided to <em>wing it</em> instead.",
+        "zh": "她没有准备考试，决定即兴应付。"
       },
       {
-        "en": "It’s surprising how he often gets off <em>scot-free</em>, despite his numerous mistakes.",
-        "zh": "令人惊讶的是，尽管他犯了那么多错误，他却总能毫发无损。"
+        "en": "We had no rehearsal, so we just <em>winged it</em> at the wedding ceremony.",
+        "zh": "我们没有排练，所以在婚礼上只能即兴发挥。"
       }
     ]
   },
@@ -99,39 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Dick Ricketts",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dick_Ricketts_Cardinals.jpg/330px-Dick_Ricketts_Cardinals.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American baseball and basketball player (1933–1988)",
-        "extract": "Richard James Ricketts Jr. was an American professional basketball and baseball player. Ricketts was the No. 1 overall pick of the 1955 NBA draft by the St. Louis Hawks out of Duquesne University. Ricketts played professional basketball and baseball simultaneously and retired from basketball to play baseball. He pitched for the St. Louis Cardinals in 1959 and had a 10-season pitching career. He is one of 13 athletes to play in both the NBA and MLB.",
-        "born": 1933,
+        "name": "LeGarrette Blount",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LeGarrette_Blount_speaks_at_7vs7_football_camp%2C_Keesler_AFB%2C_Mississippi_2017-07-08_%28cropped%29.jpg/330px-LeGarrette_Blount_speaks_at_7vs7_football_camp%2C_Keesler_AFB%2C_Mississippi_2017-07-08_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American football player (born 1986)",
+        "extract": "LeGarrette Montez Blount is an American former professional football player who was a running back in the National Football League (NFL) for nine seasons. He played college football at the University of Oregon after transferring from East Mississippi Community College. Not selected in the 2010 NFL draft, he began his NFL career as an undrafted free agent.",
+        "born": 1986,
         "highlights": [
-          "No. 1 overall pick in the 1955 NBA draft",
-          "Played both professional basketball and baseball",
-          "Pitched for the St. Louis Cardinals"
+          "Former NFL running back for nine seasons",
+          "Played college football at University of Oregon",
+          "Began career as an undrafted free agent"
         ]
       },
       {
-        "name": "Peta Hiku",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Peta_Hiku_Kiwis.jpg/330px-Peta_Hiku_Kiwis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "New Zealand international rugby league footballer (born 1992)",
-        "extract": "Peta Hiku is a New Zealand rugby league footballer who plays as a centre, winger and fullback for Hull Kingston Rovers in the Super League, and New Zealand and the New Zealand Māori at international level.",
-        "born": 1992,
+        "name": "Clyde Cessna",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Clyde_Vernon_Cessna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American aircraft designer (1879–1954)",
+        "extract": "Clyde Vernon Cessna was an American aircraft designer, aviator, and early aviation entrepreneur. He is best known as the principal founder of the Cessna Aircraft Corporation, which he started in 1927 in Wichita, Kansas.",
+        "born": 1879,
         "highlights": [
-          "New Zealand rugby league footballer",
-          "Plays for Hull Kingston Rovers",
-          "Represents New Zealand at the international level"
+          "American aircraft designer, aviator, and entrepreneur",
+          "Principal founder of Cessna Aircraft Corporation"
         ]
       },
       {
-        "name": "Wally George",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/d/db/Wallygeorge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American television and radio commentator (1931–2003)",
-        "extract": "Wally George was an American conservative radio and television commentator. Calling himself the \"Father of Combat TV,\" he was a fixture on Southern California television for three decades (1975–2003), most notably as the host of Hot Seat, which began as a local show on KDOC Channel 56, a local Southern California based UHF TV station in Anaheim, Orange County in 1983. His other nicknames were \"Mr. Conservative\" and \"Mr. America\" in the 1980s–1990s and he represented the strong conservative fan base of Orange County and the Coachella Valley of California where he was also on their local TV stations.",
-        "born": 1931,
+        "name": "Lisa Marie (actress)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lisa_Marie_Actress_reading_the_book_Unbound_02.jpg/330px-Lisa_Marie_Actress_reading_the_book_Unbound_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actress and model (born 1968)",
+        "extract": "Lisa Marie Smith, known professionally as Lisa Marie, is an American actress, model and producer. She is best known for her roles with Tim Burton: as Vampira in Ed Wood (1994), the Martian Girl in Mars Attacks! (1996), Lady Crane in Sleepy Hollow (1999), and Nova in Planet of the Apes (2001).",
+        "born": 1968,
         "highlights": [
-          "American conservative radio and television commentator",
-          "Called himself the Father of Combat TV",
-          "Most notably hosted Hot Seat on KDOC Channel 56"
+          "Played Vampira in Ed Wood",
+          "Starred as Martian Girl in Mars Attacks!",
+          "Appeared in Sleepy Hollow and Planet of the Apes"
         ]
       }
     ]
