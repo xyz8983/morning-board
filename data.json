@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T21:08:42.839Z",
+  "generatedAt": "2026-12-06T00:45:10.978Z",
   "weather": {
     "location": "New York City",
-    "tempC": 16.8,
+    "tempC": 14.3,
     "condition": "Heavy drizzle",
     "code": 55,
-    "highC": 19.4,
-    "lowC": 7.4,
+    "highC": 19.7,
+    "lowC": 8.4,
     "rainChance": 88
   },
   "hotTopics": {
@@ -15,44 +15,44 @@
       {
         "keywords": [
           "World",
-          "Gambia Election"
+          "Middle East"
         ],
-        "summary": "Gambian voters head to the polls as incumbent President Adama Barrow campaigns for a controversial third term."
+        "summary": "Pakistani security forces ended a deadly militant attack at a mining camp after eight hostages were killed."
       },
       {
         "keywords": [
-          "World",
-          "Artificial Intelligence"
+          "Technology",
+          "AI Security"
         ],
-        "summary": "The head of British intelligence warns that rapid advancements in artificial intelligence pose severe cyber security risks globally."
+        "summary": "OpenAI and Anthropic confirmed that testing their AI models uncovered significant vulnerabilities in internet cryptography."
       },
       {
         "keywords": [
           "Business",
-          "Nvidia"
+          "Economy"
         ],
-        "summary": "Nvidia CEO Jensen Huang struggled to recall key details during a closed congressional hearing regarding Megaspeed."
+        "summary": "Nvidia CEO Jensen Huang faced intense questioning during an antitrust deposition regarding company business practices."
       },
       {
         "keywords": [
-          "Tech",
-          "Foldable Phones"
+          "US/Politics",
+          "Immigration"
         ],
-        "summary": "New iPhone applications are specifically designed to maximize the utility and functionality of foldable screen technology."
+        "summary": "A man was critically injured in San Antonio after being shot by an ICE agent during an enforcement operation."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box Office"
+          "Obituary"
         ],
-        "summary": "The box office faces a slow weekend as older franchises and sequels struggle to generate major ticket sales."
+        "summary": "Marlyne Barrett, known for her role in 'Chicago Med,' has passed away at the age of 48."
       },
       {
         "keywords": [
           "Sports",
           "College Football"
         ],
-        "summary": "The Texas and Georgia football programs face off in the SEC championship game with high postseason stakes."
+        "summary": "Texas and Georgia face off in a high-stakes SEC championship game with major playoff implications."
       }
     ]
   },
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
+        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Oysters hate to give away their pearls because they are shellfish.",
+        "joke": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "small-world",
-    "title": "Small world",
-    "glossZh": "“世界真小”。",
-    "interpretationEn": "This phrase is used to express surprise when two people meet unexpectedly or discover they have an unforeseen connection. It highlights the astonishment of finding a familiar face or a shared experience in a vast world, making the world seem smaller.",
-    "interpretationZh": "这个短语用来表示当两个人在意想不到的地方遇见，或者发现彼此有某种出乎意料的联系时。这种情况让人感到惊讶，因为原本认为世界很大，不容易遇到熟人或有共同点的人。但通过这种偶然的相遇或发现，反而让人感觉世界变小了。",
+    "id": "its-no-skin-off-my-nose",
+    "title": "It’s no skin off my nose",
+    "glossZh": "“与我无关” 或 “对我没有影响”。",
+    "interpretationEn": "This phrase originated in early 20th-century Britain. It was a figurative way of saying that something does not cause actual harm or impact. It’s often used to express indifference or indicate that something won’t affect one’s emotions or interests.",
+    "interpretationZh": "这个短语最早出现在 20 世纪初的英国，原意是比喻某件事对自己没有实际的损伤或影响。它通常用来表达某人对某件事情无所谓，或觉得这件事不会对自己的情绪、利益产生影响。",
     "examples": [
       {
-        "en": "I can’t believe I ran into my old college roommate in Tokyo. <em>Small world</em>!",
-        "zh": "我简直不敢相信我在东京遇见了我以前的大学室友。世界真小！"
+        "en": "You can take the last slice of cake; it’s no skin off my nose.",
+        "zh": "你可以拿最后一块蛋糕，与我无关。"
       },
       {
-        "en": "You know John? <em>Small world</em>, I went to high school with him.",
-        "zh": "你认识约翰？世界真小，我和他是高中同学。"
+        "en": "If he wants to leave the team, it’s no skin off my nose.",
+        "zh": "如果他想离开球队，对我没有影响。"
       },
       {
-        "en": "Meeting an old friend on the other side of the globe really makes you think, <em>small world</em>.",
-        "zh": "在地球的另一边遇见一个老朋友真让人觉得，世界真小。"
+        "en": "Whether you choose to go or stay, it’s no skin off my nose.",
+        "zh": "无论你选择去还是留，这与我无关。"
       }
     ]
   },
@@ -146,38 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Francisco Javier Arana",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Francisco_Javier_Arana_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Guatemalan military leader (1905–1949)",
-        "extract": "Francisco Javier Arana Castro was a Guatemalan military leader and one of the three members of the revolutionary junta that ruled Guatemala from 20 October 1944 to 15 March 1945 during the early part of the Guatemalan Revolution. A major in the Guatemalan army under the dictator Jorge Ubico, he allied with a progressive faction of the army to topple Ubico's successor Federico Ponce Vaides. He led the three-man junta that oversaw the transition to a democratic government, although he was personally reluctant to allow the elected President Juan José Arévalo to take office in 1945. He served as the Chief of the Armed Forces in the new government until 1949. On 18 July 1949 he was killed in a shootout with supporters of the Arévalo government after he threatened to launch a coup.",
-        "born": 1905,
+        "name": "William Arnott (biscuit manufacturer)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/William_Arnott_c.1899_SLNSW.jpg/330px-William_Arnott_c.1899_SLNSW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Scottish-Australian biscuit company founder",
+        "extract": "William Arnott was a Scottish-born Australian baker and businessman. After emigrating to New South Wales in 1848, he worked as a baker and later founded a biscuit-making business in Newcastle, which became the basis of Arnott's Biscuits Holdings.",
+        "born": 1827,
         "highlights": [
-          "Guatemalan military leader and revolutionary junta member",
-          "Helped topple successor to dictator Jorge Ubico",
-          "Served as Chief of the Armed Forces"
+          "Scottish-born Australian baker and businessman",
+          "Founded the business that became Arnott's Biscuits"
         ]
       },
       {
-        "name": "Lauren London",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lauren_London.jpg/330px-Lauren_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actress (born 1984)",
-        "extract": "Lauren Nicole London is an American actress. She is known for her roles in films and televisions shows including ATL (2006), This Christmas (2007), Madea's Big Happy Family (2011), Baggage Claim (2013), The Game (2013–2015), Games People Play (2019), Without Remorse (2021), and You People (2023).",
-        "born": 1984,
+        "name": "Evelyn Underhill",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Evelyn_Underhill_1926.png/330px-Evelyn_Underhill_1926.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English writer, theologian, retreat leader and pacifist (1875–1941)",
+        "extract": "Evelyn Underhill was an English Anglo-Catholic writer and pacifist known for her numerous works on religion and spiritual practice, in particular Christian mysticism. Her best-known work is Mysticism, published in 1911.",
+        "born": 1875,
         "highlights": [
-          "Starred in the 2006 film ATL",
-          "Acted in television show The Game",
-          "Appeared in the 2023 film You People"
+          "English Anglo-Catholic writer and pacifist",
+          "Known for works on Christian mysticism",
+          "Authored the 1911 work Mysticism"
         ]
       },
       {
-        "name": "Francesco Geminiani",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Francesco_Geminiani.jpg/330px-Francesco_Geminiani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Italian composer and violinist (1687–1762)",
-        "extract": "Francesco Xaverio Geminiani was an Italian violinist, composer, and music theorist. BBC Radio 3 once described him as \"now largely forgotten, but in his time considered almost a musical god, deemed to be the equal of Handel and Corelli\".",
-        "born": 1687,
+        "name": "Ulf Ekberg",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ulf_Ekberg.jpg/330px-Ulf_Ekberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Swedish musician (born 1970)",
+        "extract": "Ulf Gunnar Ekberg, also known as Buddha, is a Swedish musician, producer and songwriter best known as a founding member of the pop group Ace of Base, along with Jonas Berggren, Linn Berggren and Jenny Berggren.",
+        "born": 1970,
         "highlights": [
-          "Italian violinist, composer, and music theorist",
-          "Considered the equal of Handel and Corelli"
+          "Swedish musician, producer, and songwriter",
+          "Founding member of the pop group Ace of Base"
         ]
       }
     ]
