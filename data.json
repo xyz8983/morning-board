@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-06T00:45:10.978Z",
+  "generatedAt": "2026-12-06T21:04:57.535Z",
   "weather": {
     "location": "New York City",
-    "tempC": 14.3,
-    "condition": "Heavy drizzle",
-    "code": 55,
-    "highC": 19.7,
-    "lowC": 8.4,
-    "rainChance": 88
+    "tempC": 9.1,
+    "condition": "Light rain",
+    "code": 61,
+    "highC": 12.2,
+    "lowC": 4.9,
+    "rainChance": 75
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
+          "Business",
+          "Warren Buffett"
+        ],
+        "summary": "Legendary investor Warren Buffett has died at age 96, leaving behind an unmatched legacy in global finance."
+      },
+      {
+        "keywords": [
           "World",
           "Middle East"
         ],
-        "summary": "Pakistani security forces ended a deadly militant attack at a mining camp after eight hostages were killed."
-      },
-      {
-        "keywords": [
-          "Technology",
-          "AI Security"
-        ],
-        "summary": "OpenAI and Anthropic confirmed that testing their AI models uncovered significant vulnerabilities in internet cryptography."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Economy"
-        ],
-        "summary": "Nvidia CEO Jensen Huang faced intense questioning during an antitrust deposition regarding company business practices."
+        "summary": "A Houthi drone strike hit Riyadh's Faisaliah Tower, escalating regional security concerns in Saudi Arabia."
       },
       {
         "keywords": [
           "US/Politics",
-          "Immigration"
+          "Chuck Schumer"
         ],
-        "summary": "A man was critically injured in San Antonio after being shot by an ICE agent during an enforcement operation."
+        "summary": "Senate Democratic Leader Chuck Schumer announced he will not seek reelection in 2028, paving the way for new leadership."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Compact Discs"
+        ],
+        "summary": "James Russell, the inventor of the digital compact disc technology that revolutionized audio, has passed away."
       },
       {
         "keywords": [
           "Entertainment",
-          "Obituary"
+          "Marlyne Barrett"
         ],
-        "summary": "Marlyne Barrett, known for her role in 'Chicago Med,' has passed away at the age of 48."
+        "summary": "Acclaimed 'Chicago Med' television star Marlyne Barrett has died at the age of 48."
       },
       {
         "keywords": [
           "Sports",
           "College Football"
         ],
-        "summary": "Texas and Georgia face off in a high-stakes SEC championship game with major playoff implications."
+        "summary": "Georgia, Utah, Notre Dame, and Wake Forest secured coveted top byes in the latest College Football Playoff bracket."
       }
     ]
   },
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+        "joke": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+        "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "its-no-skin-off-my-nose",
-    "title": "It’s no skin off my nose",
-    "glossZh": "“与我无关” 或 “对我没有影响”。",
-    "interpretationEn": "This phrase originated in early 20th-century Britain. It was a figurative way of saying that something does not cause actual harm or impact. It’s often used to express indifference or indicate that something won’t affect one’s emotions or interests.",
-    "interpretationZh": "这个短语最早出现在 20 世纪初的英国，原意是比喻某件事对自己没有实际的损伤或影响。它通常用来表达某人对某件事情无所谓，或觉得这件事不会对自己的情绪、利益产生影响。",
+    "id": "pick-up-the-tab",
+    "title": "Pick up the tab",
+    "glossZh": "“买单” 或 “付账”。",
+    "interpretationEn": "This phrase originates from the customs in the hospitality industry, referring to someone paying the bill for a table of guests. In a broader context, “<em>pick up the tab</em>” is used to indicate that someone is covering some expense, especially during group gatherings.",
+    "interpretationZh": "这个短语起源于餐饮业中的习惯，指某个人为某一桌客人的餐饮消费买单。在更广泛的语境中，“pick up the tab” 被用来说明某人承担某种费用，尤其是在多人聚会的时候。",
     "examples": [
       {
-        "en": "You can take the last slice of cake; it’s no skin off my nose.",
-        "zh": "你可以拿最后一块蛋糕，与我无关。"
+        "en": "I will <em>pick up the tab</em> for dinner tonight.",
+        "zh": "今晚的晚餐我来买单。"
       },
       {
-        "en": "If he wants to leave the team, it’s no skin off my nose.",
-        "zh": "如果他想离开球队，对我没有影响。"
+        "en": "She insisted on <em>picking up the tab</em> for our lunch.",
+        "zh": "她坚持为我们的午餐买单。"
       },
       {
-        "en": "Whether you choose to go or stay, it’s no skin off my nose.",
-        "zh": "无论你选择去还是留，这与我无关。"
+        "en": "He offered to <em>pick up the tab</em> for the entire team’s lunch.",
+        "zh": "他提议为整个团队的午餐买单。"
       }
     ]
   },
@@ -146,37 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "William Arnott (biscuit manufacturer)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/William_Arnott_c.1899_SLNSW.jpg/330px-William_Arnott_c.1899_SLNSW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Scottish-Australian biscuit company founder",
-        "extract": "William Arnott was a Scottish-born Australian baker and businessman. After emigrating to New South Wales in 1848, he worked as a baker and later founded a biscuit-making business in Newcastle, which became the basis of Arnott's Biscuits Holdings.",
-        "born": 1827,
+        "name": "José Contreras",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/IMG_1341_Jos%C3%A9_Contreras.jpg/330px-IMG_1341_Jos%C3%A9_Contreras.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Cuban baseball player (born 1971)",
+        "extract": "José Ariel Contreras Camejo is a Cuban former professional baseball pitcher, who played in the Cuban National Series (CNS), Major League Baseball (MLB), and internationally for the Cuban national baseball team. He also played in the Chinese Professional Baseball League (CPBL) for the Chinatrust Brothers.",
+        "born": 1971,
         "highlights": [
-          "Scottish-born Australian baker and businessman",
-          "Founded the business that became Arnott's Biscuits"
+          "Played in MLB and Cuban National Series",
+          "Pitched for the Cuban national team",
+          "Played in the CPBL for Chinatrust Brothers"
         ]
       },
       {
-        "name": "Evelyn Underhill",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Evelyn_Underhill_1926.png/330px-Evelyn_Underhill_1926.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English writer, theologian, retreat leader and pacifist (1875–1941)",
-        "extract": "Evelyn Underhill was an English Anglo-Catholic writer and pacifist known for her numerous works on religion and spiritual practice, in particular Christian mysticism. Her best-known work is Mysticism, published in 1911.",
-        "born": 1875,
+        "name": "Rudolf Schlichter",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rudolf_Schlichter_Selbstbildnis.jpg/330px-Rudolf_Schlichter_Selbstbildnis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German painter",
+        "extract": "Rudolf Schlichter was a German painter, engraver and writer. He was one of the most important representatives of the critical-realistic style of verism within the New Objectivity movement. He also wrote some autobiographical books.",
+        "born": 1890,
         "highlights": [
-          "English Anglo-Catholic writer and pacifist",
-          "Known for works on Christian mysticism",
-          "Authored the 1911 work Mysticism"
+          "German painter, engraver and writer",
+          "Key representative of verism in New Objectivity",
+          "Wrote autobiographical books"
         ]
       },
       {
-        "name": "Ulf Ekberg",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ulf_Ekberg.jpg/330px-Ulf_Ekberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Swedish musician (born 1970)",
-        "extract": "Ulf Gunnar Ekberg, also known as Buddha, is a Swedish musician, producer and songwriter best known as a founding member of the pop group Ace of Base, along with Jonas Berggren, Linn Berggren and Jenny Berggren.",
-        "born": 1970,
+        "name": "Ryan Carnes",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ryan_Carnes_15.jpg/330px-Ryan_Carnes_15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor (born 1982)",
+        "extract": "Ryan Gregg Carnes is an American actor. He is most known for playing the adult Lucas Jones on the ABC soap opera General Hospital.",
+        "born": 1982,
         "highlights": [
-          "Swedish musician, producer, and songwriter",
-          "Founding member of the pop group Ace of Base"
+          "American actor",
+          "Played adult Lucas Jones on General Hospital"
         ]
       }
     ]
