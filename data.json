@@ -1,13 +1,66 @@
 {
-  "generatedAt": "2026-12-08T02:47:07.435Z",
+  "generatedAt": "2026-12-08T06:21:15.068Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.9,
-    "condition": "Rain",
-    "code": 63,
-    "highC": 18.8,
-    "lowC": 4.3,
-    "rainChance": 100
+    "tempC": 3.7,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 8.2,
+    "lowC": 1.7,
+    "rainChance": 0
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "Business",
+          "Tesla",
+          "Growth Strategy"
+        ],
+        "summary": "Tesla faces mounting pressure to find new growth drivers after merger talks with SpaceX stalled."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Reddit",
+          "Online Safety"
+        ],
+        "summary": "Reddit is restricting teen access to chat features and mature content to improve platform safety."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Crime",
+          "NYC Subway"
+        ],
+        "summary": "A teenager was indicted for murder following the fatal beating of a Chinese chef on a New York subway."
+      },
+      {
+        "keywords": [
+          "World",
+          "Middle East",
+          "Government"
+        ],
+        "summary": "Israeli politician Eisenkot seeks broader political support following the formation of a new government."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Super Bowl",
+          "Music Lineup"
+        ],
+        "summary": "Mariah Carey, John Legend, and Lainey Wilson have joined the performance lineup for Super Bowl LXI."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NFL",
+          "Seahawks Cowboys"
+        ],
+        "summary": "The Seattle Seahawks decisively defeated the Dallas Cowboys 36-10 in Monday Night Football action."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -37,61 +90,61 @@
         "name": "FTSE 100",
         "symbol": "^FTSE",
         "price": 10976.93,
-        "changePct": 0.0061040828114501
+        "changePct": 0.005739639040487401
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3606.295,
-        "changePct": 0.15758949123439847
+        "price": 3633.685,
+        "changePct": 0.4143764732541304
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3993.939,
-        "changePct": -0.004271289901507013
+        "price": 4012.296,
+        "changePct": 0.4553305197233458
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22479.91,
-        "changePct": 0.5728829726027242
+        "price": 22598.89,
+        "changePct": 1.4654394432596225
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "\"We messed up the keming again guys.\"",
+        "joke": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "money-burns-a-hole-in-someones-pocket",
-    "title": "Money burns a hole in someone’s pocket",
-    "glossZh": "“钱在口袋里烧了个洞” 或 “留不住钱”（形容某人很难存住钱，总是迫不及待地花掉）。",
-    "interpretationEn": "This phrase originates from an emotional sensation, almost as if the money is burning a hole in your pocket, compelling you to spend it quickly. This figurative expression reflects a strong desire and impulse to spend money, referring to individuals who cannot resist the urge to spend.",
-    "interpretationZh": "这个短语源自一种情感体验，好像钱在你的口袋里燃烧，迫使你赶紧花掉它。这种形象化的表达方式体现了对花钱的强烈欲望和冲动，表示那些总是忍不住要花钱的人。",
+    "id": "you-can-bet-your-bottom-dollar",
+    "title": "You can bet your bottom dollar",
+    "glossZh": "“你可以打包票” 或 “你完全可以相信”。",
+    "interpretationEn": "This idiom originates from gambling or betting scenarios. “Bottom dollar” refers to your last dollar, which implies that you are so sure about something that you are willing to risk your last bit of money. Therefore, this phrase is used in modern contexts to express strong confidence in something, and it is fitting when you want to emphasize a point you are very certain about.",
+    "interpretationZh": "这个习语源于赌博或投注的情景。在赌桌上，“<em>bottom dollar</em>” 指的是你的最后一块钱，表示你愿意用你最后的金钱去下注，意味着你非常确信某事会发生。因此，这个短语在现代用于表示对某件事情有非常高的信心，适合用在你要向对方强调一个十分肯定的观点的时候。",
     "examples": [
       {
-        "en": "As soon as he gets his paycheck, it’s gone. <em>Money burns a hole in his pocket.</em>",
-        "zh": "他一拿到工资就花光了。钱在他的口袋里烧了个洞。"
+        "en": "You can bet your bottom dollar that she’ll be at the party tonight.",
+        "zh": "你可以打包票她今晚一定会参加派对。"
       },
       {
-        "en": "She always buys new clothes as soon as she gets some money. <em>Money burns a hole in her pocket.</em>",
-        "zh": "她一有钱就买新衣服。钱在她口袋里烧了个洞。"
+        "en": "I’ll bet my bottom dollar this project will be a success.",
+        "zh": "我敢打包票这个项目会成功。"
       },
       {
-        "en": "<em>Money burns a hole in his pocket</em> because he spends it immediately on electronics.",
-        "zh": "他一有钱就马上花在电子产品上，留不住钱。"
+        "en": "You can bet your bottom dollar that the weather will be great for the weekend.",
+        "zh": "你完全可以相信这个周末的天气会很好。"
       }
     ]
   },
@@ -99,25 +152,40 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Neel Jani",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Neel_Jani_SP25.jpg/330px-Neel_Jani_SP25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Swiss racing driver (born 1983)",
-        "extract": "Neel Jani is a Swiss professional racing driver. Jani achieved his greatest success winning the 24 Hours of Le Mans in 2016 after first joining Porsche's LMP1 programme for the 2014 season driving in the FIA World Endurance Championship.",
-        "born": 1983
+        "name": "Julia Robinson",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Julia_Robinson_1975.jpg/330px-Julia_Robinson_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American mathematician (1919–1985)",
+        "extract": "Julia Hall Bowman Robinson was an American mathematician noted for her contributions to the fields of computability theory and computational complexity theory—most notably in decision problems. Her work on Hilbert's tenth problem played a crucial role in its ultimate resolution. Robinson was a professor at UC Berkeley, the first female mathematician to be elected to the National Academy of Sciences, and a 1983 MacArthur Fellow.",
+        "born": 1919,
+        "highlights": [
+          "Contributed to computability and computational complexity theory",
+          "Played a crucial role in resolving Hilbert's tenth problem",
+          "First female mathematician elected to National Academy of Sciences"
+        ]
       },
       {
-        "name": "Richard Desmond",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chancellor_George_Osborne_and_Richard_Desmond_%28cropped%29.jpg/330px-Chancellor_George_Osborne_and_Richard_Desmond_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British publisher and businessman (born 1951)",
-        "extract": "Richard Clive Desmond is a British ex-publisher, businessman and former pornographer. He is the founder of Northern & Shell, a publisher that started by publishing music magazines in the 1970s, followed by variety of pornographic magazines in the 1980s. In the 1990s, it launched celebrity magazines and Portland TV that produced pornographic television channels. In the early 2000s, the company sold the pornographic magazine titles and purchased the Express Newspapers, followed by Britain's Channel 5 in 2010. It launched The Health Lottery in 2011. Channel 5 was sold in 2014, Portland TV in 2016 and the Express Newspapers in 2018.",
-        "born": 1951
+        "name": "Aaron Allston",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Aaron_allston_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American science fiction writer and game designer (1960–2014)",
+        "extract": "Aaron Dale Allston was an American game designer and author of many science fiction books, notably Star Wars novels. His works as a game designer include game supplements for role-playing games, several of which served to establish the basis for products and subsequent development of TSR's Dungeons & Dragons game setting Mystara. His later works as a novelist include those of the X-Wing series: Wraith Squadron, Iron Fist, Solo Command, Starfighters of Adumar, and Mercy Kill. He wrote two entries in the New Jedi Order series: Enemy Lines I: Rebel Dream and Enemy Lines II: Rebel Stand. Allston wrote three of the nine Legacy of the Force novels: Betrayal, Exile, and Fury, and three of the nine Fate of the Jedi novels: Outcast, Backlash, and Conviction.",
+        "born": 1960,
+        "highlights": [
+          "Author of many science fiction and Star Wars novels",
+          "Designed supplements for TSR's Dungeons & Dragons Mystara setting",
+          "Wrote novels for the X-Wing series"
+        ]
       },
       {
-        "name": "Andrius Kubilius",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kubilius_EC_Portrait_2024.jpg/330px-Kubilius_EC_Portrait_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Lithuanian politician (born 1956)",
-        "extract": "Andrius Kubilius is a Lithuanian politician who is currently serving as the European Commissioner for Defence and Space in the Second von der Leyen Commission. He previously served as a Member of the European Parliament (MEP) from 2019 to 2024 and as Prime Minister of Lithuania from 1999 to 2000 and again from 2008 to 2012. He was the leader of the conservative political party Homeland Union from 2003 to 2015, of which he continues to be a member.",
-        "born": 1956
+        "name": "Meagan Duhamel",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Meagan_Duhamel_and_Eric_Radford_at_2015_Worlds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Canadian pair skater",
+        "extract": "Meagan Duhamel is a Canadian retired pair skater. With partner Eric Radford, she is a two-time world champion, a 2018 Olympic gold medallist in the team event, a 2014 Olympic silver medallist in the team event, a 2018 Olympic bronze medallist in the pairs event, a two-time Four Continents champion, the 2014–15 Grand Prix Final champion, and a seven-time Canadian national champion (2012–18).",
+        "born": 1985,
+        "highlights": [
+          "Two-time world champion pair skater",
+          "2018 Olympic gold medallist in the team event",
+          "Seven-time Canadian national champion"
+        ]
       }
     ]
   }
