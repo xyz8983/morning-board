@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T06:21:15.068Z",
+  "generatedAt": "2026-12-08T23:54:43.340Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.7,
+    "tempC": 6.2,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.2,
-    "lowC": 1.7,
+    "highC": 10.1,
+    "lowC": 2.2,
     "rainChance": 0
   },
   "hotTopics": {
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "Business",
-          "Tesla",
-          "Growth Strategy"
+          "Nvidia",
+          "Export Controls"
         ],
-        "summary": "Tesla faces mounting pressure to find new growth drivers after merger talks with SpaceX stalled."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Reddit",
-          "Online Safety"
-        ],
-        "summary": "Reddit is restricting teen access to chat features and mature content to improve platform safety."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Crime",
-          "NYC Subway"
-        ],
-        "summary": "A teenager was indicted for murder following the fatal beating of a Chinese chef on a New York subway."
+        "summary": "US authorities allege a Chinese CEO conspired to divert restricted Nvidia technology to China, highlighting ongoing semiconductor security enforcement."
       },
       {
         "keywords": [
           "World",
-          "Middle East",
-          "Government"
+          "Pakistan",
+          "Afghanistan"
         ],
-        "summary": "Israeli politician Eisenkot seeks broader political support following the formation of a new government."
+        "summary": "Pakistan launched retaliatory strikes on an Afghan site following a deadly terror attack on a local mining project, raising regional tensions."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Senate",
+          "Elections"
+        ],
+        "summary": "Representative Alexandria Ocasio-Cortez announced she will run for the US Senate in 2028, bypassing a potential presidential campaign."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Apple",
+          "Robotics"
+        ],
+        "summary": "Apple is reportedly developing a robotic smart display device for release in 2027 to expand its smart home ecosystem."
       },
       {
         "keywords": [
           "Entertainment",
-          "Super Bowl",
-          "Music Lineup"
+          "Comics",
+          "Obituary"
         ],
-        "summary": "Mariah Carey, John Legend, and Lainey Wilson have joined the performance lineup for Super Bowl LXI."
+        "summary": "Frank Miller, the influential comic book creator behind iconic Batman and Sin City storylines, has passed away."
       },
       {
         "keywords": [
           "Sports",
-          "NFL",
-          "Seahawks Cowboys"
+          "College Football",
+          "Heisman"
         ],
-        "summary": "The Seattle Seahawks decisively defeated the Dallas Cowboys 36-10 in Monday Night Football action."
+        "summary": "Ohio State wide receiver Jeremiah Smith has emerged as the leading candidate to win the upcoming Heisman Trophy."
       }
     ]
   },
@@ -68,83 +68,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7222.54,
-        "changePct": -1.0213688507853118
+        "price": 7257.08,
+        "changePct": 0.4782251119412279
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23826.035,
-        "changePct": -1.4914965944205842
+        "price": 24026.105,
+        "changePct": 0.8397116851377064
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6188.39,
-        "changePct": -0.2120441051738703
+        "price": 6173.87,
+        "changePct": -0.23463291744703282
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10976.93,
-        "changePct": 0.005739639040487401
+        "price": 10951.74,
+        "changePct": -0.22948128484011932
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3633.685,
-        "changePct": 0.4143764732541304
+        "price": 3639.595,
+        "changePct": 0.5776952433062723
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4012.296,
-        "changePct": 0.4553305197233458
+        "price": 4013.843,
+        "changePct": 0.49406255652073433
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22598.89,
-        "changePct": 1.4654394432596225
+        "price": 22552.78,
+        "changePct": 1.2584128409473514
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
+        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "you-can-bet-your-bottom-dollar",
-    "title": "You can bet your bottom dollar",
-    "glossZh": "“你可以打包票” 或 “你完全可以相信”。",
-    "interpretationEn": "This idiom originates from gambling or betting scenarios. “Bottom dollar” refers to your last dollar, which implies that you are so sure about something that you are willing to risk your last bit of money. Therefore, this phrase is used in modern contexts to express strong confidence in something, and it is fitting when you want to emphasize a point you are very certain about.",
-    "interpretationZh": "这个习语源于赌博或投注的情景。在赌桌上，“<em>bottom dollar</em>” 指的是你的最后一块钱，表示你愿意用你最后的金钱去下注，意味着你非常确信某事会发生。因此，这个短语在现代用于表示对某件事情有非常高的信心，适合用在你要向对方强调一个十分肯定的观点的时候。",
+    "id": "the-cats-meow",
+    "title": "The cat’s meow",
+    "glossZh": "“最好的” 或者 “非常棒的”。",
+    "interpretationEn": "This phrase originated in the 1920s USA, as one of the popular slang terms of the time. It was created by American journalist Tad Dorgan and became very popular for describing something or someone as the best or extremely good. Just as people find cats rare and intriguing, this idiom is used to describe something or someone as top-notch and exceptional.",
+    "interpretationZh": "“The cat’s meow” 这个短语起源于 20 世纪 20 年代的美国，作为当时流行的俚语之一。这句话是由美国新闻人 Tad Dorgan 创建的，非常热门，用来形容某物或某人的绝佳之处。就像我们对猫咪感到稀有和惊奇一样，这个 idiom 用来形容某物或某人是顶尖的、出类拔萃的。",
     "examples": [
       {
-        "en": "You can bet your bottom dollar that she’ll be at the party tonight.",
-        "zh": "你可以打包票她今晚一定会参加派对。"
+        "en": "Her new dress is really the <em>cat’s meow</em>; everyone loves it.",
+        "zh": "她的新裙子真的非常棒；每个人都喜欢。"
       },
       {
-        "en": "I’ll bet my bottom dollar this project will be a success.",
-        "zh": "我敢打包票这个项目会成功。"
+        "en": "The new restaurant in town is the <em>cat’s meow</em>. The food is amazing!",
+        "zh": "镇上的新餐厅真是顶尖的。食物太好吃了！"
       },
       {
-        "en": "You can bet your bottom dollar that the weather will be great for the weekend.",
-        "zh": "你完全可以相信这个周末的天气会很好。"
+        "en": "If you think your new gadget is the <em>cat’s meow</em>, I can’t wait to see it!",
+        "zh": "如果你认为你的新小玩意儿是最棒的，那我迫不及待想看到它！"
       }
     ]
   },
@@ -152,39 +152,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Julia Robinson",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Julia_Robinson_1975.jpg/330px-Julia_Robinson_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American mathematician (1919–1985)",
-        "extract": "Julia Hall Bowman Robinson was an American mathematician noted for her contributions to the fields of computability theory and computational complexity theory—most notably in decision problems. Her work on Hilbert's tenth problem played a crucial role in its ultimate resolution. Robinson was a professor at UC Berkeley, the first female mathematician to be elected to the National Academy of Sciences, and a 1983 MacArthur Fellow.",
-        "born": 1919,
-        "highlights": [
-          "Contributed to computability and computational complexity theory",
-          "Played a crucial role in resolving Hilbert's tenth problem",
-          "First female mathematician elected to National Academy of Sciences"
-        ]
-      },
-      {
-        "name": "Aaron Allston",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Aaron_allston_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American science fiction writer and game designer (1960–2014)",
-        "extract": "Aaron Dale Allston was an American game designer and author of many science fiction books, notably Star Wars novels. His works as a game designer include game supplements for role-playing games, several of which served to establish the basis for products and subsequent development of TSR's Dungeons & Dragons game setting Mystara. His later works as a novelist include those of the X-Wing series: Wraith Squadron, Iron Fist, Solo Command, Starfighters of Adumar, and Mercy Kill. He wrote two entries in the New Jedi Order series: Enemy Lines I: Rebel Dream and Enemy Lines II: Rebel Stand. Allston wrote three of the nine Legacy of the Force novels: Betrayal, Exile, and Fury, and three of the nine Fate of the Jedi novels: Outcast, Backlash, and Conviction.",
-        "born": 1960,
-        "highlights": [
-          "Author of many science fiction and Star Wars novels",
-          "Designed supplements for TSR's Dungeons & Dragons Mystara setting",
-          "Wrote novels for the X-Wing series"
-        ]
-      },
-      {
-        "name": "Meagan Duhamel",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Meagan_Duhamel_and_Eric_Radford_at_2015_Worlds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Canadian pair skater",
-        "extract": "Meagan Duhamel is a Canadian retired pair skater. With partner Eric Radford, she is a two-time world champion, a 2018 Olympic gold medallist in the team event, a 2014 Olympic silver medallist in the team event, a 2018 Olympic bronze medallist in the pairs event, a two-time Four Continents champion, the 2014–15 Grand Prix Final champion, and a seven-time Canadian national champion (2012–18).",
+        "name": "Dwight Howard",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dwight_Howard_pre-game_%28cropped%29.jpg/330px-Dwight_Howard_pre-game_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American basketball player (born 1985)",
+        "extract": "Dwight David Howard II is an American former professional basketball player who played 18 seasons in the National Basketball Association (NBA). Nicknamed \"Superman\" for his athletic prowess, he is an NBA champion, eight-time All-Star, eight-time All-NBA Team honoree, five-time All-Defensive Team member, and three-time Defensive Player of the Year. He was elected twice to the Basketball Hall of Fame, as an individual player and as a member of the Redeem Team, and is regarded as one of the greatest defensive players of all time.",
         "born": 1985,
         "highlights": [
-          "Two-time world champion pair skater",
-          "2018 Olympic gold medallist in the team event",
-          "Seven-time Canadian national champion"
+          "Played 18 seasons in the NBA",
+          "Three-time NBA Defensive Player of the Year",
+          "Two-time Basketball Hall of Fame inductee"
+        ]
+      },
+      {
+        "name": "Raheem Sterling",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Raheem_Sterling_2018.jpg/330px-Raheem_Sterling_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English footballer (born 1994)",
+        "extract": "Raheem Shaquille Sterling is a professional footballer who plays as a winger. Born in Jamaica, he has played for the England national team.",
+        "born": 1994,
+        "highlights": [
+          "Professional footballer playing as a winger",
+          "Represented the England national team",
+          "Born in Jamaica"
+        ]
+      },
+      {
+        "name": "Gregg Allman",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gregg_Allman_1975.JPG/330px-Gregg_Allman_1975.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American musician (1947–2017)",
+        "extract": "Gregory LeNoir Allman was an American musician, singer and songwriter. He was known for being a founding member, lead singer, and keyboardist for the Allman Brothers Band. Allman grew up with an interest in rhythm and blues music, and the Allman Brothers Band fused it with rock music, jazz, and country. He wrote several of the band's most popular songs, including \"Whipping Post\", \"Melissa\", and \"Midnight Rider\". Allman also had a successful solo career, releasing eight studio albums.",
+        "born": 1947,
+        "highlights": [
+          "Founding member of the Allman Brothers Band",
+          "Wrote popular songs like 'Midnight Rider'",
+          "Released eight solo studio albums"
         ]
       }
     ]
