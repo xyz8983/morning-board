@@ -1,60 +1,13 @@
 {
-  "generatedAt": "2026-12-07T00:54:26.264Z",
+  "generatedAt": "2026-12-08T02:47:07.435Z",
   "weather": {
     "location": "New York City",
-    "tempC": 9.9,
-    "condition": "Drizzle",
-    "code": 53,
-    "highC": 11.8,
-    "lowC": 4.9,
-    "rainChance": 84
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Israel Politics"
-        ],
-        "summary": "An emergency government deal in Israel threatens to oust Prime Minister Netanyahu, reshaping regional policy."
-      },
-      {
-        "keywords": [
-          "US Politics",
-          "Military"
-        ],
-        "summary": "The U.S. military confirmed that friendly fire caused an F-16 crash near the Strait of Hormuz."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Stock Market"
-        ],
-        "summary": "U.S. stock markets will introduce overnight trading sessions starting late Sunday to increase accessibility."
-      },
-      {
-        "keywords": [
-          "Technology",
-          "Apple"
-        ],
-        "summary": "Apple is developing a specialized App Store to host and manage autonomous artificial intelligence agents."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Film Awards"
-        ],
-        "summary": "The film 'Possible Love' won Best Picture at the Los Angeles Film Critics Association awards."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "College Football"
-        ],
-        "summary": "Wake Forest surged into the top four of the final College Football Playoff rankings."
-      }
-    ]
+    "tempC": 5.9,
+    "condition": "Rain",
+    "code": 63,
+    "highC": 18.8,
+    "lowC": 4.3,
+    "rainChance": 100
   },
   "market": {
     "indices": [
@@ -62,83 +15,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7297.07,
-        "changePct": -1.4705683785265402
+        "price": 7222.54,
+        "changePct": -1.0213688507853118
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24186.78,
-        "changePct": -2.366366608807981
+        "price": 23826.035,
+        "changePct": -1.4914965944205842
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6201.54,
-        "changePct": -0.312971687877053
+        "price": 6188.39,
+        "changePct": -0.2120441051738703
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10976.26,
-        "changePct": 0.4554065803322218
+        "price": 10976.93,
+        "changePct": 0.0061040828114501
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3618.689,
-        "changePct": -1.2371930284223376
+        "price": 3606.295,
+        "changePct": 0.15758949123439847
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4005.791,
-        "changePct": -1.333495897712514
+        "price": 3993.939,
+        "changePct": -0.004271289901507013
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22272.52,
-        "changePct": -1.1717827888856267
+        "price": 22479.91,
+        "changePct": 0.5728829726027242
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
+        "joke": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+        "joke": "\"We messed up the keming again guys.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "come-hell-or-high-water",
-    "title": "Come hell or high water",
-    "glossZh": "“不管发生什么事” 或 “无论如何”。",
-    "interpretationEn": "This idiom can be traced back to the 19th century and its literal meaning involves “<em>hell</em>” and “high water,” symbolizing extreme adversities or difficulties. In modern English, “Come hell or high water” is commonly used to denote a strong determination to achieve something or fulfill a commitment despite any obstacles or challenges that might arise.",
-    "interpretationZh": "这个短语的起源可以追溯到 19 世纪，其字面意思涉及到地狱（hell）和洪水（high water），象征着极端的逆境或困难。在现代英语中，“<em>Come hell or high water</em>” 通常被用来表示不管遇到多大的困难或障碍，也要坚决完成某事或实现某个目标。",
+    "id": "money-burns-a-hole-in-someones-pocket",
+    "title": "Money burns a hole in someone’s pocket",
+    "glossZh": "“钱在口袋里烧了个洞” 或 “留不住钱”（形容某人很难存住钱，总是迫不及待地花掉）。",
+    "interpretationEn": "This phrase originates from an emotional sensation, almost as if the money is burning a hole in your pocket, compelling you to spend it quickly. This figurative expression reflects a strong desire and impulse to spend money, referring to individuals who cannot resist the urge to spend.",
+    "interpretationZh": "这个短语源自一种情感体验，好像钱在你的口袋里燃烧，迫使你赶紧花掉它。这种形象化的表达方式体现了对花钱的强烈欲望和冲动，表示那些总是忍不住要花钱的人。",
     "examples": [
       {
-        "en": "I’ll be at your wedding, <em>come hell or high water</em>.",
-        "zh": "无论发生什么事，我都会去参加你的婚礼。"
+        "en": "As soon as he gets his paycheck, it’s gone. <em>Money burns a hole in his pocket.</em>",
+        "zh": "他一拿到工资就花光了。钱在他的口袋里烧了个洞。"
       },
       {
-        "en": "They promised to deliver the project on time, <em>come hell or high water</em>.",
-        "zh": "他们承诺，无论如何都要按时交付项目。"
+        "en": "She always buys new clothes as soon as she gets some money. <em>Money burns a hole in her pocket.</em>",
+        "zh": "她一有钱就买新衣服。钱在她口袋里烧了个洞。"
       },
       {
-        "en": "She’s determined to finish this marathon, <em>come hell or high water</em>.",
-        "zh": "无论如何，她都决心完成这场马拉松。"
+        "en": "<em>Money burns a hole in his pocket</em> because he spends it immediately on electronics.",
+        "zh": "他一有钱就马上花在电子产品上，留不住钱。"
       }
     ]
   },
@@ -146,39 +99,25 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Joris Vandenbroucke",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Joris_Vandenbroucke_Studio_Vlaams_Parlement.png/330px-Joris_Vandenbroucke_Studio_Vlaams_Parlement.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Belgian politician (born 1976)",
-        "extract": "Joris J. J. Vandenbroucke is a Belgian politician and member of the Chamber of Representatives. A member of Vooruit, he has represented East Flanders since June 2019. He was a member of the Flemish Parliament from June 2005 to June 2009 and from June 2014 to May 2019.",
-        "born": 1976,
-        "highlights": [
-          "Belgian politician and Chamber of Representatives member",
-          "Represented East Flanders since June 2019",
-          "Former member of the Flemish Parliament"
-        ]
+        "name": "Neel Jani",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Neel_Jani_SP25.jpg/330px-Neel_Jani_SP25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Swiss racing driver (born 1983)",
+        "extract": "Neel Jani is a Swiss professional racing driver. Jani achieved his greatest success winning the 24 Hours of Le Mans in 2016 after first joining Porsche's LMP1 programme for the 2014 season driving in the FIA World Endurance Championship.",
+        "born": 1983
       },
       {
-        "name": "Max Zaslofsky",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Max_Zaslofsky_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American basketball player and coach (1925–1985)",
-        "extract": "Max \"Slats\" Zaslofsky was an American professional basketball player and coach. He played in the Basketball Association of America (BAA) and National Basketball Association (NBA) where he was selected to the all-league first-team from 1947 to 1950. In the 1947–48 BAA season, at 21 years of age, he led the BAA in scoring, and in the 1949–50 NBA season, he led the league in free throw percentage (.843).",
-        "born": 1925,
-        "highlights": [
-          "American professional basketball player and coach",
-          "Four-time all-league first-team selection",
-          "Led BAA in scoring in 1947-48"
-        ]
+        "name": "Richard Desmond",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chancellor_George_Osborne_and_Richard_Desmond_%28cropped%29.jpg/330px-Chancellor_George_Osborne_and_Richard_Desmond_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British publisher and businessman (born 1951)",
+        "extract": "Richard Clive Desmond is a British ex-publisher, businessman and former pornographer. He is the founder of Northern & Shell, a publisher that started by publishing music magazines in the 1970s, followed by variety of pornographic magazines in the 1980s. In the 1990s, it launched celebrity magazines and Portland TV that produced pornographic television channels. In the early 2000s, the company sold the pornographic magazine titles and purchased the Express Newspapers, followed by Britain's Channel 5 in 2010. It launched The Health Lottery in 2011. Channel 5 was sold in 2014, Portland TV in 2016 and the Express Newspapers in 2018.",
+        "born": 1951
       },
       {
-        "name": "Gerard Kuiper",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gerard_Kuiper_1964b.jpg/330px-Gerard_Kuiper_1964b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Dutch astronomer (1905–1973)",
-        "extract": "Gerard Peter Kuiper was a Dutch astronomer, planetary scientist, selenographer, author and professor. The Kuiper belt is named after him.",
-        "born": 1905,
-        "highlights": [
-          "Dutch astronomer and planetary scientist",
-          "Namesake of the Kuiper belt"
-        ]
+        "name": "Andrius Kubilius",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kubilius_EC_Portrait_2024.jpg/330px-Kubilius_EC_Portrait_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Lithuanian politician (born 1956)",
+        "extract": "Andrius Kubilius is a Lithuanian politician who is currently serving as the European Commissioner for Defence and Space in the Second von der Leyen Commission. He previously served as a Member of the European Parliament (MEP) from 2019 to 2024 and as Prime Minister of Lithuania from 1999 to 2000 and again from 2008 to 2012. He was the leader of the conservative political party Homeland Union from 2003 to 2015, of which he continues to be a member.",
+        "born": 1956
       }
     ]
   }
