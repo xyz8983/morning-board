@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T23:54:43.340Z",
+  "generatedAt": "2026-12-09T03:59:50.539Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6.2,
+    "tempC": 3.8,
     "condition": "Overcast",
     "code": 3,
     "highC": 10.1,
@@ -14,35 +14,35 @@
     "topics": [
       {
         "keywords": [
-          "Business",
-          "Nvidia",
-          "Export Controls"
-        ],
-        "summary": "US authorities allege a Chinese CEO conspired to divert restricted Nvidia technology to China, highlighting ongoing semiconductor security enforcement."
-      },
-      {
-        "keywords": [
           "World",
-          "Pakistan",
-          "Afghanistan"
+          "Saudi Arabia",
+          "Conflict"
         ],
-        "summary": "Pakistan launched retaliatory strikes on an Afghan site following a deadly terror attack on a local mining project, raising regional tensions."
+        "summary": "Thirteen people were injured after a Houthi attack damaged a major landmark in Riyadh, escalating regional tensions."
       },
       {
         "keywords": [
           "US/Politics",
-          "Senate",
-          "Elections"
+          "Congress",
+          "Federal Budget"
         ],
-        "summary": "Representative Alexandria Ocasio-Cortez announced she will run for the US Senate in 2028, bypassing a potential presidential campaign."
+        "summary": "Senate Republicans introduced a new funding bill to block House budget demands and prevent a government shutdown."
+      },
+      {
+        "keywords": [
+          "Business",
+          "US Justice",
+          "Semiconductors"
+        ],
+        "summary": "Federal prosecutors charged a Chinese CEO with conspiring to divert restricted Nvidia technology to China."
       },
       {
         "keywords": [
           "Tech",
-          "Apple",
-          "Robotics"
+          "Artificial Intelligence",
+          "Google"
         ],
-        "summary": "Apple is reportedly developing a robotic smart display device for release in 2027 to expand its smart home ecosystem."
+        "summary": "Google launched a new AI image generator capable of precisely matching custom user styles."
       },
       {
         "keywords": [
@@ -50,7 +50,7 @@
           "Comics",
           "Obituary"
         ],
-        "summary": "Frank Miller, the influential comic book creator behind iconic Batman and Sin City storylines, has passed away."
+        "summary": "Frank Miller, the legendary comic book creator behind Sin City and iconic Batman stories, has died."
       },
       {
         "keywords": [
@@ -58,7 +58,7 @@
           "College Football",
           "Heisman"
         ],
-        "summary": "Ohio State wide receiver Jeremiah Smith has emerged as the leading candidate to win the upcoming Heisman Trophy."
+        "summary": "Ohio State wide receiver Jeremiah Smith has emerged as the leading favorite to win the Heisman Trophy."
       }
     ]
   },
@@ -96,55 +96,55 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3639.595,
-        "changePct": 0.5776952433062723
+        "price": 3618.8916,
+        "changePct": -0.5688298205291973
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4013.843,
-        "changePct": 0.49406255652073433
+        "price": 3986.281,
+        "changePct": -0.6866735943583219
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22552.78,
-        "changePct": 1.2584128409473514
+        "price": 22314.6,
+        "changePct": -1.0561004009261843
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+        "joke": "Never date a baker. They're too kneady.",
         "source": "JokeAPI"
       },
       {
-        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+        "joke": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "the-cats-meow",
-    "title": "The cat’s meow",
-    "glossZh": "“最好的” 或者 “非常棒的”。",
-    "interpretationEn": "This phrase originated in the 1920s USA, as one of the popular slang terms of the time. It was created by American journalist Tad Dorgan and became very popular for describing something or someone as the best or extremely good. Just as people find cats rare and intriguing, this idiom is used to describe something or someone as top-notch and exceptional.",
-    "interpretationZh": "“The cat’s meow” 这个短语起源于 20 世纪 20 年代的美国，作为当时流行的俚语之一。这句话是由美国新闻人 Tad Dorgan 创建的，非常热门，用来形容某物或某人的绝佳之处。就像我们对猫咪感到稀有和惊奇一样，这个 idiom 用来形容某物或某人是顶尖的、出类拔萃的。",
+    "id": "have-bats-in-ones-belfry",
+    "title": "Have bats in one’s belfry",
+    "glossZh": "“头脑不清楚” 或 “行为古怪”。",
+    "interpretationEn": "This idiom originates from the imagery of bats in a belfry (a church tower). When there are bats flying around in a belfry, it creates a sense of disorder and confusion. Similarly, having “bats in one’s belfry” implies that someone’s mind is in disarray or that they are eccentric. It is used to describe someone who behaves unusually or whose thoughts are jumbled.",
+    "interpretationZh": "这个短语的起源可以追溯到古老的钟楼（belfry），钟楼的顶部常常会有一些做巢的蝙蝠。如果钟楼内有蝙蝠飞来飞去，整个钟楼就会显得混乱和不协调，比喻一个人的头脑里面也如同有一些蝙蝠飞来飞去那样，神智不清或行为怪异。那么，这个习语通常用来描述一个人行为不寻常或思维不清晰。",
     "examples": [
       {
-        "en": "Her new dress is really the <em>cat’s meow</em>; everyone loves it.",
-        "zh": "她的新裙子真的非常棒；每个人都喜欢。"
+        "en": "People say he’s got <em>bats in his belfry</em> because of his strange inventions.",
+        "zh": "人们说他脑子有问题，因为他的发明都很古怪。"
       },
       {
-        "en": "The new restaurant in town is the <em>cat’s meow</em>. The food is amazing!",
-        "zh": "镇上的新餐厅真是顶尖的。食物太好吃了！"
+        "en": "Don’t mind her; she’s got <em>bats in her belfry</em> sometimes.",
+        "zh": "别在意她；她有时会显得有点怪异。"
       },
       {
-        "en": "If you think your new gadget is the <em>cat’s meow</em>, I can’t wait to see it!",
-        "zh": "如果你认为你的新小玩意儿是最棒的，那我迫不及待想看到它！"
+        "en": "That guy has <em>bats in his belfry</em> if he thinks he can run a marathon without training.",
+        "zh": "如果那个人认为自己不用训练就能跑马拉松，那他真是脑子不清楚。"
       }
     ]
   },
@@ -152,39 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Dwight Howard",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dwight_Howard_pre-game_%28cropped%29.jpg/330px-Dwight_Howard_pre-game_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American basketball player (born 1985)",
-        "extract": "Dwight David Howard II is an American former professional basketball player who played 18 seasons in the National Basketball Association (NBA). Nicknamed \"Superman\" for his athletic prowess, he is an NBA champion, eight-time All-Star, eight-time All-NBA Team honoree, five-time All-Defensive Team member, and three-time Defensive Player of the Year. He was elected twice to the Basketball Hall of Fame, as an individual player and as a member of the Redeem Team, and is regarded as one of the greatest defensive players of all time.",
-        "born": 1985,
+        "name": "Mardy Fish",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mardy_Fish_2010-08-03.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American tennis player (born 1981)",
+        "extract": "Mardy Simpson Fish is an American former professional tennis player. He was a hardcourt specialist. He is one of several American tennis players who rose to prominence in the early 2000s.",
+        "born": 1981,
         "highlights": [
-          "Played 18 seasons in the NBA",
-          "Three-time NBA Defensive Player of the Year",
-          "Two-time Basketball Hall of Fame inductee"
+          "American former professional tennis player",
+          "Hardcourt specialist",
+          "Prominent in the early 2000s"
         ]
       },
       {
-        "name": "Raheem Sterling",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Raheem_Sterling_2018.jpg/330px-Raheem_Sterling_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English footballer (born 1994)",
-        "extract": "Raheem Shaquille Sterling is a professional footballer who plays as a winger. Born in Jamaica, he has played for the England national team.",
-        "born": 1994,
+        "name": "Imogen Heap",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Imogen_Heap_at_2025_SXSW_London.jpg/330px-Imogen_Heap_at_2025_SXSW_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British musician (born 1977)",
+        "extract": "Imogen Jennifer Jane Heap is an English musician, singer, songwriter, record producer, and entrepreneur. She is considered a pioneer in pop music, particularly electropop, and in music technology.",
+        "born": 1977,
         "highlights": [
-          "Professional footballer playing as a winger",
-          "Represented the England national team",
-          "Born in Jamaica"
+          "English musician, singer, songwriter, and producer",
+          "Pioneer in pop music and technology"
         ]
       },
       {
-        "name": "Gregg Allman",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gregg_Allman_1975.JPG/330px-Gregg_Allman_1975.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American musician (1947–2017)",
-        "extract": "Gregory LeNoir Allman was an American musician, singer and songwriter. He was known for being a founding member, lead singer, and keyboardist for the Allman Brothers Band. Allman grew up with an interest in rhythm and blues music, and the Allman Brothers Band fused it with rock music, jazz, and country. He wrote several of the band's most popular songs, including \"Whipping Post\", \"Melissa\", and \"Midnight Rider\". Allman also had a successful solo career, releasing eight studio albums.",
-        "born": 1947,
+        "name": "Elisabeth Schwarzkopf",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Elisabeth_Schwarzkopf_FDC_76_1858.3.jpg/330px-Elisabeth_Schwarzkopf_FDC_76_1858.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German-born opera soprano (1915–2006)",
+        "extract": "Dame Olga Maria Elisabeth Friederike Schwarzkopf, was a German-born Austro-British lyric soprano. She was among the foremost singers of lieder, and is renowned for her performances of Viennese operetta, as well as the operas of Mozart, Wagner and Richard Strauss. After retiring from the stage, she was a voice teacher internationally. She is considered one of the greatest sopranos of the 20th century.",
+        "born": 1915,
         "highlights": [
-          "Founding member of the Allman Brothers Band",
-          "Wrote popular songs like 'Midnight Rider'",
-          "Released eight solo studio albums"
+          "Renowned lyric soprano of the 20th century",
+          "Famous for Mozart, Wagner, and Strauss operas",
+          "International voice teacher after retiring"
         ]
       }
     ]
