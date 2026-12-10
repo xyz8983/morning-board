@@ -1,64 +1,58 @@
 {
-  "generatedAt": "2026-12-10T03:55:54.477Z",
+  "generatedAt": "2026-12-10T08:01:38.979Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.6,
+    "tempC": 3.3,
     "condition": "Overcast",
     "code": 3,
-    "highC": 11.3,
-    "lowC": 1,
-    "rainChance": 0
+    "highC": 10.8,
+    "lowC": 1.6,
+    "rainChance": 7
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "World",
-          "Supreme Court",
-          "Immigration"
+          "Business",
+          "Federal Reserve"
         ],
-        "summary": "Supreme Court justices questioned the legality of Trump's third-country deportation process, which could impact future immigration enforcement."
+        "summary": "The Federal Reserve unanimously raised interest rates, resisting political pressure and prioritizing inflation control."
+      },
+      {
+        "keywords": [
+          "World",
+          "China Military"
+        ],
+        "summary": "China showcased advanced military hardware at an air show, highlighting escalating geopolitical tensions with the United States."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Supreme Court"
+        ],
+        "summary": "The Supreme Court heard arguments regarding third-country deportations, which could significantly impact executive immigration powers."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Government Shutdown"
+        ],
+        "summary": "Senate Democrats blocked a funding bill, increasing the immediate risk of a government shutdown."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Legal Education"
+        ],
+        "summary": "The Education Department removed the American Bar Association's accreditation authority, altering oversight standards for law schools."
       },
       {
         "keywords": [
           "Business",
-          "Federal Reserve",
-          "Interest Rates"
+          "Nvidia"
         ],
-        "summary": "The Federal Reserve raised interest rates and signaled further increases to combat persistent inflation."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Government Shutdown",
-          "Congress"
-        ],
-        "summary": "The House voted to avert a government shutdown, though the Senate is pursuing a separate funding plan."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Apple",
-          "iOS Update"
-        ],
-        "summary": "The new iOS update introduces helpful features to Apple's Calendar app, improving daily schedule management."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Film Review",
-          "Cinema"
-        ],
-        "summary": "The final installment of the sci-fi trilogy received mixed reviews for being bleak yet superficial."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "MLB",
-          "Labor Relations"
-        ],
-        "summary": "Major League Baseball players remain united against a salary cap as potential lockouts threaten team solidarity."
+        "summary": "Nvidia shares faced downward pressure, reflecting broader market anxieties over high tech valuations."
       }
     ]
   },
@@ -90,61 +84,61 @@
         "name": "FTSE 100",
         "symbol": "^FTSE",
         "price": 10978.17,
-        "changePct": 0.24133151444428275
+        "changePct": 0
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3673.0833,
-        "changePct": 1.0457016345181376
+        "price": 3652.708,
+        "changePct": 0.3604252127300036
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4047.353,
-        "changePct": 1.2889629435353924
+        "price": 4016.948,
+        "changePct": 0.5280481139422698
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22426.96,
-        "changePct": -0.07276116826009799
+        "price": 22459.76,
+        "changePct": -0.412543010180558
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
         "source": "JokeAPI"
       },
       {
-        "joke": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "hit-the-nail-on-the-head",
-    "title": "Hit the nail on the head",
-    "glossZh": "“一语中的” 或 “切中要害”。",
-    "interpretationEn": "This phrase originates from carpentry, where hitting the nail directly on the head ensures it goes in straight, accomplishing the task effectively. In English, this phrase is used metaphorically to describe a situation where someone perfectly addresses an issue or makes a correct or precise statement.",
-    "interpretationZh": "这个短语起源于木工活儿中的比喻，当你将钉子准确无误地钉到正确的位置时，你就做到了 “hit the nail on the head”。这个短语在英语中比喻说话或做事非常精准，直击要点和核心。",
+    "id": "pigheaded",
+    "title": "Pigheaded",
+    "glossZh": "“固执的” 或 “顽固的”，形容一个人非常固执，不轻易改变自己的看法或计划。",
+    "interpretationEn": "The phrase comes from “<em>pig</em>” and “headed,” as pigs are often seen as stubborn and difficult to manage. Therefore, calling someone “<em>pigheaded</em>” means they are firmly set in their ways and hard to convince otherwise.",
+    "interpretationZh": "这个短语来源于 “<em>pig</em>” (猪) 和 “<em>headed</em>” (头)，因为猪通常被认为是顽固和不易驱使的动物。因此，用 “<em>pigheaded</em>” 来描述一个人固执己见，难以劝导或改变主意。",
     "examples": [
       {
-        "en": "You really <em>hit the nail on the head</em> with your analysis of the problem.",
-        "zh": "你对问题的分析真是一语中的。"
+        "en": "He’s so <em>pigheaded</em> that he refused to listen to anyone’s suggestions.",
+        "zh": "他非常固执，拒绝听取任何人的建议。"
       },
       {
-        "en": "Her comment about the company’s culture <em>hit the nail on the head</em>.",
-        "zh": "她对公司文化的评论切中要害。"
+        "en": "Don’t be <em>pigheaded</em>, sometimes you need to compromise.",
+        "zh": "不要那么顽固，有时候你需要妥协。"
       },
       {
-        "en": "When he said that our strategy needed to change, he really <em>hit the nail on the head</em>.",
-        "zh": "他说我们的策略需要改变时，确实切中要害。"
+        "en": "Her <em>pigheaded</em> attitude made the negotiation difficult.",
+        "zh": "她顽固的态度使谈判变得困难。"
       }
     ]
   },
@@ -152,37 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Rumer Godden",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rumer_Godden_%281%29.jpg/330px-Rumer_Godden_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British author (1907–1998)",
-        "extract": "Margaret Rumer Godden was a British author of more than 60 fiction and non-fiction books. Nine of her works have been made into films, most notably Black Narcissus in 1947 and The River in 1951.",
-        "born": 1907,
+        "name": "Tacko Fall",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tacko_Fall_%2851688247084%29.jpg/330px-Tacko_Fall_%2851688247084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Senegalese basketball player (born 1995)",
+        "extract": "El Hadji Tacko Sereigne Diop Fall is a Senegalese professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA), on a two-way contract with the Delaware Blue Coats of the NBA G League. He played college basketball for the UCF Knights. Fall has made the NBA G League All-Defensive Team in 2020 and 2022, leading the G League in blocks in the latter year.",
+        "born": 1995,
         "highlights": [
-          "Authored over 60 fiction and non-fiction books",
-          "Notable film adaptations include Black Narcissus and The River"
+          "Senegalese professional basketball player for the NBA",
+          "Made the NBA G League All-Defensive Team",
+          "Led the G League in blocks in 2022"
         ]
       },
       {
-        "name": "Joseph Škoda",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Joseph_Skoda.jpg/330px-Joseph_Skoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Czech-Austrian dermatologist, internist and university educator",
-        "extract": "Joseph Škoda was a Czech-Austrian medical doctor, medical professor and dermatologist. Together with Carl Freiherr von Rokitansky, he was the founder of the Modern Medical School of Vienna.",
-        "born": 1805,
+        "name": "María Bibiana Benítez",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mar%C3%ADa_Bibiana_Ben%C3%ADtez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Puerto Rican writer",
+        "extract": "María Bibiana Benítez Batista was a Puerto Rican writer who was Puerto Rico's first female poet and one of its first playwrights. She was the first of three renowned poets in her family, the others being her niece and adopted daughter Alejandrina Benítez de Gautier, and Alejandrina's son José Gautier Benítez.",
+        "born": 1783,
         "highlights": [
-          "Czech-Austrian medical doctor and professor",
-          "Co-founder of the Modern Medical School of Vienna"
+          "Puerto Rico's first female poet",
+          "One of Puerto Rico's first playwrights",
+          "First of three renowned poets in her family"
         ]
       },
       {
-        "name": "Eric Reid",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Eric_Reid_2017.jpg/330px-Eric_Reid_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American football player (born 1991)",
-        "extract": "Eric Todd Reid Jr. is an American former professional football player who was a safety in the National Football League (NFL). He played college football for LSU Tigers, receiving consensus All-American recognition. He was selected in the first round of the 2013 NFL draft by the San Francisco 49ers, with whom he made the 2014 Pro Bowl.",
-        "born": 1991,
+        "name": "Ivan Demidov",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Demidov_93_Face_Face_Espoirs_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Russian ice hockey player (born 2005)",
+        "extract": "Ivan Alexeyevich Demidov is a Russian professional ice hockey player who is a right winger for the Montreal Canadiens of the National Hockey League (NHL). He was selected in the first round, fifth overall, by the Canadiens in the 2024 NHL entry draft.",
+        "born": 2005,
         "highlights": [
-          "Former NFL safety and consensus All-American",
-          "Drafted in the first round by 49ers",
-          "Made the 2014 Pro Bowl"
+          "Russian professional ice hockey right winger",
+          "Drafted fifth overall by Montreal Canadiens in 2024"
         ]
       }
     ]
