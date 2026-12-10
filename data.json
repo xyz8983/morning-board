@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T03:59:50.539Z",
+  "generatedAt": "2026-12-10T03:55:54.477Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.8,
+    "tempC": 3.6,
     "condition": "Overcast",
     "code": 3,
-    "highC": 10.1,
-    "lowC": 2.2,
+    "highC": 11.3,
+    "lowC": 1,
     "rainChance": 0
   },
   "hotTopics": {
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Saudi Arabia",
-          "Conflict"
+          "Supreme Court",
+          "Immigration"
         ],
-        "summary": "Thirteen people were injured after a Houthi attack damaged a major landmark in Riyadh, escalating regional tensions."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Congress",
-          "Federal Budget"
-        ],
-        "summary": "Senate Republicans introduced a new funding bill to block House budget demands and prevent a government shutdown."
+        "summary": "Supreme Court justices questioned the legality of Trump's third-country deportation process, which could impact future immigration enforcement."
       },
       {
         "keywords": [
           "Business",
-          "US Justice",
-          "Semiconductors"
+          "Federal Reserve",
+          "Interest Rates"
         ],
-        "summary": "Federal prosecutors charged a Chinese CEO with conspiring to divert restricted Nvidia technology to China."
+        "summary": "The Federal Reserve raised interest rates and signaled further increases to combat persistent inflation."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Government Shutdown",
+          "Congress"
+        ],
+        "summary": "The House voted to avert a government shutdown, though the Senate is pursuing a separate funding plan."
       },
       {
         "keywords": [
           "Tech",
-          "Artificial Intelligence",
-          "Google"
+          "Apple",
+          "iOS Update"
         ],
-        "summary": "Google launched a new AI image generator capable of precisely matching custom user styles."
+        "summary": "The new iOS update introduces helpful features to Apple's Calendar app, improving daily schedule management."
       },
       {
         "keywords": [
           "Entertainment",
-          "Comics",
-          "Obituary"
+          "Film Review",
+          "Cinema"
         ],
-        "summary": "Frank Miller, the legendary comic book creator behind Sin City and iconic Batman stories, has died."
+        "summary": "The final installment of the sci-fi trilogy received mixed reviews for being bleak yet superficial."
       },
       {
         "keywords": [
           "Sports",
-          "College Football",
-          "Heisman"
+          "MLB",
+          "Labor Relations"
         ],
-        "summary": "Ohio State wide receiver Jeremiah Smith has emerged as the leading favorite to win the Heisman Trophy."
+        "summary": "Major League Baseball players remain united against a salary cap as potential lockouts threaten team solidarity."
       }
     ]
   },
@@ -68,83 +68,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7257.08,
-        "changePct": 0.4782251119412279
+        "price": 7258.07,
+        "changePct": 0.013641850441221286
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24026.105,
-        "changePct": 0.8397116851377064
+        "price": 24063.383,
+        "changePct": 0.15515623526993685
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6173.87,
-        "changePct": -0.23463291744703282
+        "price": 6210.3,
+        "changePct": 0.5900674941325342
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10951.74,
-        "changePct": -0.22948128484011932
+        "price": 10978.17,
+        "changePct": 0.24133151444428275
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3618.8916,
-        "changePct": -0.5688298205291973
+        "price": 3673.0833,
+        "changePct": 1.0457016345181376
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3986.281,
-        "changePct": -0.6866735943583219
+        "price": 4047.353,
+        "changePct": 1.2889629435353924
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22314.6,
-        "changePct": -1.0561004009261843
+        "price": 22426.96,
+        "changePct": -0.07276116826009799
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Never date a baker. They're too kneady.",
+        "joke": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+        "joke": "// This line doesn't actually do anything, but the code stops working when I delete it.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "have-bats-in-ones-belfry",
-    "title": "Have bats in one’s belfry",
-    "glossZh": "“头脑不清楚” 或 “行为古怪”。",
-    "interpretationEn": "This idiom originates from the imagery of bats in a belfry (a church tower). When there are bats flying around in a belfry, it creates a sense of disorder and confusion. Similarly, having “bats in one’s belfry” implies that someone’s mind is in disarray or that they are eccentric. It is used to describe someone who behaves unusually or whose thoughts are jumbled.",
-    "interpretationZh": "这个短语的起源可以追溯到古老的钟楼（belfry），钟楼的顶部常常会有一些做巢的蝙蝠。如果钟楼内有蝙蝠飞来飞去，整个钟楼就会显得混乱和不协调，比喻一个人的头脑里面也如同有一些蝙蝠飞来飞去那样，神智不清或行为怪异。那么，这个习语通常用来描述一个人行为不寻常或思维不清晰。",
+    "id": "hit-the-nail-on-the-head",
+    "title": "Hit the nail on the head",
+    "glossZh": "“一语中的” 或 “切中要害”。",
+    "interpretationEn": "This phrase originates from carpentry, where hitting the nail directly on the head ensures it goes in straight, accomplishing the task effectively. In English, this phrase is used metaphorically to describe a situation where someone perfectly addresses an issue or makes a correct or precise statement.",
+    "interpretationZh": "这个短语起源于木工活儿中的比喻，当你将钉子准确无误地钉到正确的位置时，你就做到了 “hit the nail on the head”。这个短语在英语中比喻说话或做事非常精准，直击要点和核心。",
     "examples": [
       {
-        "en": "People say he’s got <em>bats in his belfry</em> because of his strange inventions.",
-        "zh": "人们说他脑子有问题，因为他的发明都很古怪。"
+        "en": "You really <em>hit the nail on the head</em> with your analysis of the problem.",
+        "zh": "你对问题的分析真是一语中的。"
       },
       {
-        "en": "Don’t mind her; she’s got <em>bats in her belfry</em> sometimes.",
-        "zh": "别在意她；她有时会显得有点怪异。"
+        "en": "Her comment about the company’s culture <em>hit the nail on the head</em>.",
+        "zh": "她对公司文化的评论切中要害。"
       },
       {
-        "en": "That guy has <em>bats in his belfry</em> if he thinks he can run a marathon without training.",
-        "zh": "如果那个人认为自己不用训练就能跑马拉松，那他真是脑子不清楚。"
+        "en": "When he said that our strategy needed to change, he really <em>hit the nail on the head</em>.",
+        "zh": "他说我们的策略需要改变时，确实切中要害。"
       }
     ]
   },
@@ -152,38 +152,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Mardy Fish",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mardy_Fish_2010-08-03.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American tennis player (born 1981)",
-        "extract": "Mardy Simpson Fish is an American former professional tennis player. He was a hardcourt specialist. He is one of several American tennis players who rose to prominence in the early 2000s.",
-        "born": 1981,
+        "name": "Rumer Godden",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rumer_Godden_%281%29.jpg/330px-Rumer_Godden_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British author (1907–1998)",
+        "extract": "Margaret Rumer Godden was a British author of more than 60 fiction and non-fiction books. Nine of her works have been made into films, most notably Black Narcissus in 1947 and The River in 1951.",
+        "born": 1907,
         "highlights": [
-          "American former professional tennis player",
-          "Hardcourt specialist",
-          "Prominent in the early 2000s"
+          "Authored over 60 fiction and non-fiction books",
+          "Notable film adaptations include Black Narcissus and The River"
         ]
       },
       {
-        "name": "Imogen Heap",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Imogen_Heap_at_2025_SXSW_London.jpg/330px-Imogen_Heap_at_2025_SXSW_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British musician (born 1977)",
-        "extract": "Imogen Jennifer Jane Heap is an English musician, singer, songwriter, record producer, and entrepreneur. She is considered a pioneer in pop music, particularly electropop, and in music technology.",
-        "born": 1977,
+        "name": "Joseph Škoda",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Joseph_Skoda.jpg/330px-Joseph_Skoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Czech-Austrian dermatologist, internist and university educator",
+        "extract": "Joseph Škoda was a Czech-Austrian medical doctor, medical professor and dermatologist. Together with Carl Freiherr von Rokitansky, he was the founder of the Modern Medical School of Vienna.",
+        "born": 1805,
         "highlights": [
-          "English musician, singer, songwriter, and producer",
-          "Pioneer in pop music and technology"
+          "Czech-Austrian medical doctor and professor",
+          "Co-founder of the Modern Medical School of Vienna"
         ]
       },
       {
-        "name": "Elisabeth Schwarzkopf",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Elisabeth_Schwarzkopf_FDC_76_1858.3.jpg/330px-Elisabeth_Schwarzkopf_FDC_76_1858.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German-born opera soprano (1915–2006)",
-        "extract": "Dame Olga Maria Elisabeth Friederike Schwarzkopf, was a German-born Austro-British lyric soprano. She was among the foremost singers of lieder, and is renowned for her performances of Viennese operetta, as well as the operas of Mozart, Wagner and Richard Strauss. After retiring from the stage, she was a voice teacher internationally. She is considered one of the greatest sopranos of the 20th century.",
-        "born": 1915,
+        "name": "Eric Reid",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Eric_Reid_2017.jpg/330px-Eric_Reid_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American football player (born 1991)",
+        "extract": "Eric Todd Reid Jr. is an American former professional football player who was a safety in the National Football League (NFL). He played college football for LSU Tigers, receiving consensus All-American recognition. He was selected in the first round of the 2013 NFL draft by the San Francisco 49ers, with whom he made the 2014 Pro Bowl.",
+        "born": 1991,
         "highlights": [
-          "Renowned lyric soprano of the 20th century",
-          "Famous for Mozart, Wagner, and Strauss operas",
-          "International voice teacher after retiring"
+          "Former NFL safety and consensus All-American",
+          "Drafted in the first round by 49ers",
+          "Made the 2014 Pro Bowl"
         ]
       }
     ]
