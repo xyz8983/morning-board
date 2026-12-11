@@ -1,60 +1,13 @@
 {
-  "generatedAt": "2026-12-11T06:24:16.819Z",
+  "generatedAt": "2026-12-11T09:33:25.311Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6.2,
-    "condition": "Light drizzle",
-    "code": 51,
-    "highC": 9.4,
-    "lowC": 3.7,
-    "rainChance": 9
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Israel Politics"
-        ],
-        "summary": "Gadi Eisenkot has taken power in Israel, ending Benjamin Netanyahu's long tenure as prime minister."
-      },
-      {
-        "keywords": [
-          "Politics",
-          "US Congress"
-        ],
-        "summary": "US senators are shifting focus to a narrow spending bill to prevent an imminent government shutdown."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Cybersecurity"
-        ],
-        "summary": "State-level cyberattacks are disrupting unemployment claims and government paychecks across multiple states."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Artificial Intelligence"
-        ],
-        "summary": "Google has integrated new Gemini transcription models directly into its mobile application for easier use."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Obituary"
-        ],
-        "summary": "Don McLean, the celebrated singer-songwriter famed for the classic anthem American Pie, has died."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "College Football"
-        ],
-        "summary": "Michigan is hiring coach Jake Dickert, who will finish coaching Wake Forest in the college football playoff first."
-      }
-    ]
+    "tempC": 5.5,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 9.9,
+    "lowC": 3.4,
+    "rainChance": 11
   },
   "market": {
     "indices": [
@@ -76,69 +29,69 @@
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6120.96,
-        "changePct": -1.4385778464808487
+        "price": 5967.14,
+        "changePct": -2.5130044960267623
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10877.32,
-        "changePct": -0.9189120256508445
+        "price": 10685.68,
+        "changePct": -1.7618310392633427
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3626.145,
-        "changePct": -0.24552484546377873
+        "price": 3629.098,
+        "changePct": -0.16428844561453304
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3988.812,
-        "changePct": -0.700432268478456
+        "price": 3989.751,
+        "changePct": -0.6770563124043344
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22233.2,
-        "changePct": -0.9361368426211767
+        "price": 22227.41,
+        "changePct": -0.9619351877843251
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
         "source": "JokeAPI"
       },
       {
-        "joke": "My parents raised me as an only child, which really annoyed my younger brother.",
+        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "put-my-foot-down",
-    "title": "Put my foot down",
-    "glossZh": "“坚持立场” 或 “断然拒绝”。",
-    "interpretationEn": "This idiom originally comes from the act of pressing down on a car’s brake pedal to stop firmly. It metaphorically describes a person taking a decisive stand or position on an issue. It is often used in family, work, or any relationship context when someone wants to express their strong intention or to stop something.",
-    "interpretationZh": "这个短语源自驾驶时需要踩刹车以果断停车的动作，比喻一个人果断坚决地做出某个决定或立场。在家庭、工作或任何关系中，当人们要表达他们强烈的意愿或制止某事时，常常会使用这个短语。",
+    "id": "across-the-board",
+    "title": "Across the board",
+    "glossZh": "全面的；普遍的；在所有方面。",
+    "interpretationEn": "This phrase originates from horse racing terminology, referring to placing bets on all of the races. In modern English, it is widely used to signify something that affects all parts or members of a given area, field, or organization. It typically describes widespread changes, measures, or applications.",
+    "interpretationZh": "“<em>Across the board</em>” 这个短语起源于赛马术语，指的是在所有的赛道上投注。但是，在现代英语中，它被广泛用于表示某个方面、领域或组织的所有部分或成员。通常用于描述普遍的变化，措施或应用。",
     "examples": [
       {
-        "en": "She had to <em>put her foot down</em> when her kids asked for ice cream before dinner.",
-        "zh": "当她的孩子们要求饭前吃冰淇淋时，她不得不坚持立场。"
+        "en": "The company announced a <em>10% salary increase across the board</em> for all employees.",
+        "zh": "公司宣布全体员工普遍加薪 10%。"
       },
       {
-        "en": "My boss <em>put his foot down</em> about the deadline next week.",
-        "zh": "我的老板对下周的截止日期坚持立场。"
+        "en": "There will be budget cuts <em>across the board</em> next year.",
+        "zh": "明年将全面削减预算。"
       },
       {
-        "en": "Sometimes, you need to <em>put your foot down</em> to maintain order.",
-        "zh": "有时，你需要坚持立场以维持秩序。"
+        "en": "The new policy applies <em>across the board</em> regardless of seniority.",
+        "zh": "新政策无论资历如何，适用于所有人。"
       }
     ]
   },
@@ -146,37 +99,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Fabrizio Ravanelli",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fabrizio_Ravanelli_maggio_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Italian football player and manager",
-        "extract": "Fabrizio Ravanelli is an Italian football manager and former player.",
-        "born": 1968,
+        "name": "Pierre Pilote",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pierre_Pilote_Chex_card.jpg/330px-Pierre_Pilote_Chex_card.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Canadian ice hockey player (1931–2017)",
+        "extract": "Joseph Albert Pierre Paul Pilote was a Canadian professional ice hockey defenceman and perennial All-Star, most notably for the Chicago Black Hawks of the National Hockey League (NHL), for which he served as team captain for seven seasons. He won the James Norris Memorial Trophy three times for best defenceman in the NHL.",
+        "born": 1931,
         "highlights": [
-          "Italian football manager",
-          "Former football player"
+          "NHL defenceman and Chicago Black Hawks captain",
+          "Won James Norris Memorial Trophy three times",
+          "Perennial NHL All-Star"
         ]
       },
       {
-        "name": "Hans van den Broek",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hans_van_den_Broek_1993_%28P-002308_05-5A%29.jpg/330px-Hans_van_den_Broek_1993_%28P-002308_05-5A%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Dutch politician and diplomat (1936–2025)",
-        "extract": "Henri \"Hans\" van den Broek was a Dutch politician and diplomat of the defunct Catholic People's Party (KVP) and later the Christian Democratic Appeal (CDA) party and jurist who served as European Commissioner from 6 January 1993 until 16 September 1999.",
-        "born": 1936,
+        "name": "McCoy Tyner",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mccoy_Tyner_1973_gh_%28cropped%29.jpg/330px-Mccoy_Tyner_1973_gh_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American jazz pianist (1938–2020)",
+        "extract": "Alfred McCoy Tyner was an American jazz pianist and composer known for his work with the John Coltrane Quartet from 1960 to 1965 and his long solo career afterward. He was an NEA Jazz Master and a five-time Grammy Award winner. Tyner has been widely imitated and is one of the most recognizable and influential jazz pianists of all time.",
+        "born": 1938,
         "highlights": [
-          "Dutch politician and diplomat",
-          "Served as European Commissioner"
+          "Played with the John Coltrane Quartet",
+          "Five-time Grammy Award winner",
+          "Named an NEA Jazz Master"
         ]
       },
       {
-        "name": "Salim Durani",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/0/04/Salim_Durani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Afghan-born Indian cricketer (1934–2023)",
-        "extract": "Salim Durani was an Afghan-born Indian cricketer who played in 29 Test matches from 1960 to 1973. An all-rounder, Durani was a slow left-arm orthodox bowler and a left-handed batsman famous for his six-hitting prowess. He was the only Indian Test cricketer to have been born in Afghanistan. He was the first cricketer to win an Arjuna Award. In 2011, he was awarded the C. K. Nayudu Lifetime Achievement Award, the highest honour bestowed by the Indian cricket board on a former player.",
-        "born": 1934,
+        "name": "Leo Ornstein",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Leo_Ornstein_by_Apeda_Studio_%28ca._1918%29.jpg/330px-Leo_Ornstein_by_Apeda_Studio_%28ca._1918%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American composer and pianist (1895–2002)",
+        "extract": "Leo Ornstein was an American experimental composer and pianist of the early twentieth century. His performances of works by avant-garde composers and his own innovative and even shocking pieces made him a cause célèbre on both sides of the Atlantic. The bulk of his experimental works were written for piano.",
+        "born": 1893,
         "highlights": [
-          "Played in 29 Test matches",
-          "First cricketer to win Arjuna Award",
-          "Won C. K. Nayudu Lifetime Achievement Award"
+          "American experimental composer and pianist",
+          "Shocking, innovative pieces made him famous",
+          "Wrote bulk of experimental works for piano"
         ]
       }
     ]
