@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-10T08:01:38.979Z",
+  "generatedAt": "2026-12-11T06:24:16.819Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.3,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 10.8,
-    "lowC": 1.6,
-    "rainChance": 7
+    "tempC": 6.2,
+    "condition": "Light drizzle",
+    "code": 51,
+    "highC": 9.4,
+    "lowC": 3.7,
+    "rainChance": 9
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "Business",
-          "Federal Reserve"
-        ],
-        "summary": "The Federal Reserve unanimously raised interest rates, resisting political pressure and prioritizing inflation control."
-      },
-      {
-        "keywords": [
           "World",
-          "China Military"
+          "Israel Politics"
         ],
-        "summary": "China showcased advanced military hardware at an air show, highlighting escalating geopolitical tensions with the United States."
+        "summary": "Gadi Eisenkot has taken power in Israel, ending Benjamin Netanyahu's long tenure as prime minister."
       },
       {
         "keywords": [
           "Politics",
-          "Supreme Court"
+          "US Congress"
         ],
-        "summary": "The Supreme Court heard arguments regarding third-country deportations, which could significantly impact executive immigration powers."
-      },
-      {
-        "keywords": [
-          "Politics",
-          "Government Shutdown"
-        ],
-        "summary": "Senate Democrats blocked a funding bill, increasing the immediate risk of a government shutdown."
-      },
-      {
-        "keywords": [
-          "Politics",
-          "Legal Education"
-        ],
-        "summary": "The Education Department removed the American Bar Association's accreditation authority, altering oversight standards for law schools."
+        "summary": "US senators are shifting focus to a narrow spending bill to prevent an imminent government shutdown."
       },
       {
         "keywords": [
           "Business",
-          "Nvidia"
+          "Cybersecurity"
         ],
-        "summary": "Nvidia shares faced downward pressure, reflecting broader market anxieties over high tech valuations."
+        "summary": "State-level cyberattacks are disrupting unemployment claims and government paychecks across multiple states."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Artificial Intelligence"
+        ],
+        "summary": "Google has integrated new Gemini transcription models directly into its mobile application for easier use."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Obituary"
+        ],
+        "summary": "Don McLean, the celebrated singer-songwriter famed for the classic anthem American Pie, has died."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football"
+        ],
+        "summary": "Michigan is hiring coach Jake Dickert, who will finish coaching Wake Forest in the college football playoff first."
       }
     ]
   },
@@ -62,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7258.07,
-        "changePct": 0.013641850441221286
+        "price": 7046.57,
+        "changePct": -2.9139977983127747
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24063.383,
-        "changePct": 0.15515623526993685
+        "price": 23334.34,
+        "changePct": -3.0296779135336105
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6210.3,
-        "changePct": 0.5900674941325342
+        "price": 6120.96,
+        "changePct": -1.4385778464808487
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10978.17,
-        "changePct": 0
+        "price": 10877.32,
+        "changePct": -0.9189120256508445
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3652.708,
-        "changePct": 0.3604252127300036
+        "price": 3626.145,
+        "changePct": -0.24552484546377873
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4016.948,
-        "changePct": 0.5280481139422698
+        "price": 3988.812,
+        "changePct": -0.700432268478456
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22459.76,
-        "changePct": -0.412543010180558
+        "price": 22233.2,
+        "changePct": -0.9361368426211767
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
+        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
         "source": "JokeAPI"
       },
       {
-        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+        "joke": "My parents raised me as an only child, which really annoyed my younger brother.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "pigheaded",
-    "title": "Pigheaded",
-    "glossZh": "“固执的” 或 “顽固的”，形容一个人非常固执，不轻易改变自己的看法或计划。",
-    "interpretationEn": "The phrase comes from “<em>pig</em>” and “headed,” as pigs are often seen as stubborn and difficult to manage. Therefore, calling someone “<em>pigheaded</em>” means they are firmly set in their ways and hard to convince otherwise.",
-    "interpretationZh": "这个短语来源于 “<em>pig</em>” (猪) 和 “<em>headed</em>” (头)，因为猪通常被认为是顽固和不易驱使的动物。因此，用 “<em>pigheaded</em>” 来描述一个人固执己见，难以劝导或改变主意。",
+    "id": "put-my-foot-down",
+    "title": "Put my foot down",
+    "glossZh": "“坚持立场” 或 “断然拒绝”。",
+    "interpretationEn": "This idiom originally comes from the act of pressing down on a car’s brake pedal to stop firmly. It metaphorically describes a person taking a decisive stand or position on an issue. It is often used in family, work, or any relationship context when someone wants to express their strong intention or to stop something.",
+    "interpretationZh": "这个短语源自驾驶时需要踩刹车以果断停车的动作，比喻一个人果断坚决地做出某个决定或立场。在家庭、工作或任何关系中，当人们要表达他们强烈的意愿或制止某事时，常常会使用这个短语。",
     "examples": [
       {
-        "en": "He’s so <em>pigheaded</em> that he refused to listen to anyone’s suggestions.",
-        "zh": "他非常固执，拒绝听取任何人的建议。"
+        "en": "She had to <em>put her foot down</em> when her kids asked for ice cream before dinner.",
+        "zh": "当她的孩子们要求饭前吃冰淇淋时，她不得不坚持立场。"
       },
       {
-        "en": "Don’t be <em>pigheaded</em>, sometimes you need to compromise.",
-        "zh": "不要那么顽固，有时候你需要妥协。"
+        "en": "My boss <em>put his foot down</em> about the deadline next week.",
+        "zh": "我的老板对下周的截止日期坚持立场。"
       },
       {
-        "en": "Her <em>pigheaded</em> attitude made the negotiation difficult.",
-        "zh": "她顽固的态度使谈判变得困难。"
+        "en": "Sometimes, you need to <em>put your foot down</em> to maintain order.",
+        "zh": "有时，你需要坚持立场以维持秩序。"
       }
     ]
   },
@@ -146,38 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Tacko Fall",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tacko_Fall_%2851688247084%29.jpg/330px-Tacko_Fall_%2851688247084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Senegalese basketball player (born 1995)",
-        "extract": "El Hadji Tacko Sereigne Diop Fall is a Senegalese professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA), on a two-way contract with the Delaware Blue Coats of the NBA G League. He played college basketball for the UCF Knights. Fall has made the NBA G League All-Defensive Team in 2020 and 2022, leading the G League in blocks in the latter year.",
-        "born": 1995,
+        "name": "Fabrizio Ravanelli",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fabrizio_Ravanelli_maggio_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Italian football player and manager",
+        "extract": "Fabrizio Ravanelli is an Italian football manager and former player.",
+        "born": 1968,
         "highlights": [
-          "Senegalese professional basketball player for the NBA",
-          "Made the NBA G League All-Defensive Team",
-          "Led the G League in blocks in 2022"
+          "Italian football manager",
+          "Former football player"
         ]
       },
       {
-        "name": "María Bibiana Benítez",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mar%C3%ADa_Bibiana_Ben%C3%ADtez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Puerto Rican writer",
-        "extract": "María Bibiana Benítez Batista was a Puerto Rican writer who was Puerto Rico's first female poet and one of its first playwrights. She was the first of three renowned poets in her family, the others being her niece and adopted daughter Alejandrina Benítez de Gautier, and Alejandrina's son José Gautier Benítez.",
-        "born": 1783,
+        "name": "Hans van den Broek",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hans_van_den_Broek_1993_%28P-002308_05-5A%29.jpg/330px-Hans_van_den_Broek_1993_%28P-002308_05-5A%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Dutch politician and diplomat (1936–2025)",
+        "extract": "Henri \"Hans\" van den Broek was a Dutch politician and diplomat of the defunct Catholic People's Party (KVP) and later the Christian Democratic Appeal (CDA) party and jurist who served as European Commissioner from 6 January 1993 until 16 September 1999.",
+        "born": 1936,
         "highlights": [
-          "Puerto Rico's first female poet",
-          "One of Puerto Rico's first playwrights",
-          "First of three renowned poets in her family"
+          "Dutch politician and diplomat",
+          "Served as European Commissioner"
         ]
       },
       {
-        "name": "Ivan Demidov",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Demidov_93_Face_Face_Espoirs_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Russian ice hockey player (born 2005)",
-        "extract": "Ivan Alexeyevich Demidov is a Russian professional ice hockey player who is a right winger for the Montreal Canadiens of the National Hockey League (NHL). He was selected in the first round, fifth overall, by the Canadiens in the 2024 NHL entry draft.",
-        "born": 2005,
+        "name": "Salim Durani",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/0/04/Salim_Durani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Afghan-born Indian cricketer (1934–2023)",
+        "extract": "Salim Durani was an Afghan-born Indian cricketer who played in 29 Test matches from 1960 to 1973. An all-rounder, Durani was a slow left-arm orthodox bowler and a left-handed batsman famous for his six-hitting prowess. He was the only Indian Test cricketer to have been born in Afghanistan. He was the first cricketer to win an Arjuna Award. In 2011, he was awarded the C. K. Nayudu Lifetime Achievement Award, the highest honour bestowed by the Indian cricket board on a former player.",
+        "born": 1934,
         "highlights": [
-          "Russian professional ice hockey right winger",
-          "Drafted fifth overall by Montreal Canadiens in 2024"
+          "Played in 29 Test matches",
+          "First cricketer to win Arjuna Award",
+          "Won C. K. Nayudu Lifetime Achievement Award"
         ]
       }
     ]
