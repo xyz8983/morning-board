@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-11T09:33:25.311Z",
+  "generatedAt": "2026-12-12T06:21:49.698Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.5,
+    "tempC": 4.6,
     "condition": "Overcast",
     "code": 3,
-    "highC": 9.9,
-    "lowC": 3.4,
-    "rainChance": 11
+    "highC": 8.7,
+    "lowC": 2.1,
+    "rainChance": 2
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "Politics",
+          "Government Shutdown"
+        ],
+        "summary": "The Senate successfully passed a funding bill to avert an imminent government shutdown."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Retirement Funds"
+        ],
+        "summary": "Principal Financial 401(k) accounts remain locked for nine days, prompting angry customer lawsuits."
+      },
+      {
+        "keywords": [
+          "Technology",
+          "AI Content"
+        ],
+        "summary": "Google updated its SynthID Detector to verify C2PA metadata, improving artificial intelligence tracking."
+      },
+      {
+        "keywords": [
+          "World",
+          "Milwaukee Shooting"
+        ],
+        "summary": "A targeted shooting at a Milwaukee Islamic center left one person dead and another wounded."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Film Industry"
+        ],
+        "summary": "The upcoming 2026 film slate brings major releases tailored specifically for dedicated cinephiles."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NBA Cup"
+        ],
+        "summary": "Star players Jayson Tatum and Victor Wembanyama led the standout performers in the recent NBA Cup."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,36 +62,36 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7046.57,
-        "changePct": -2.9139977983127747
+        "price": 7066.17,
+        "changePct": 0.2781495110387091
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23334.34,
-        "changePct": -3.0296779135336105
+        "price": 23587.96,
+        "changePct": 1.0868959653454908
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 5967.14,
-        "changePct": -2.5130044960267623
+        "price": 6075.43,
+        "changePct": -0.7438375679631911
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10685.68,
-        "changePct": -1.7618310392633427
+        "price": 10790.92,
+        "changePct": -0.7941308964540759
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3629.098,
-        "changePct": -0.16428844561453304
+        "changePct": -0.6464241617867305
       },
       {
         "region": "Asia",
@@ -58,40 +105,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22227.41,
-        "changePct": -0.9619351877843251
+        "changePct": -0.8784627459374681
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
+        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+        "joke": "I'd tell you a joke about NAT but I would have to translate.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "across-the-board",
-    "title": "Across the board",
-    "glossZh": "全面的；普遍的；在所有方面。",
-    "interpretationEn": "This phrase originates from horse racing terminology, referring to placing bets on all of the races. In modern English, it is widely used to signify something that affects all parts or members of a given area, field, or organization. It typically describes widespread changes, measures, or applications.",
-    "interpretationZh": "“<em>Across the board</em>” 这个短语起源于赛马术语，指的是在所有的赛道上投注。但是，在现代英语中，它被广泛用于表示某个方面、领域或组织的所有部分或成员。通常用于描述普遍的变化，措施或应用。",
+    "id": "for-goodness-sake",
+    "title": "For goodness’ sake",
+    "glossZh": "“看在老天的份上” 或 “为了上帝的缘故”。",
+    "interpretationEn": "This phrase originates from older expressions, with “<em>goodness</em>” serving as a euphemism for “<em>God</em>” to avoid directly mentioning God’s name, thereby showing more respect and politeness. In everyday life, this idiom is typically used to express surprise, anger, annoyance, or to make a plea for understanding.",
+    "interpretationZh": "这个短语起源于古老的表达方式，其中 “<em>goodness</em>” 是 “<em>God</em>” 的委婉代替，用以避免直接使用上帝的名字，从而显得更为恭敬和具有礼貌。在日常生活中，这个短语通常被用来表达惊讶、愤怒、恼怒或者请求别人的理解。",
     "examples": [
       {
-        "en": "The company announced a <em>10% salary increase across the board</em> for all employees.",
-        "zh": "公司宣布全体员工普遍加薪 10%。"
+        "en": "For goodness’ sake, turn the music down!",
+        "zh": "看在老天的份上，把音乐声音调低点！"
       },
       {
-        "en": "There will be budget cuts <em>across the board</em> next year.",
-        "zh": "明年将全面削减预算。"
+        "en": "For goodness’ sake, can’t you be a bit more careful?",
+        "zh": "为了上帝的缘故，你能不能小心一点？"
       },
       {
-        "en": "The new policy applies <em>across the board</em> regardless of seniority.",
-        "zh": "新政策无论资历如何，适用于所有人。"
+        "en": "Oh, for goodness’ sake, don’t be so dramatic.",
+        "zh": "哦，看在老天的份上，别这么夸张。"
       }
     ]
   },
@@ -99,39 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Pierre Pilote",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pierre_Pilote_Chex_card.jpg/330px-Pierre_Pilote_Chex_card.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Canadian ice hockey player (1931–2017)",
-        "extract": "Joseph Albert Pierre Paul Pilote was a Canadian professional ice hockey defenceman and perennial All-Star, most notably for the Chicago Black Hawks of the National Hockey League (NHL), for which he served as team captain for seven seasons. He won the James Norris Memorial Trophy three times for best defenceman in the NHL.",
-        "born": 1931,
+        "name": "Mayim Bialik",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Father_Mother_Sister_Brother-69514_%28Mayim_Bialik%29.jpg/330px-Father_Mother_Sister_Brother-69514_%28Mayim_Bialik%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actress, television personality, and author (born 1975)",
+        "extract": "Mayim Chaya Bialik is an American actress and former game show host. From 1991 to 1995, she played the title character of the NBC sitcom Blossom. From 2010 to 2019, she played neuroscientist Amy Farrah Fowler on the CBS sitcom The Big Bang Theory, for which she was nominated four times for the Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and won the Critics' Choice Television Award for Best Supporting Actress in a Comedy Series in 2015 and 2017. Bialik shared hosting duties of Jeopardy! with Ken Jennings on a rotating basis between August 2021 and December 2023.",
+        "born": 1975,
         "highlights": [
-          "NHL defenceman and Chicago Black Hawks captain",
-          "Won James Norris Memorial Trophy three times",
-          "Perennial NHL All-Star"
+          "Played title character in the sitcom Blossom",
+          "Starred as Amy Farrah Fowler in The Big Bang Theory",
+          "Hosted Jeopardy! on a rotating basis"
         ]
       },
       {
-        "name": "McCoy Tyner",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mccoy_Tyner_1973_gh_%28cropped%29.jpg/330px-Mccoy_Tyner_1973_gh_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American jazz pianist (1938–2020)",
-        "extract": "Alfred McCoy Tyner was an American jazz pianist and composer known for his work with the John Coltrane Quartet from 1960 to 1965 and his long solo career afterward. He was an NEA Jazz Master and a five-time Grammy Award winner. Tyner has been widely imitated and is one of the most recognizable and influential jazz pianists of all time.",
-        "born": 1938,
+        "name": "Alfred Werner",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Alfred_Werner_ETH-Bib_Portr_09965.jpg/330px-Alfred_Werner_ETH-Bib_Portr_09965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Swiss chemist (1866–1919)",
+        "extract": "Alfred Werner was a Swiss chemist. He won the Nobel Prize in Chemistry in 1913 for proposing the octahedral configuration of transition metal complexes. He was a student at ETH Zurich and a professor at the University of Zurich. Werner developed the foundational principles for modern coordination chemistry. He was the first inorganic chemist to win the Nobel Prize, and the only one prior to 1973.",
+        "born": 1866,
         "highlights": [
-          "Played with the John Coltrane Quartet",
-          "Five-time Grammy Award winner",
-          "Named an NEA Jazz Master"
+          "Won the 1913 Nobel Prize in Chemistry",
+          "Proposed octahedral configuration of transition metal complexes",
+          "Developed foundational principles for modern coordination chemistry"
         ]
       },
       {
-        "name": "Leo Ornstein",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Leo_Ornstein_by_Apeda_Studio_%28ca._1918%29.jpg/330px-Leo_Ornstein_by_Apeda_Studio_%28ca._1918%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American composer and pianist (1895–2002)",
-        "extract": "Leo Ornstein was an American experimental composer and pianist of the early twentieth century. His performances of works by avant-garde composers and his own innovative and even shocking pieces made him a cause célèbre on both sides of the Atlantic. The bulk of his experimental works were written for piano.",
-        "born": 1893,
+        "name": "Joseph O. Shelby",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Joseph_O._Shelby.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Confederate States Army general (1830–1897)",
+        "extract": "Joseph Orville Shelby was an American Confederate officer who commanded cavalry in the Trans-Mississippi Theater of the American Civil War. After the Confederacy surrendered, Shelby tried to swear fealty to Emperor Maximilian I during the second French intervention in Mexico. With the Emperor's permission, Shelby formed the New Virginia Colony, a colony of Confederate exiles in Mexico, until the end of the intervention in 1867, after which he abandoned the colony.",
+        "born": 1830,
         "highlights": [
-          "American experimental composer and pianist",
-          "Shocking, innovative pieces made him famous",
-          "Wrote bulk of experimental works for piano"
+          "Commanded cavalry in the Trans-Mississippi Theater",
+          "Attempted to swear fealty to Emperor Maximilian I",
+          "Founded the New Virginia Colony in Mexico"
         ]
       }
     ]
