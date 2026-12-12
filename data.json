@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-12T06:21:49.698Z",
+  "generatedAt": "2026-12-12T09:59:41.143Z",
   "weather": {
     "location": "New York City",
-    "tempC": 4.6,
+    "tempC": 3.9,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.7,
+    "highC": 9.2,
     "lowC": 2.1,
-    "rainChance": 2
+    "rainChance": 1
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "Politics",
+          "US/Politics",
           "Government Shutdown"
         ],
-        "summary": "The Senate successfully passed a funding bill to avert an imminent government shutdown."
+        "summary": "The Senate passed a funding bill to avert a federal government shutdown, securing short-term agency operations."
       },
       {
         "keywords": [
           "Business",
-          "Retirement Funds"
+          "Cybersecurity"
         ],
-        "summary": "Principal Financial 401(k) accounts remain locked for nine days, prompting angry customer lawsuits."
-      },
-      {
-        "keywords": [
-          "Technology",
-          "AI Content"
-        ],
-        "summary": "Google updated its SynthID Detector to verify C2PA metadata, improving artificial intelligence tracking."
+        "summary": "A cyber incident locking customers out of Principal retirement accounts has sparked widespread panic and anger."
       },
       {
         "keywords": [
           "World",
-          "Milwaukee Shooting"
+          "Industrial Accident"
         ],
-        "summary": "A targeted shooting at a Milwaukee Islamic center left one person dead and another wounded."
+        "summary": "A massive explosion at a Serbian explosives factory injured numerous people and triggered emergency regional evacuations."
       },
       {
         "keywords": [
-          "Entertainment",
-          "Film Industry"
+          "Tech",
+          "AI Detection"
         ],
-        "summary": "The upcoming 2026 film slate brings major releases tailored specifically for dedicated cinephiles."
+        "summary": "Google's SynthID Detector now checks for C2PA metadata, improving the ability to trace AI-generated content."
       },
       {
         "keywords": [
           "Sports",
           "NBA Cup"
         ],
-        "summary": "Star players Jayson Tatum and Victor Wembanyama led the standout performers in the recent NBA Cup."
+        "summary": "The Celtics defeated the Spurs to capture Boston's first NBA Cup title in a major league milestone."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Media"
+        ],
+        "summary": "Britney Spears reportedly remains unbothered by a new documentary detailing her past with Justin Timberlake."
       }
     ]
   },
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I'd tell you a joke about NAT but I would have to translate.",
+        "joke": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "for-goodness-sake",
-    "title": "For goodness’ sake",
-    "glossZh": "“看在老天的份上” 或 “为了上帝的缘故”。",
-    "interpretationEn": "This phrase originates from older expressions, with “<em>goodness</em>” serving as a euphemism for “<em>God</em>” to avoid directly mentioning God’s name, thereby showing more respect and politeness. In everyday life, this idiom is typically used to express surprise, anger, annoyance, or to make a plea for understanding.",
-    "interpretationZh": "这个短语起源于古老的表达方式，其中 “<em>goodness</em>” 是 “<em>God</em>” 的委婉代替，用以避免直接使用上帝的名字，从而显得更为恭敬和具有礼貌。在日常生活中，这个短语通常被用来表达惊讶、愤怒、恼怒或者请求别人的理解。",
+    "id": "to-butt-in",
+    "title": "To butt in",
+    "glossZh": "“插嘴” 或 “插手”。",
+    "interpretationEn": "This phrase originates from the term “butt,” meaning to strike with the head or horns. “<em>To butt in</em>” is commonly used to describe someone who intrudes into a conversation or affair without being invited, often in an unwelcome manner. This expression has become particularly prevalent to describe interruptions or interference at inappropriate times or settings.",
+    "interpretationZh": "这个短语起源于 “<em>butt</em>”，意思是用头或角撞击。而 “<em>to butt in</em>” 通常用来描述某人不请自来地进入谈话或事务中，通常是不受到欢迎的情况。这个表达变得特别普遍，用来形容在不适当的时间或场合打断或干涉他人的行为。",
     "examples": [
       {
-        "en": "For goodness’ sake, turn the music down!",
-        "zh": "看在老天的份上，把音乐声音调低点！"
+        "en": "Please don’t <em>butt in</em> while we’re talking.",
+        "zh": "请不要在我们说话时插嘴。"
       },
       {
-        "en": "For goodness’ sake, can’t you be a bit more careful?",
-        "zh": "为了上帝的缘故，你能不能小心一点？"
+        "en": "She tends to <em>butt in</em> on other people’s business.",
+        "zh": "她总是喜欢插手别人的事情。"
       },
       {
-        "en": "Oh, for goodness’ sake, don’t be so dramatic.",
-        "zh": "哦，看在老天的份上，别这么夸张。"
+        "en": "It’s rude to <em>butt in</em> when someone else is speaking.",
+        "zh": "在别人说话时插嘴是不礼貌的。"
       }
     ]
   },
@@ -146,39 +146,36 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Mayim Bialik",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Father_Mother_Sister_Brother-69514_%28Mayim_Bialik%29.jpg/330px-Father_Mother_Sister_Brother-69514_%28Mayim_Bialik%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actress, television personality, and author (born 1975)",
-        "extract": "Mayim Chaya Bialik is an American actress and former game show host. From 1991 to 1995, she played the title character of the NBC sitcom Blossom. From 2010 to 2019, she played neuroscientist Amy Farrah Fowler on the CBS sitcom The Big Bang Theory, for which she was nominated four times for the Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and won the Critics' Choice Television Award for Best Supporting Actress in a Comedy Series in 2015 and 2017. Bialik shared hosting duties of Jeopardy! with Ken Jennings on a rotating basis between August 2021 and December 2023.",
-        "born": 1975,
+        "name": "Harald Kaarmann",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harald_Kaarmann.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Estonian footballer (1901–1942)",
+        "extract": "Harald Kaarmann was an Estonian footballer and bandy player.",
+        "born": 1901,
         "highlights": [
-          "Played title character in the sitcom Blossom",
-          "Starred as Amy Farrah Fowler in The Big Bang Theory",
-          "Hosted Jeopardy! on a rotating basis"
+          "Estonian footballer and bandy player"
         ]
       },
       {
-        "name": "Alfred Werner",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Alfred_Werner_ETH-Bib_Portr_09965.jpg/330px-Alfred_Werner_ETH-Bib_Portr_09965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Swiss chemist (1866–1919)",
-        "extract": "Alfred Werner was a Swiss chemist. He won the Nobel Prize in Chemistry in 1913 for proposing the octahedral configuration of transition metal complexes. He was a student at ETH Zurich and a professor at the University of Zurich. Werner developed the foundational principles for modern coordination chemistry. He was the first inorganic chemist to win the Nobel Prize, and the only one prior to 1973.",
-        "born": 1866,
+        "name": "Andrew Ladd",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Ladd_2018-03-03_19480.jpg/330px-Andrew_Ladd_2018-03-03_19480.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Canadian ice hockey player (born 1985)",
+        "extract": "Andrew Joseph Ladd is a Canadian former professional ice hockey winger who played for the Carolina Hurricanes, Chicago Blackhawks, Atlanta Thrashers, Winnipeg Jets, New York Islanders and Arizona Coyotes of the National Hockey League (NHL).",
+        "born": 1985,
         "highlights": [
-          "Won the 1913 Nobel Prize in Chemistry",
-          "Proposed octahedral configuration of transition metal complexes",
-          "Developed foundational principles for modern coordination chemistry"
+          "Canadian former professional ice hockey winger",
+          "Played in the NHL for multiple teams"
         ]
       },
       {
-        "name": "Joseph O. Shelby",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Joseph_O._Shelby.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Confederate States Army general (1830–1897)",
-        "extract": "Joseph Orville Shelby was an American Confederate officer who commanded cavalry in the Trans-Mississippi Theater of the American Civil War. After the Confederacy surrendered, Shelby tried to swear fealty to Emperor Maximilian I during the second French intervention in Mexico. With the Emperor's permission, Shelby formed the New Virginia Colony, a colony of Confederate exiles in Mexico, until the end of the intervention in 1867, after which he abandoned the colony.",
-        "born": 1830,
+        "name": "Dmitry Tursunov",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dmitry_Tursunov.jpg/330px-Dmitry_Tursunov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Russian tennis coach and player (born 1982)",
+        "extract": "Dmitry Igorevich Tursunov is a Russian tennis coach and former player. At age 12, he moved to the United States to train and further his prospects of becoming a professional player. His career-high singles ranking is world No. 20, achieved in October 2006.",
+        "born": 1982,
         "highlights": [
-          "Commanded cavalry in the Trans-Mississippi Theater",
-          "Attempted to swear fealty to Emperor Maximilian I",
-          "Founded the New Virginia Colony in Mexico"
+          "Russian tennis coach and former player",
+          "Moved to the US at age 12",
+          "Achieved career-high singles ranking of world No. 20"
         ]
       }
     ]
