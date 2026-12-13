@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-12T09:59:41.143Z",
+  "generatedAt": "2026-12-13T05:03:41.511Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.9,
+    "tempC": 2.3,
     "condition": "Overcast",
     "code": 3,
-    "highC": 9.2,
-    "lowC": 2.1,
-    "rainChance": 1
+    "highC": 11.5,
+    "lowC": 1.1,
+    "rainChance": 3
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "US/Politics",
-          "Government Shutdown"
+          "World",
+          "Trade Agreement"
         ],
-        "summary": "The Senate passed a funding bill to avert a federal government shutdown, securing short-term agency operations."
+        "summary": "Canada and India finalized a free trade agreement to strengthen bilateral economic ties."
       },
       {
         "keywords": [
           "Business",
           "Cybersecurity"
         ],
-        "summary": "A cyber incident locking customers out of Principal retirement accounts has sparked widespread panic and anger."
-      },
-      {
-        "keywords": [
-          "World",
-          "Industrial Accident"
-        ],
-        "summary": "A massive explosion at a Serbian explosives factory injured numerous people and triggered emergency regional evacuations."
+        "summary": "A major 401k provider cyber incident left customers locked out of retirement accounts for over a week."
       },
       {
         "keywords": [
           "Tech",
-          "AI Detection"
+          "Artificial Intelligence"
         ],
-        "summary": "Google's SynthID Detector now checks for C2PA metadata, improving the ability to trace AI-generated content."
+        "summary": "Researchers successfully derailed automated AI cyberattacks using deceptive video game environments."
       },
       {
         "keywords": [
-          "Sports",
-          "NBA Cup"
+          "US/Politics",
+          "Civil Rights"
         ],
-        "summary": "The Celtics defeated the Spurs to capture Boston's first NBA Cup title in a major league milestone."
+        "summary": "Nationwide rallies honored a Chinese immigrant killed in a New York City subway attack."
       },
       {
         "keywords": [
           "Entertainment",
-          "Media"
+          "Crime"
         ],
-        "summary": "Britney Spears reportedly remains unbothered by a new documentary detailing her past with Justin Timberlake."
+        "summary": "The family of The Killers' guitarist escaped a violent home invasion in Brentwood."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football"
+        ],
+        "summary": "Ohio State wide receiver Jeremiah Smith won the prestigious 2026 Heisman Trophy."
       }
     ]
   },
@@ -70,7 +70,7 @@
         "name": "Nasdaq",
         "symbol": "^IXIC",
         "price": 23587.96,
-        "changePct": 1.0868959653454908
+        "changePct": 1.0870692499882142
       },
       {
         "region": "Europe",
@@ -98,7 +98,7 @@
         "name": "CSI 300",
         "symbol": "000300.SS",
         "price": 3989.751,
-        "changePct": -0.6770563124043344
+        "changePct": -0.6771057643236689
       },
       {
         "region": "Asia",
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
+        "joke": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
         "source": "JokeAPI"
       },
       {
-        "joke": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "to-butt-in",
-    "title": "To butt in",
-    "glossZh": "“插嘴” 或 “插手”。",
-    "interpretationEn": "This phrase originates from the term “butt,” meaning to strike with the head or horns. “<em>To butt in</em>” is commonly used to describe someone who intrudes into a conversation or affair without being invited, often in an unwelcome manner. This expression has become particularly prevalent to describe interruptions or interference at inappropriate times or settings.",
-    "interpretationZh": "这个短语起源于 “<em>butt</em>”，意思是用头或角撞击。而 “<em>to butt in</em>” 通常用来描述某人不请自来地进入谈话或事务中，通常是不受到欢迎的情况。这个表达变得特别普遍，用来形容在不适当的时间或场合打断或干涉他人的行为。",
+    "id": "square-meal",
+    "title": "Square meal",
+    "glossZh": "“一顿丰盛的饭” 或 “营养均衡的一餐”。",
+    "interpretationEn": "This phrase first appeared in the 19th century and is believed to originate from nautical terminology. Sailors on ships used square wooden plates, which were called “<em>square meal</em>”. Over time, it was extended to mean a complete, nourishing meal. This expression highlights the importance of having a tasty and nutritious meal.",
+    "interpretationZh": "这个短语最早出现在 19 世纪，被认为是源自航海术语。船上的水手们用方形的餐盘进餐，被称为 “square meal”。后来，引申为一种全面、丰富的餐食。这种表达强调了吃一顿美味且营养的饭的重要性。",
     "examples": [
       {
-        "en": "Please don’t <em>butt in</em> while we’re talking.",
-        "zh": "请不要在我们说话时插嘴。"
+        "en": "After working all day, he looks forward to having a <em>square meal</em> at home.",
+        "zh": "工作了一整天后，他期待着回家吃一顿丰盛的饭。"
       },
       {
-        "en": "She tends to <em>butt in</em> on other people’s business.",
-        "zh": "她总是喜欢插手别人的事情。"
+        "en": "Many people do not get a <em>square meal</em> every day, which is a serious issue.",
+        "zh": "有很多人每天都吃不上营养均衡的饭，这确实是一个严重的问题。"
       },
       {
-        "en": "It’s rude to <em>butt in</em> when someone else is speaking.",
-        "zh": "在别人说话时插嘴是不礼貌的。"
+        "en": "You can order a <em>square meal</em> from this restaurant’s special menu.",
+        "zh": "你可以从这家餐厅的特别菜单上点一顿丰盛的饭。"
       }
     ]
   },
@@ -146,36 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Harald Kaarmann",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harald_Kaarmann.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Estonian footballer (1901–1942)",
-        "extract": "Harald Kaarmann was an Estonian footballer and bandy player.",
-        "born": 1901,
+        "name": "Edward LeSaint",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Edward_LeSaint_in_Disorder_in_the_Court_%281939%29.png/330px-Edward_LeSaint_in_Disorder_in_the_Court_%281939%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor (1871–1940)",
+        "extract": "Edward LeSaint was an American stage and film actor and director whose career began in the silent era. He acted in over 300 films and directed more than 90. He was sometimes credited as Edward J. Le Saint. LeSaint typically portrayed characters in roles of authority, including over 30 roles, both credited and uncredited, as a judge.",
+        "born": 1870,
         "highlights": [
-          "Estonian footballer and bandy player"
+          "American stage and film actor and director",
+          "Acted in over 300 films",
+          "Directed more than 90 films"
         ]
       },
       {
-        "name": "Andrew Ladd",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Ladd_2018-03-03_19480.jpg/330px-Andrew_Ladd_2018-03-03_19480.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Canadian ice hockey player (born 1985)",
-        "extract": "Andrew Joseph Ladd is a Canadian former professional ice hockey winger who played for the Carolina Hurricanes, Chicago Blackhawks, Atlanta Thrashers, Winnipeg Jets, New York Islanders and Arizona Coyotes of the National Hockey League (NHL).",
-        "born": 1985,
+        "name": "Albert Aalbers",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bank_Jabar_Bandung_2.jpg/330px-Bank_Jabar_Bandung_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Dutch architect (1897–1961)",
+        "extract": "Albert Frederik Aalbers was a Dutch architect who created villas, hotels, and office buildings in Bandung, Indonesia, during Dutch colonial rule in the 1930s. Aalbers worked in the Netherlands between 1924 and 1930 and then migrated to the Dutch East Indies, working there until he returned to the Netherlands in 1942 due to World War II and political circumstances following Indonesian independence. During his stay in Bandung, in a period when the city was dubbed the city of architecture laboratory, a number of his buildings were considered architectural masterpieces. Aalbers' style was inspired by expressionist Frank Lloyd Wright and modernist Le Corbusier. In Bandung, the DENIS bank in Braga Street and the Savoy Homann Hotel in Asia-Afrika Street, still carry Aalber's ocean wave ornamentation.",
+        "born": 1897,
         "highlights": [
-          "Canadian former professional ice hockey winger",
-          "Played in the NHL for multiple teams"
+          "Dutch architect in Bandung during colonial rule",
+          "Created the Savoy Homann Hotel and DENIS bank",
+          "Inspired by Frank Lloyd Wright and Le Corbusier"
         ]
       },
       {
-        "name": "Dmitry Tursunov",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dmitry_Tursunov.jpg/330px-Dmitry_Tursunov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Russian tennis coach and player (born 1982)",
-        "extract": "Dmitry Igorevich Tursunov is a Russian tennis coach and former player. At age 12, he moved to the United States to train and further his prospects of becoming a professional player. His career-high singles ranking is world No. 20, achieved in October 2006.",
-        "born": 1982,
+        "name": "Solomon Feferman",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Feferman_Solomon.jpg/330px-Feferman_Solomon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American philosopher and mathematician",
+        "extract": "Solomon Feferman was an American philosopher and mathematician who worked in mathematical logic. In addition to his prolific technical work in proof theory, computability theory, and set theory, he was known for his contributions to the history of logic and as a vocal proponent of the philosophy of mathematics known as predicativism, notably from an anti-platonist stance.",
+        "born": 1928,
         "highlights": [
-          "Russian tennis coach and former player",
-          "Moved to the US at age 12",
-          "Achieved career-high singles ranking of world No. 20"
+          "American philosopher and mathematician",
+          "Worked in proof, computability, and set theory",
+          "Known for contributions to the history of logic"
         ]
       }
     ]
