@@ -1,64 +1,64 @@
 {
-  "generatedAt": "2026-12-13T07:51:30.133Z",
+  "generatedAt": "2026-12-14T04:07:48.599Z",
   "weather": {
     "location": "New York City",
-    "tempC": 2,
+    "tempC": 9,
     "condition": "Overcast",
     "code": 3,
-    "highC": 11.8,
-    "lowC": 1.1,
-    "rainChance": 3
+    "highC": 13.2,
+    "lowC": 1.5,
+    "rainChance": 2
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "Sports",
-          "Heisman Trophy",
-          "College Football"
-        ],
-        "summary": "Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy, marking a historic achievement for the position."
-      },
-      {
-        "keywords": [
           "World",
-          "Trade",
-          "Canada India"
+          "Earthquake",
+          "China"
         ],
-        "summary": "Canada and India plan to cut bilateral tariffs to boost economic ties and increase international trade cooperation."
+        "summary": "An earthquake in north-west China killed 14 people, prompting emergency rescue operations in the region."
       },
       {
         "keywords": [
           "Business",
-          "Cybersecurity",
-          "Retirement Accounts"
+          "Credit Cards",
+          "Economy"
         ],
-        "summary": "Thousands of customers remain locked out of their 401(k) accounts following a major cyber incident."
+        "summary": "Millions of consumers face higher credit card bills due to shifting financial regulations and market pressures."
       },
       {
         "keywords": [
           "Tech",
-          "Cybersecurity",
-          "Artificial Intelligence"
+          "Apple",
+          "Smartwatches"
         ],
-        "summary": "Researchers successfully disrupted automated AI cyberattacks by using video game environments as a defense mechanism."
+        "summary": "Apple is planning major hardware redesigns and a watchOS software overhaul for the Apple Watch in 2027."
       },
       {
         "keywords": [
-          "World",
-          "Serbia",
-          "Investigation"
+          "US/Politics",
+          "Los Angeles",
+          "Local Government"
         ],
-        "summary": "Serbian authorities are actively investigating a recent explosion, leaving sabotage as a strong possibility."
+        "summary": "Democratic socialist Nithya Raman took the oath of office as the new mayor of Los Angeles."
       },
       {
         "keywords": [
           "Entertainment",
-          "Television",
-          "Saturday Night Live"
+          "Obituary",
+          "Television"
         ],
-        "summary": "Saturday Night Live announced its upcoming host and musical guest lineup for the weekly broadcast."
+        "summary": "Lee Majors, the iconic star of classic action television shows, has passed away at the age of 87."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NFL",
+          "Football"
+        ],
+        "summary": "Josh Allen and Jordan Love face off in a high-stakes Week 14 Sunday Night Football matchup."
       }
     ]
   },
@@ -96,55 +96,55 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3629.098,
-        "changePct": -0.6464241617867305
+        "price": 3630.104,
+        "changePct": 0.02772038671867936
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3989.751,
-        "changePct": -0.6771057643236689
+        "price": 3999.61,
+        "changePct": 0.2471031276336222
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22227.41,
-        "changePct": -0.8784627459374681
+        "price": 22292.79,
+        "changePct": 0.2941413327058844
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+        "joke": "My husband and I were happy for 20 years. And then we met.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "pull-hisher-own-weight",
-    "title": "Pull his/her own weight",
-    "glossZh": "“尽自己的本分” 或 “承担自己应有的任务”。",
-    "interpretationEn": "This phrase originates from rowing competitions. When team members each row with their own strength to ensure the boat moves forward smoothly, they need to “pull their own weight.” Therefore, this phrase has been extended to mean that in a team or work setting, everyone needs to make their proper effort and contribution.",
-    "interpretationZh": "这个短语起源于赛艇比赛。当团队成员各自用力划水，以确保船只顺利前进时，他们需要 “pull their own weight”。因此，这个短语被引申为在团队或工作中，每个人都要做出应有的努力和贡献。",
+    "id": "gravy-train",
+    "title": "Gravy train",
+    "glossZh": "“肥差” 或 “轻松赚钱的工作”。",
+    "interpretationEn": "This phrase originated in the American railroad industry in the early 20th century. Railroad workers made more money on certain routes and the work was easier, so they referred to these routes as “gravy.” Over time, “<em>gravy train</em>” has come to describe any situation or job where people make money easily.",
+    "interpretationZh": "这个短语起源于 20 世纪的美国铁路行业。铁路员工在某些线路上工作时比其他线路赚钱更多，而且工作也更轻松。人们就用 “<em>gravy</em>”（调味肉汁，象征财富）来形容这些特别赚钱的线路。随着时间的推移，“gravy train” 被广泛用来描述任何让人轻松挣钱的情况或职位。",
     "examples": [
       {
-        "en": "In this project, everyone needs to <em>pull their own weight</em> to meet the deadline.",
-        "zh": "在这个项目中，每个人都需要尽自己的本分才能按时完成。"
+        "en": "He’s been riding the <em>gravy train</em> ever since he landed that high-paying government contract.",
+        "zh": "自从他拿到那个高薪的政府合同后，他就一直在享受肥差。"
       },
       {
-        "en": "If he doesn’t <em>pull his own weight</em>, the entire team will suffer.",
-        "zh": "如果他不尽自己的本分，整个团队都会受到影响。"
+        "en": "Many believe that working in the tech industry is a <em>gravy train</em> these days.",
+        "zh": "许多人认为如今在科技行业工作是一份肥差。"
       },
       {
-        "en": "I appreciate colleagues who always <em>pull their own weight</em>.",
-        "zh": "我很感激那些总是尽自己本分的同事。"
+        "en": "Investors often look for startups that can become their next <em>gravy train</em>.",
+        "zh": "投资者常常寻找能成为他们下一个 “肥差” 的创业公司。"
       }
     ]
   },
@@ -152,37 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Albert Aalbers",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bank_Jabar_Bandung_2.jpg/330px-Bank_Jabar_Bandung_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Dutch architect (1897–1961)",
-        "extract": "Albert Frederik Aalbers was a Dutch architect who created villas, hotels, and office buildings in Bandung, Indonesia, during Dutch colonial rule in the 1930s. Aalbers worked in the Netherlands between 1924 and 1930 and then migrated to the Dutch East Indies, working there until he returned to the Netherlands in 1942 due to World War II and political circumstances following Indonesian independence. During his stay in Bandung, in a period when the city was dubbed the city of architecture laboratory, a number of his buildings were considered architectural masterpieces. Aalbers' style was inspired by expressionist Frank Lloyd Wright and modernist Le Corbusier. In Bandung, the DENIS bank in Braga Street and the Savoy Homann Hotel in Asia-Afrika Street, still carry Aalber's ocean wave ornamentation.",
-        "born": 1897,
+        "name": "Edward Tatum",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/3/32/Edward_Lawrie_Tatum_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American geneticist (1909–1975)",
+        "extract": "Edward Lawrie Tatum was an American geneticist. He shared half of the Nobel Prize in Physiology or Medicine in 1958 with George Beadle for showing that genes control individual steps in metabolism. The other half of that year's award went to Joshua Lederberg. Tatum was an elected member of the United States National Academy of Sciences, the American Philosophical Society, and the American Academy of Arts and Sciences.",
+        "born": 1909,
         "highlights": [
-          "Dutch architect in colonial Bandung",
-          "Designed DENIS bank and Savoy Homann Hotel",
-          "Inspired by Frank Lloyd Wright and Le Corbusier"
+          "American geneticist",
+          "Shared 1958 Nobel Prize in Physiology or Medicine",
+          "Showed genes control individual steps in metabolism"
         ]
       },
       {
-        "name": "Alan Bullock",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Sir_Alan_Bullock_in_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "British historian (1914–2004)",
-        "extract": "Alan Louis Charles Bullock, Baron Bullock was a British historian. He is best known for his book Hitler: A Study in Tyranny (1952), the first comprehensive biography of Adolf Hitler, which influenced many other Hitler biographies.",
-        "born": 1914,
+        "name": "Kuldeep Yadav",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kuldeep_Yadav_in_PMO_New_Delhi.jpg/330px-Kuldeep_Yadav_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Indian cricketer (born 1994)",
+        "extract": "Kuldeep Yadav is an Indian international cricketer. A left-arm unorthodox spinner, he plays for Uttar Pradesh in domestic cricket and Lucknow Super Giants in the Indian Premier League. He was a member of the Indian team that won the 2024 and 2026 T20 World Cups and the 2025 Champions Trophy.",
+        "born": 1994,
         "highlights": [
-          "British historian",
-          "Authored Hitler: A Study in Tyranny"
+          "Indian international cricketer and left-arm unorthodox spinner",
+          "Played for Lucknow Super Giants in IPL",
+          "Won 2024 and 2026 T20 World Cups and 2025 Champions Trophy"
         ]
       },
       {
-        "name": "James Holmes (mass murderer)",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/James_Holmes%2C_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American mass murderer (born 1987)",
-        "extract": "James Eagan Holmes is an American convicted mass murderer who perpetrated the 2012 Aurora theater shooting in which he fatally shot 12 people and injured 70 others at a Century 16 movie theater on July 20, 2012. He had no known criminal background before the shooting occurred. Before the shooting, Holmes booby-trapped his apartment with explosives, which were defused one day later by a bomb squad. The shooting is the deadliest by a lone gunman in the U.S. state of Colorado.",
-        "born": 1987,
+        "name": "Ron Jarden",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ron_Jarden.JPG/330px-Ron_Jarden.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Rugby player",
+        "extract": "Ronald Alexander Jarden, better known as Ron Jarden, was a New Zealand rugby union footballer, businessman, and sharebroker.",
+        "born": 1929,
         "highlights": [
-          "Perpetrated 2012 Aurora theater shooting",
-          "Killed 12 people and injured 70"
+          "New Zealand rugby union footballer",
+          "Businessman and sharebroker"
         ]
       }
     ]
