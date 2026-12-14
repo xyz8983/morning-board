@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T04:07:48.599Z",
+  "generatedAt": "2026-12-14T08:28:29.672Z",
   "weather": {
     "location": "New York City",
-    "tempC": 9,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 13.2,
-    "lowC": 1.5,
-    "rainChance": 2
+    "tempC": 7.8,
+    "condition": "Rain",
+    "code": 63,
+    "highC": 17.5,
+    "lowC": 7.8,
+    "rainChance": 94
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -18,39 +18,39 @@
           "Earthquake",
           "China"
         ],
-        "summary": "An earthquake in north-west China killed 14 people, prompting emergency rescue operations in the region."
+        "summary": "A strong earthquake in northwest China killed at least 61 people, prompting urgent rescue operations in freezing temperatures."
       },
       {
         "keywords": [
           "Business",
-          "Credit Cards",
-          "Economy"
+          "Stock Markets",
+          "Asia"
         ],
-        "summary": "Millions of consumers face higher credit card bills due to shifting financial regulations and market pressures."
+        "summary": "Asian stocks rallied as investors awaited key interest rate decisions and crucial earnings reports from Nvidia."
       },
       {
         "keywords": [
           "Tech",
-          "Apple",
-          "Smartwatches"
+          "Google",
+          "Pixel"
         ],
-        "summary": "Apple is planning major hardware redesigns and a watchOS software overhaul for the Apple Watch in 2027."
+        "summary": "Google is rolling out a major software upgrade for the Pixel phone's automated song recognition feature."
       },
       {
         "keywords": [
-          "US/Politics",
-          "Los Angeles",
-          "Local Government"
+          "Business",
+          "Real Estate",
+          "Vietnam"
         ],
-        "summary": "Democratic socialist Nithya Raman took the oath of office as the new mayor of Los Angeles."
+        "summary": "Vietnamese authorities approved plans to build a 920 million dollar Trump Tower in Hanoi."
       },
       {
         "keywords": [
           "Entertainment",
-          "Obituary",
-          "Television"
+          "Music",
+          "Obituary"
         ],
-        "summary": "Lee Majors, the iconic star of classic action television shows, has passed away at the age of 87."
+        "summary": "Deen Castronovo, the longtime drummer for the rock band Journey, has died at the age of 62."
       },
       {
         "keywords": [
@@ -58,7 +58,7 @@
           "NFL",
           "Football"
         ],
-        "summary": "Josh Allen and Jordan Love face off in a high-stakes Week 14 Sunday Night Football matchup."
+        "summary": "The Cincinnati Bengals defeated Patrick Mahomes and the Kansas City Chiefs thanks to a strong performance by their new defense."
       }
     ]
   },
@@ -82,69 +82,69 @@
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6075.43,
-        "changePct": -0.7438375679631911
+        "price": 6088.88,
+        "changePct": 0.22138350701102338
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10790.92,
-        "changePct": -0.7941308964540759
+        "price": 10780.49,
+        "changePct": -0.09665533615299059
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3630.104,
-        "changePct": 0.02772038671867936
+        "price": 3632.585,
+        "changePct": 0.09608448159846
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3999.61,
-        "changePct": 0.2471031276336222
+        "price": 3998.255,
+        "changePct": 0.21314111015243142
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22292.79,
-        "changePct": 0.2941413327058844
+        "price": 22332.37,
+        "changePct": 0.4722097626309099
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "My husband and I were happy for 20 years. And then we met.",
+        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "gravy-train",
-    "title": "Gravy train",
-    "glossZh": "“肥差” 或 “轻松赚钱的工作”。",
-    "interpretationEn": "This phrase originated in the American railroad industry in the early 20th century. Railroad workers made more money on certain routes and the work was easier, so they referred to these routes as “gravy.” Over time, “<em>gravy train</em>” has come to describe any situation or job where people make money easily.",
-    "interpretationZh": "这个短语起源于 20 世纪的美国铁路行业。铁路员工在某些线路上工作时比其他线路赚钱更多，而且工作也更轻松。人们就用 “<em>gravy</em>”（调味肉汁，象征财富）来形容这些特别赚钱的线路。随着时间的推移，“gravy train” 被广泛用来描述任何让人轻松挣钱的情况或职位。",
+    "id": "drastic-times-call-for-drastic-measures",
+    "title": "Drastic times call for drastic measures",
+    "glossZh": "“非常时期需要非常手段”。",
+    "interpretationEn": "This idiom originates from an old theory in medical treatments that suggested in drastic conditions, rapid and decisive measures must be taken to resolve issues. In modern English, this phrase is commonly used to describe the need for extreme actions when situations are critical or demand urgent responses.",
+    "interpretationZh": "这个成语的起源可以追溯到最早的治疗方法中的一种理论，即在非常情况下，必须使用快速和果断的措施来解决问题。在现代英语中，这个短语通常用于描述在情况危急或需要紧急应对时所必要的极端行动。",
     "examples": [
       {
-        "en": "He’s been riding the <em>gravy train</em> ever since he landed that high-paying government contract.",
-        "zh": "自从他拿到那个高薪的政府合同后，他就一直在享受肥差。"
+        "en": "During the economic crisis, the government decided that <em>drastic times call for drastic measures</em> and implemented severe budget cuts.",
+        "zh": "在经济危机期间，政府决定非常时期需要非常手段，并实施了严厉的预算削减。"
       },
       {
-        "en": "Many believe that working in the tech industry is a <em>gravy train</em> these days.",
-        "zh": "许多人认为如今在科技行业工作是一份肥差。"
+        "en": "When the infection spread rapidly, <em>drastic times called for drastic measures</em>, and a city-wide quarantine was imposed.",
+        "zh": "当感染迅速传播，非常时期需要非常手段，全城实施了隔离措施。"
       },
       {
-        "en": "Investors often look for startups that can become their next <em>gravy train</em>.",
-        "zh": "投资者常常寻找能成为他们下一个 “肥差” 的创业公司。"
+        "en": "<em>Drastic times call for drastic measures</em>; that’s why the company laid off one-third of its staff during the financial downturn.",
+        "zh": "非常时期需要非常手段；这就是为什么公司在经济低迷期间裁掉了三分之一的员工。"
       }
     ]
   },
@@ -152,38 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Edward Tatum",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/3/32/Edward_Lawrie_Tatum_nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American geneticist (1909–1975)",
-        "extract": "Edward Lawrie Tatum was an American geneticist. He shared half of the Nobel Prize in Physiology or Medicine in 1958 with George Beadle for showing that genes control individual steps in metabolism. The other half of that year's award went to Joshua Lederberg. Tatum was an elected member of the United States National Academy of Sciences, the American Philosophical Society, and the American Academy of Arts and Sciences.",
-        "born": 1909,
+        "name": "Amber Chia",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amber_Chia_Lee_Peng.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Malaysian model, actress and TV host",
+        "extract": "Amber Chia is a Malaysian model, actress, TV host and brand ambassador. She was born in Teluk Intan, Malaysia but grew up in the town of Tawau in Sabah, East Malaysia. Chia started her own company called Amber Creations in mid-2009 and a modelling school Amber Chia Academy in August 2010.",
+        "born": 1981,
         "highlights": [
-          "American geneticist",
-          "Shared 1958 Nobel Prize in Physiology or Medicine",
-          "Showed genes control individual steps in metabolism"
+          "Malaysian model, actress, and TV host",
+          "Founded Amber Creations in 2009",
+          "Opened Amber Chia Academy in 2010"
         ]
       },
       {
-        "name": "Kuldeep Yadav",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kuldeep_Yadav_in_PMO_New_Delhi.jpg/330px-Kuldeep_Yadav_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Indian cricketer (born 1994)",
-        "extract": "Kuldeep Yadav is an Indian international cricketer. A left-arm unorthodox spinner, he plays for Uttar Pradesh in domestic cricket and Lucknow Super Giants in the Indian Premier League. He was a member of the Indian team that won the 2024 and 2026 T20 World Cups and the 2025 Champions Trophy.",
-        "born": 1994,
+        "name": "Jamie Peacock",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jamie_Peacock_Hull_KR.jpg/330px-Jamie_Peacock_Hull_KR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Great Britain and England international rugby league player",
+        "extract": "James Darryl Peacock MBE, is an English motivational speaker, leadership mentor and former professional rugby league footballer.",
+        "born": 1977,
         "highlights": [
-          "Indian international cricketer and left-arm unorthodox spinner",
-          "Played for Lucknow Super Giants in IPL",
-          "Won 2024 and 2026 T20 World Cups and 2025 Champions Trophy"
+          "English motivational speaker",
+          "Leadership mentor",
+          "Former professional rugby league footballer"
         ]
       },
       {
-        "name": "Ron Jarden",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ron_Jarden.JPG/330px-Ron_Jarden.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Rugby player",
-        "extract": "Ronald Alexander Jarden, better known as Ron Jarden, was a New Zealand rugby union footballer, businessman, and sharebroker.",
-        "born": 1929,
+        "name": "Paul Éluard",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eluard_Harcourt_1945.jpg/330px-Eluard_Harcourt_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "French poet (1895–1952)",
+        "extract": "Paul Éluard, born Eugène Émile Paul Grindel, was a French poet and one of the founders of the Surrealist movement.",
+        "born": 1895,
         "highlights": [
-          "New Zealand rugby union footballer",
-          "Businessman and sharebroker"
+          "French poet",
+          "Founder of the Surrealist movement"
         ]
       }
     ]
