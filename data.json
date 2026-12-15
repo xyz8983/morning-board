@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T08:28:29.672Z",
+  "generatedAt": "2026-12-15T10:34:11.558Z",
   "weather": {
     "location": "New York City",
-    "tempC": 7.8,
-    "condition": "Rain",
-    "code": 63,
-    "highC": 17.5,
-    "lowC": 7.8,
-    "rainChance": 94
+    "tempC": 17.2,
+    "condition": "Heavy rain",
+    "code": 65,
+    "highC": 18,
+    "lowC": 13.1,
+    "rainChance": 76
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Earthquake",
-          "China"
+          "Ukraine Peace",
+          "G20 Summit"
         ],
-        "summary": "A strong earthquake in northwest China killed at least 61 people, prompting urgent rescue operations in freezing temperatures."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Stock Markets",
-          "Asia"
-        ],
-        "summary": "Asian stocks rallied as investors awaited key interest rate decisions and crucial earnings reports from Nvidia."
+        "summary": "Russia expressed openness to peace talks at the G20, though European leaders strongly rejected the stance."
       },
       {
         "keywords": [
           "Tech",
-          "Google",
-          "Pixel"
+          "Cybersecurity",
+          "AI Hacking"
         ],
-        "summary": "Google is rolling out a major software upgrade for the Pixel phone's automated song recognition feature."
+        "summary": "Critical US space, energy, and patent agencies were hit by a new wave of sophisticated AI-driven cyberattacks."
       },
       {
         "keywords": [
           "Business",
-          "Real Estate",
-          "Vietnam"
+          "TMTG",
+          "Nuclear Fusion"
         ],
-        "summary": "Vietnamese authorities approved plans to build a 920 million dollar Trump Tower in Hanoi."
+        "summary": "Trump's media company shifted its strategic focus to nuclear fusion following a severe decline in its stock price."
+      },
+      {
+        "keywords": [
+          "World",
+          "Colombia",
+          "Diplomacy"
+        ],
+        "summary": "Colombia severed diplomatic ties with Cuba and Nicaragua, ordering their respective diplomatic missions to depart immediately."
       },
       {
         "keywords": [
           "Entertainment",
-          "Music",
-          "Obituary"
+          "Marvel",
+          "Avengers Doomsday"
         ],
-        "summary": "Deen Castronovo, the longtime drummer for the rock band Journey, has died at the age of 62."
+        "summary": "Early reactions to the new Avengers film praise Robert Downey Jr.'s terrifying performance as Doctor Doom."
       },
       {
         "keywords": [
           "Sports",
           "NFL",
-          "Football"
+          "Concussion Protocol"
         ],
-        "summary": "The Cincinnati Bengals defeated Patrick Mahomes and the Kansas City Chiefs thanks to a strong performance by their new defense."
+        "summary": "Trevor Lawrence entered the NFL concussion protocol following the team's latest Monday night victory."
       }
     ]
   },
@@ -68,83 +68,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7066.17,
-        "changePct": 0.2781495110387091
+        "price": 6984.58,
+        "changePct": -1.1546566244514376
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23587.96,
-        "changePct": 1.0870692499882142
+        "price": 23308.75,
+        "changePct": -1.1836971064899175
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6088.88,
-        "changePct": 0.22138350701102338
+        "price": 6038.16,
+        "changePct": -0.6088738549665405
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10780.49,
-        "changePct": -0.09665533615299059
+        "price": 10703.51,
+        "changePct": -0.5038246987509323
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3632.585,
-        "changePct": 0.09608448159846
+        "price": 3627.564,
+        "changePct": -0.0423245432751938
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3998.255,
-        "changePct": 0.21314111015243142
+        "price": 3991.326,
+        "changePct": -0.17330060238779385
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22332.37,
-        "changePct": 0.4722097626309099
+        "price": 22126.36,
+        "changePct": -0.45457408423837636
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+        "joke": "ASCII silly question, get a silly ANSI.",
         "source": "JokeAPI"
       },
       {
-        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+        "joke": "Schrödinger's cat walks into a bar and doesn't.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "drastic-times-call-for-drastic-measures",
-    "title": "Drastic times call for drastic measures",
-    "glossZh": "“非常时期需要非常手段”。",
-    "interpretationEn": "This idiom originates from an old theory in medical treatments that suggested in drastic conditions, rapid and decisive measures must be taken to resolve issues. In modern English, this phrase is commonly used to describe the need for extreme actions when situations are critical or demand urgent responses.",
-    "interpretationZh": "这个成语的起源可以追溯到最早的治疗方法中的一种理论，即在非常情况下，必须使用快速和果断的措施来解决问题。在现代英语中，这个短语通常用于描述在情况危急或需要紧急应对时所必要的极端行动。",
+    "id": "half-the-battle",
+    "title": "Half the battle",
+    "glossZh": "“事半功倍” 或 “成功的一半”。",
+    "interpretationEn": "This phrase originates from combat or warfare strategy. It signifies that if the most challenging or crucial part of a task has been accomplished, then the remaining part will be relatively easy. In modern society, this idiom is commonly used to describe situations where overcoming the main obstacles or key steps makes the remaining tasks easier.",
+    "interpretationZh": "这个短语来源于战斗或战争中的策略。它表示，某项任务如果已经完成了最困难或最关键的部分，那么剩余的部分将会相对容易。现代社会中，这个短语常用于描述克服了主要障碍和难题，完成了关键步骤，从而剩下的任务变得容易的情形。",
     "examples": [
       {
-        "en": "During the economic crisis, the government decided that <em>drastic times call for drastic measures</em> and implemented severe budget cuts.",
-        "zh": "在经济危机期间，政府决定非常时期需要非常手段，并实施了严厉的预算削减。"
+        "en": "Understanding the problem is <em>half the battle</em>.",
+        "zh": "理解问题就已经成功了一半。"
       },
       {
-        "en": "When the infection spread rapidly, <em>drastic times called for drastic measures</em>, and a city-wide quarantine was imposed.",
-        "zh": "当感染迅速传播，非常时期需要非常手段，全城实施了隔离措施。"
+        "en": "Finding the right tools for the job is <em>half the battle</em>.",
+        "zh": "找到合适的工具就已经事半功倍了。"
       },
       {
-        "en": "<em>Drastic times call for drastic measures</em>; that’s why the company laid off one-third of its staff during the financial downturn.",
-        "zh": "非常时期需要非常手段；这就是为什么公司在经济低迷期间裁掉了三分之一的员工。"
+        "en": "Convincing the team of the project’s importance is <em>half the battle</em>.",
+        "zh": "让团队认识到项目的重要性就已经成功了一半。"
       }
     ]
   },
@@ -152,38 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Amber Chia",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amber_Chia_Lee_Peng.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Malaysian model, actress and TV host",
-        "extract": "Amber Chia is a Malaysian model, actress, TV host and brand ambassador. She was born in Teluk Intan, Malaysia but grew up in the town of Tawau in Sabah, East Malaysia. Chia started her own company called Amber Creations in mid-2009 and a modelling school Amber Chia Academy in August 2010.",
-        "born": 1981,
+        "name": "L. L. Zamenhof",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Zamenhof_portreto.jpg/330px-Zamenhof_portreto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Creator of Esperanto (1859–1917)",
+        "extract": "L. L. Zamenhof was the creator of Esperanto, the most widely used constructed international auxiliary language.",
+        "born": 1859,
         "highlights": [
-          "Malaysian model, actress, and TV host",
-          "Founded Amber Creations in 2009",
-          "Opened Amber Chia Academy in 2010"
+          "Creator of Esperanto",
+          "Invented an international auxiliary language"
         ]
       },
       {
-        "name": "Jamie Peacock",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jamie_Peacock_Hull_KR.jpg/330px-Jamie_Peacock_Hull_KR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Great Britain and England international rugby league player",
-        "extract": "James Darryl Peacock MBE, is an English motivational speaker, leadership mentor and former professional rugby league footballer.",
+        "name": "Ryoo Seung-wan",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/RyuSW_080816.jpg/330px-RyuSW_080816.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "South Korean filmmaker (born 1973)",
+        "extract": "Ryoo Seung-wan is a South Korean filmmaker. He made his debut in 1996 with the short film Dangerous Head, then worked as an assistant director under director Park Chan-wook, took film lessons, and made his feature film debut with Die Bad (2000). He received the Blue Dragon Film Awards for Best New Director, drawing attention from the film industry. Ryoo Seung-wan is called Korea's \"action kid\" for his unique action and rough life style.",
+        "born": 1973,
+        "highlights": [
+          "South Korean filmmaker called Korea's action kid",
+          "Made feature debut with Die Bad",
+          "Won Blue Dragon Film Award for Best New Director"
+        ]
+      },
+      {
+        "name": "Mehmet Aurélio",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aurelio_in_Turkey_Jersey.JPG/330px-Aurelio_in_Turkey_Jersey.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Footballer (born 1977)",
+        "extract": "Mehmet Aurélio, originally Marco Aurélio Brito dos Prazeres, is a football coach and former defensive midfielder. Formed at Flamengo, where he made over 100 appearances, Aurélio spent most of his career in Turkey, making 254 Süper Lig appearances and scoring 29 goals for Trabzonspor, Fenerbahçe and Beşiktaş, winning three league titles with the second of them. He also played two seasons in La Liga for Real Betis.",
         "born": 1977,
         "highlights": [
-          "English motivational speaker",
-          "Leadership mentor",
-          "Former professional rugby league footballer"
-        ]
-      },
-      {
-        "name": "Paul Éluard",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eluard_Harcourt_1945.jpg/330px-Eluard_Harcourt_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "French poet (1895–1952)",
-        "extract": "Paul Éluard, born Eugène Émile Paul Grindel, was a French poet and one of the founders of the Surrealist movement.",
-        "born": 1895,
-        "highlights": [
-          "French poet",
-          "Founder of the Surrealist movement"
+          "Former defensive midfielder and football coach",
+          "Made over 100 appearances at Flamengo",
+          "Won three Süper Lig titles with Fenerbahçe"
         ]
       }
     ]
