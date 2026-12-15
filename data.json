@@ -1,66 +1,13 @@
 {
-  "generatedAt": "2026-12-15T10:34:11.558Z",
+  "generatedAt": "2026-12-15T14:32:38.916Z",
   "weather": {
     "location": "New York City",
-    "tempC": 17.2,
-    "condition": "Heavy rain",
-    "code": 65,
+    "tempC": 16.3,
+    "condition": "Rain",
+    "code": 63,
     "highC": 18,
-    "lowC": 13.1,
-    "rainChance": 76
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Ukraine Peace",
-          "G20 Summit"
-        ],
-        "summary": "Russia expressed openness to peace talks at the G20, though European leaders strongly rejected the stance."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Cybersecurity",
-          "AI Hacking"
-        ],
-        "summary": "Critical US space, energy, and patent agencies were hit by a new wave of sophisticated AI-driven cyberattacks."
-      },
-      {
-        "keywords": [
-          "Business",
-          "TMTG",
-          "Nuclear Fusion"
-        ],
-        "summary": "Trump's media company shifted its strategic focus to nuclear fusion following a severe decline in its stock price."
-      },
-      {
-        "keywords": [
-          "World",
-          "Colombia",
-          "Diplomacy"
-        ],
-        "summary": "Colombia severed diplomatic ties with Cuba and Nicaragua, ordering their respective diplomatic missions to depart immediately."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Marvel",
-          "Avengers Doomsday"
-        ],
-        "summary": "Early reactions to the new Avengers film praise Robert Downey Jr.'s terrifying performance as Doctor Doom."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "NFL",
-          "Concussion Protocol"
-        ],
-        "summary": "Trevor Lawrence entered the NFL concussion protocol following the team's latest Monday night victory."
-      }
-    ]
+    "lowC": 11.9,
+    "rainChance": 84
   },
   "market": {
     "indices": [
@@ -68,29 +15,29 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6984.58,
-        "changePct": -1.1546566244514376
+        "price": 7011.42,
+        "changePct": 0.3842750745213047
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23308.75,
-        "changePct": -1.1836971064899175
+        "price": 23475.037,
+        "changePct": 0.7134102000321779
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6038.16,
-        "changePct": -0.6088738549665405
+        "price": 6016.05,
+        "changePct": -0.9728154860373728
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10703.51,
-        "changePct": -0.5038246987509323
+        "price": 10648.35,
+        "changePct": -1.016573229804473
       },
       {
         "region": "Asia",
@@ -118,33 +65,33 @@
   "joke": {
     "items": [
       {
-        "joke": "ASCII silly question, get a silly ANSI.",
+        "joke": "My husband and I were happy for 20 years. And then we met.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Schrödinger's cat walks into a bar and doesn't.",
+        "joke": "I have a joke about trickle down economics, but 99% of you will never get it.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "half-the-battle",
-    "title": "Half the battle",
-    "glossZh": "“事半功倍” 或 “成功的一半”。",
-    "interpretationEn": "This phrase originates from combat or warfare strategy. It signifies that if the most challenging or crucial part of a task has been accomplished, then the remaining part will be relatively easy. In modern society, this idiom is commonly used to describe situations where overcoming the main obstacles or key steps makes the remaining tasks easier.",
-    "interpretationZh": "这个短语来源于战斗或战争中的策略。它表示，某项任务如果已经完成了最困难或最关键的部分，那么剩余的部分将会相对容易。现代社会中，这个短语常用于描述克服了主要障碍和难题，完成了关键步骤，从而剩下的任务变得容易的情形。",
+    "id": "walk-in-someones-shoes",
+    "title": "Walk in someone’s shoes",
+    "glossZh": "“设身处地” 或 “换位思考”。",
+    "interpretationEn": "The phrase originates from the concept of putting on someone else’s shoes to stand in their position and experience their life. It is often used to tell people to try to understand another person’s feelings and experiences, thereby fostering empathy and understanding.",
+    "interpretationZh": "这个短语来源于这样一个概念：通过穿上别人的鞋子，意味着站在他们的立场上，体验他们的生活。这通常用于叫人们尝试理解他人的感受和经历，从而产生同情和理解。",
     "examples": [
       {
-        "en": "Understanding the problem is <em>half the battle</em>.",
-        "zh": "理解问题就已经成功了一半。"
+        "en": "Before criticizing her, try to <em>walk in her shoes</em> and understand her situation.",
+        "zh": "在批评她之前，试着设身处地地理解她的情况。"
       },
       {
-        "en": "Finding the right tools for the job is <em>half the battle</em>.",
-        "zh": "找到合适的工具就已经事半功倍了。"
+        "en": "If you <em>walk in his shoes</em>, you might realize why he made that decision.",
+        "zh": "如果你能换位思考，你可能会明白他为什么会做出那个决定。"
       },
       {
-        "en": "Convincing the team of the project’s importance is <em>half the battle</em>.",
-        "zh": "让团队认识到项目的重要性就已经成功了一半。"
+        "en": "It’s easy to judge, but harder to <em>walk in someone else’s shoes</em>.",
+        "zh": "批评他人容易，但设身处地为他人着想则更难。"
       }
     ]
   },
@@ -152,38 +99,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "L. L. Zamenhof",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Zamenhof_portreto.jpg/330px-Zamenhof_portreto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Creator of Esperanto (1859–1917)",
-        "extract": "L. L. Zamenhof was the creator of Esperanto, the most widely used constructed international auxiliary language.",
-        "born": 1859,
+        "name": "Albert IV of Bavaria",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Albert_IV%2C_Duke_of_Bavaria%2C_portrait_by_Barthel_Beham.jpg/330px-Albert_IV%2C_Duke_of_Bavaria%2C_portrait_by_Barthel_Beham.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Duke of Bavaria from 1503 to 1508",
+        "extract": "Albert IV was Duke of Bavaria-Munich from 1467, and duke of the reunited Bavaria from 1503.",
+        "born": 1447,
         "highlights": [
-          "Creator of Esperanto",
-          "Invented an international auxiliary language"
+          "Duke of Bavaria-Munich from 1467",
+          "Duke of reunited Bavaria from 1503"
         ]
       },
       {
-        "name": "Ryoo Seung-wan",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/RyuSW_080816.jpg/330px-RyuSW_080816.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "South Korean filmmaker (born 1973)",
-        "extract": "Ryoo Seung-wan is a South Korean filmmaker. He made his debut in 1996 with the short film Dangerous Head, then worked as an assistant director under director Park Chan-wook, took film lessons, and made his feature film debut with Die Bad (2000). He received the Blue Dragon Film Awards for Best New Director, drawing attention from the film industry. Ryoo Seung-wan is called Korea's \"action kid\" for his unique action and rough life style.",
-        "born": 1973,
+        "name": "Allan Simonsen",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Simonsen_%281976%29.jpg/330px-Allan_Simonsen_%281976%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Danish footballer and manager (born 1952)",
+        "extract": "Allan Rodenkam Simonsen is a Danish former footballer and manager. He most prominently played as a striker for German Bundesliga club Borussia Mönchengladbach, winning the 1975 and 1979 UEFA Cups, as well as for Barcelona in Spain, winning the 1982 Cup Winners' Cup. Simonsen is the only footballer to have scored in the European Cup, UEFA Cup, and Cup Winners' Cup finals. Simonsen was named 1977 European Footballer of the Year.",
+        "born": 1952,
         "highlights": [
-          "South Korean filmmaker called Korea's action kid",
-          "Made feature debut with Die Bad",
-          "Won Blue Dragon Film Award for Best New Director"
+          "Won 1975 and 1979 UEFA Cups",
+          "Named 1977 European Footballer of the Year",
+          "Scored in three major European finals"
         ]
       },
       {
-        "name": "Mehmet Aurélio",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aurelio_in_Turkey_Jersey.JPG/330px-Aurelio_in_Turkey_Jersey.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Footballer (born 1977)",
-        "extract": "Mehmet Aurélio, originally Marco Aurélio Brito dos Prazeres, is a football coach and former defensive midfielder. Formed at Flamengo, where he made over 100 appearances, Aurélio spent most of his career in Turkey, making 254 Süper Lig appearances and scoring 29 goals for Trabzonspor, Fenerbahçe and Beşiktaş, winning three league titles with the second of them. He also played two seasons in La Liga for Real Betis.",
-        "born": 1977,
+        "name": "Kurt Schaffenberger",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/KurtSchaffenberger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American cartoonist (1920–2002)",
+        "extract": "Kurt Schaffenberger was an American comics artist. He was best known for his work on Captain Marvel and the Marvel Family during both the Golden Age and Bronze Age of comics, as well as his work on the title Superman's Girl Friend, Lois Lane during the 1950s and 1960s. Schaffenberger used the alias \"Lou Wahl\" on certain comics, when he was moonlighting from his main job of drawing Lois Lane at DC Comics.",
+        "born": 1920,
         "highlights": [
-          "Former defensive midfielder and football coach",
-          "Made over 100 appearances at Flamengo",
-          "Won three Süper Lig titles with Fenerbahçe"
+          "Known for Captain Marvel and Marvel Family",
+          "Worked on Superman's Girl Friend, Lois Lane",
+          "Used the alias Lou Wahl while moonlighting"
         ]
       }
     ]
