@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-15T14:32:38.916Z",
+  "generatedAt": "2026-12-16T06:19:54.681Z",
   "weather": {
     "location": "New York City",
-    "tempC": 16.3,
-    "condition": "Rain",
-    "code": 63,
-    "highC": 18,
-    "lowC": 11.9,
-    "rainChance": 84
+    "tempC": 11.1,
+    "condition": "Drizzle",
+    "code": 53,
+    "highC": 11.7,
+    "lowC": 0.8,
+    "rainChance": 88
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "G20 Summit"
+        ],
+        "summary": "Global leaders at the G20 summit remain deeply divided over Ukraine policy and Russia's diplomatic isolation."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Education Policy"
+        ],
+        "summary": "Pennsylvania Governor Shapiro opted his state into Donald Trump's new school scholarship plan, crossing party lines."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Stock Market"
+        ],
+        "summary": "Market analysts warn that Nvidia stock could face a significant downturn toward one hundred dollars."
+      },
+      {
+        "keywords": [
+          "Technology",
+          "Digital Economy"
+        ],
+        "summary": "OpenAI's latest release is radically shifting the dynamics of the modern digital attention economy."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Film Industry"
+        ],
+        "summary": "Despite a massive superhero cast, the new Avengers film struggled to overcome critical narrative flaws."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Sports"
+        ],
+        "summary": "Texas Tech and the NCAA are heading into another high-stakes battle over athlete eligibility rules."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,57 +62,57 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7011.42,
-        "changePct": 0.3842750745213047
+        "price": 6893.46,
+        "changePct": -1.3045881069441525
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23475.037,
-        "changePct": 0.7134102000321779
+        "price": 23106.428,
+        "changePct": -0.8680087949804263
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6016.05,
-        "changePct": -0.9728154860373728
+        "price": 6008.3,
+        "changePct": -1.10038435264972
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10648.35,
-        "changePct": -1.016573229804473
+        "price": 10604.86,
+        "changePct": -1.4208414244295353
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3627.564,
-        "changePct": -0.0423245432751938
+        "price": 3629.63,
+        "changePct": 0.05694730364800459
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3991.326,
-        "changePct": -0.17330060238779385
+        "price": 4003.067,
+        "changePct": 0.2941628922318043
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22126.36,
-        "changePct": -0.45457408423837636
+        "price": 21953.33,
+        "changePct": -0.7820084279565135
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "My husband and I were happy for 20 years. And then we met.",
+        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
         "source": "JokeAPI"
       },
       {
@@ -75,23 +122,23 @@
     ]
   },
   "idiom": {
-    "id": "walk-in-someones-shoes",
-    "title": "Walk in someone’s shoes",
-    "glossZh": "“设身处地” 或 “换位思考”。",
-    "interpretationEn": "The phrase originates from the concept of putting on someone else’s shoes to stand in their position and experience their life. It is often used to tell people to try to understand another person’s feelings and experiences, thereby fostering empathy and understanding.",
-    "interpretationZh": "这个短语来源于这样一个概念：通过穿上别人的鞋子，意味着站在他们的立场上，体验他们的生活。这通常用于叫人们尝试理解他人的感受和经历，从而产生同情和理解。",
+    "id": "like-pulling-teeth",
+    "title": "Like pulling teeth",
+    "glossZh": "“像拔牙一样痛苦” 或 “非常艰难的事情”。",
+    "interpretationEn": "This phrase originates from the extreme pain and discomfort associated with pulling teeth, used to describe a task that is exceptionally difficult or unpleasant, much like the experience of having a tooth removed. In modern usage, it frequently characterizes tasks that require significant effort to complete or challenges faced.",
+    "interpretationZh": "这个短语源自拔牙时的剧痛和不适感，用以形容某事极其困难或令人不愉快，就像是从牙床上拔掉牙齿一样难受。在现代使用中，经常被用来形容那些需要极大努力才能完成的任务或面临的难题。",
     "examples": [
       {
-        "en": "Before criticizing her, try to <em>walk in her shoes</em> and understand her situation.",
-        "zh": "在批评她之前，试着设身处地地理解她的情况。"
+        "en": "Getting him to tidy up his room is <em>like pulling teeth</em>.",
+        "zh": "让他打扫房间就像拔牙一样难。"
       },
       {
-        "en": "If you <em>walk in his shoes</em>, you might realize why he made that decision.",
-        "zh": "如果你能换位思考，你可能会明白他为什么会做出那个决定。"
+        "en": "Convincing them to change their minds was <em>like pulling teeth</em>.",
+        "zh": "说服他们改变想法就像拔牙一样艰难。"
       },
       {
-        "en": "It’s easy to judge, but harder to <em>walk in someone else’s shoes</em>.",
-        "zh": "批评他人容易，但设身处地为他人着想则更难。"
+        "en": "Getting a straight answer from him is <em>like pulling teeth</em>.",
+        "zh": "从他那里得到直接的回答像拔牙一样难。"
       }
     ]
   },
@@ -99,38 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Albert IV of Bavaria",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Albert_IV%2C_Duke_of_Bavaria%2C_portrait_by_Barthel_Beham.jpg/330px-Albert_IV%2C_Duke_of_Bavaria%2C_portrait_by_Barthel_Beham.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Duke of Bavaria from 1503 to 1508",
-        "extract": "Albert IV was Duke of Bavaria-Munich from 1467, and duke of the reunited Bavaria from 1503.",
-        "born": 1447,
+        "name": "Paul Maynard",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Official_portrait_of_Paul_Maynard_MP_crop_2.jpg/330px-Official_portrait_of_Paul_Maynard_MP_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British politician",
+        "extract": "Paul Maynard is a British politician who served from 2010 until 2024 as the Member of Parliament (MP) for Blackpool North and Cleveleys. A member of the Conservative Party, he served Parliamentary Under-Secretary of State for Pensions from 2023 to 2024. He previously as served as Parliamentary Under-Secretary of State for Justice in 2019 and for Transport from 2016 to 2018 and again from 2019 to 2020.",
+        "born": 1975,
         "highlights": [
-          "Duke of Bavaria-Munich from 1467",
-          "Duke of reunited Bavaria from 1503"
+          "MP for Blackpool North and Cleveleys from 2010 to 2024",
+          "Served as Parliamentary Under-Secretary of State for Pensions",
+          "Held ministerial roles in Justice and Transport"
         ]
       },
       {
-        "name": "Allan Simonsen",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Allan_Simonsen_%281976%29.jpg/330px-Allan_Simonsen_%281976%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Danish footballer and manager (born 1952)",
-        "extract": "Allan Rodenkam Simonsen is a Danish former footballer and manager. He most prominently played as a striker for German Bundesliga club Borussia Mönchengladbach, winning the 1975 and 1979 UEFA Cups, as well as for Barcelona in Spain, winning the 1982 Cup Winners' Cup. Simonsen is the only footballer to have scored in the European Cup, UEFA Cup, and Cup Winners' Cup finals. Simonsen was named 1977 European Footballer of the Year.",
-        "born": 1952,
+        "name": "Károly Kós",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/K%C3%B3s_K%C3%A1roly_%C3%ADr%C3%B3_%281883%E2%80%931977%29.png/330px-K%C3%B3s_K%C3%A1roly_%C3%ADr%C3%B3_%281883%E2%80%931977%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Hungarian architect (1883–1977)",
+        "extract": "Károly Kós was a Hungarian architect, writer, illustrator, ethnologist and politician of Hungary and Romania.",
+        "born": 1883,
         "highlights": [
-          "Won 1975 and 1979 UEFA Cups",
-          "Named 1977 European Footballer of the Year",
-          "Scored in three major European finals"
+          "Hungarian architect, writer, illustrator, and ethnologist",
+          "Active as a politician in Hungary and Romania"
         ]
       },
       {
-        "name": "Kurt Schaffenberger",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/KurtSchaffenberger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American cartoonist (1920–2002)",
-        "extract": "Kurt Schaffenberger was an American comics artist. He was best known for his work on Captain Marvel and the Marvel Family during both the Golden Age and Bronze Age of comics, as well as his work on the title Superman's Girl Friend, Lois Lane during the 1950s and 1960s. Schaffenberger used the alias \"Lou Wahl\" on certain comics, when he was moonlighting from his main job of drawing Lois Lane at DC Comics.",
-        "born": 1920,
+        "name": "Dennis Wise",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chelsea_Legends_1_Inter_Forever_4_%2828453485028%29_%28cropped%29.jpg/330px-Chelsea_Legends_1_Inter_Forever_4_%2828453485028%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English football player and manager (born 1966)",
+        "extract": "Dennis Frank Wise is an English former professional football player and manager who played as a central midfielder. He spent the majority of his career at Chelsea, from 1990 to 2001.",
+        "born": 1966,
         "highlights": [
-          "Known for Captain Marvel and Marvel Family",
-          "Worked on Superman's Girl Friend, Lois Lane",
-          "Used the alias Lou Wahl while moonlighting"
+          "English former professional football player and manager",
+          "Played as a central midfielder",
+          "Spent most of his career at Chelsea from 1990 to 2001"
         ]
       }
     ]
