@@ -1,66 +1,13 @@
 {
-  "generatedAt": "2026-12-16T08:52:59.987Z",
+  "generatedAt": "2026-12-16T21:30:58.862Z",
   "weather": {
     "location": "New York City",
-    "tempC": 11.4,
+    "tempC": 1.8,
     "condition": "Light rain",
     "code": 61,
     "highC": 11.6,
-    "lowC": 0.4,
+    "lowC": 0.2,
     "rainChance": 88
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Prisoner Swap",
-          "Russia Ukraine"
-        ],
-        "summary": "Russia and Ukraine exchanged 500 prisoners each in a major step toward humanitarian relief."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Artificial Intelligence",
-          "Regulation"
-        ],
-        "summary": "Trump expressed openness to AI safety talks while rejecting broad global regulations."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Nvidia",
-          "Stock Market"
-        ],
-        "summary": "Market analysts warn that Nvidia shares could face a steep downward correction."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Artificial Intelligence",
-          "Google Gemini"
-        ],
-        "summary": "Google made Gemini's repetitive task automation features available to all Mac users."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Legal",
-          "Timothy Busfield"
-        ],
-        "summary": "Child sexual abuse charges were officially refiled against actor Timothy Busfield in New Mexico."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "NFL",
-          "Power Rankings"
-        ],
-        "summary": "Week 15 NFL power rankings show a dominant NFC North trio and a struggling Chiefs team."
-      }
-    ]
   },
   "market": {
     "indices": [
@@ -68,36 +15,36 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6893.46,
-        "changePct": -1.3045881069441525
+        "price": 6974.08,
+        "changePct": 1.1695142932576659
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23106.428,
-        "changePct": -0.8680087949804263
+        "price": 23448.498,
+        "changePct": 1.4804105593473802
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 5978.34,
-        "changePct": -0.498643543098714
+        "price": 5948.72,
+        "changePct": -0.9916282475908315
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10545.51,
-        "changePct": -0.5596490665600523
+        "price": 10496.61,
+        "changePct": -2.427005772609388
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3622.139,
-        "changePct": -0.14955489967619806
+        "changePct": -0.28742656734331534
       },
       {
         "region": "Asia",
@@ -111,40 +58,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 21956.81,
-        "changePct": -0.7662805811710525
+        "changePct": -1.6818165535276108
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
+        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "golden-opportunity",
-    "title": "Golden opportunity",
-    "glossZh": "“黄金机会” 或 “千载难逢的机会”。",
-    "interpretationEn": "This phrase emphasizes the precious and rare nature of an opportunity. Using “<em>golden</em>” to describe the chance indicates that it is a rare, potentially life-changing opportunity that is highly valuable and worth seizing. Such opportunities do not come by often, hence the term “golden opportunity.”",
-    "interpretationZh": "这个短语突出了机会的宝贵和稀有。它用 “黄金” 来形容机会，表明这是一个难得的甚至可能是改变人生的机会，非常值得把握。这样的机会并不常有，因此被称为 “<em>golden opportunity</em>”。",
+    "id": "not-a-spark-of-decency",
+    "title": "Not a spark of decency",
+    "glossZh": "“一点礼貌也没有” 或 “毫无礼貌”。",
+    "interpretationEn": "This phrase can be traced back to the 19th century and is used to describe someone who is extremely uncouth and lacks the most basic manners and respect. It highlights extreme rudeness and disrespectful behavior.",
+    "interpretationZh": "这个短语可以追溯到 19 世纪，用来形容一个人非常没有教养，连最起码的礼貌和尊重都不具备。它强调的是极端的无礼和不尊重行为。",
     "examples": [
       {
-        "en": "This job offer is a <em>golden opportunity</em> you shouldn’t miss.",
-        "zh": "这个工作机会是一个你不应该错过的黄金机会。"
+        "en": "He shouted at the waiter and showed <em>not a spark of decency</em>.",
+        "zh": "他对服务员大喊大叫，毫无礼貌。"
       },
       {
-        "en": "Winning the scholarship was a <em>golden opportunity</em> for her education.",
-        "zh": "赢得奖学金是她教育生涯中的一个黄金机会。"
+        "en": "After cutting in line, she demonstrated <em>not a spark of decency</em>.",
+        "zh": "她插队后表现得一点礼貌也没有。"
       },
       {
-        "en": "The partnership presented a <em>golden opportunity</em> to expand the business.",
-        "zh": "这个合作关系提供了扩展业务的黄金机会。"
+        "en": "I can’t believe he lied like that — <em>not a spark of decency</em>.",
+        "zh": "我真不敢相信他居然那样撒谎 —— 毫无礼貌。"
       }
     ]
   },
@@ -152,38 +99,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "George Santayana",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/George_Santayana_at_Santo_Stefano_Rotondo_Convent_1947.png/330px-George_Santayana_at_Santo_Stefano_Rotondo_Convent_1947.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Spanish American philosopher (1863–1952)",
-        "extract": "George Santayana was a Spanish American philosopher, essayist, poet, and novelist. Born in Spain, he moved to the United States at the age of eight.",
-        "born": 1863,
+        "name": "Anton Denikin",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Denikin1_%28cropped%29.PNG/330px-Denikin1_%28cropped%29.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Russian military and political leader (1872–1947)",
+        "extract": "Anton Ivanovich Denikin was a Russian military officer who served as a lieutenant general in the Imperial Russian Army and as a leading commander of the anti-Bolshevik White movement during the Russian Civil War.",
+        "born": 1872,
         "highlights": [
-          "Spanish American philosopher and essayist",
-          "Prolific poet and novelist",
-          "Moved to the United States"
+          "Imperial Russian Army lieutenant general",
+          "White movement commander in Russian Civil War"
         ]
       },
       {
-        "name": "Trevor Żahra",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Trevor_Zahra-MALTA.jpg/330px-Trevor_Zahra-MALTA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Maltese novelist, poet and illustrator (born 1947)",
-        "extract": "Trevor Żahra is a Maltese novelist, poet and illustrator. He has published over 120 books in the Maltese language since 1971.",
-        "born": 1947,
+        "name": "John Selden",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/John_Selden_from_NPG_cleaned.jpg/330px-John_Selden_from_NPG_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English jurist (1584–1654)",
+        "extract": "John Selden was an English jurist, a scholar of England's ancient laws and constitution and scholar of Jewish law. He was known as a polymath; John Milton hailed Selden in 1644 as \"the chief of learned men reputed in this land\".",
+        "born": 1584,
         "highlights": [
-          "Maltese novelist, poet, and illustrator",
-          "Published over 120 Maltese books",
-          "Active author since 1971"
+          "English jurist and scholar of ancient laws",
+          "Renowned polymath and scholar of Jewish law",
+          "Hailed in 1644 as chief of learned men"
         ]
       },
       {
-        "name": "Valentin Bădoi",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Valentin_B%C4%83doi.png/330px-Valentin_B%C4%83doi.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Romanian footballer",
-        "extract": "Valentin Emanoil Bădoi is a Romanian professional football manager and former player.",
-        "born": 1975,
+        "name": "Marie Hall Ets",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Photo_of_Marie_Hall_Ets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American writer (1895–1984)",
+        "extract": "Marie Hall Ets was an American writer and illustrator who is best known for children's picture books.",
+        "born": 1895,
         "highlights": [
-          "Romanian professional football manager",
-          "Former football player"
+          "American writer and illustrator",
+          "Best known for children's picture books"
         ]
       }
     ]
