@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T06:19:54.681Z",
+  "generatedAt": "2026-12-16T08:52:59.987Z",
   "weather": {
     "location": "New York City",
-    "tempC": 11.1,
-    "condition": "Drizzle",
-    "code": 53,
-    "highC": 11.7,
-    "lowC": 0.8,
+    "tempC": 11.4,
+    "condition": "Light rain",
+    "code": 61,
+    "highC": 11.6,
+    "lowC": 0.4,
     "rainChance": 88
   },
   "hotTopics": {
@@ -15,44 +15,50 @@
       {
         "keywords": [
           "World",
-          "G20 Summit"
+          "Prisoner Swap",
+          "Russia Ukraine"
         ],
-        "summary": "Global leaders at the G20 summit remain deeply divided over Ukraine policy and Russia's diplomatic isolation."
+        "summary": "Russia and Ukraine exchanged 500 prisoners each in a major step toward humanitarian relief."
       },
       {
         "keywords": [
           "US/Politics",
-          "Education Policy"
+          "Artificial Intelligence",
+          "Regulation"
         ],
-        "summary": "Pennsylvania Governor Shapiro opted his state into Donald Trump's new school scholarship plan, crossing party lines."
+        "summary": "Trump expressed openness to AI safety talks while rejecting broad global regulations."
       },
       {
         "keywords": [
           "Business",
+          "Nvidia",
           "Stock Market"
         ],
-        "summary": "Market analysts warn that Nvidia stock could face a significant downturn toward one hundred dollars."
+        "summary": "Market analysts warn that Nvidia shares could face a steep downward correction."
       },
       {
         "keywords": [
-          "Technology",
-          "Digital Economy"
+          "Tech",
+          "Artificial Intelligence",
+          "Google Gemini"
         ],
-        "summary": "OpenAI's latest release is radically shifting the dynamics of the modern digital attention economy."
+        "summary": "Google made Gemini's repetitive task automation features available to all Mac users."
       },
       {
         "keywords": [
           "Entertainment",
-          "Film Industry"
+          "Legal",
+          "Timothy Busfield"
         ],
-        "summary": "Despite a massive superhero cast, the new Avengers film struggled to overcome critical narrative flaws."
+        "summary": "Child sexual abuse charges were officially refiled against actor Timothy Busfield in New Mexico."
       },
       {
         "keywords": [
           "Sports",
-          "College Sports"
+          "NFL",
+          "Power Rankings"
         ],
-        "summary": "Texas Tech and the NCAA are heading into another high-stakes battle over athlete eligibility rules."
+        "summary": "Week 15 NFL power rankings show a dominant NFC North trio and a struggling Chiefs team."
       }
     ]
   },
@@ -76,69 +82,69 @@
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6008.3,
-        "changePct": -1.10038435264972
+        "price": 5978.34,
+        "changePct": -0.498643543098714
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10604.86,
-        "changePct": -1.4208414244295353
+        "price": 10545.51,
+        "changePct": -0.5596490665600523
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3629.63,
-        "changePct": 0.05694730364800459
+        "price": 3622.139,
+        "changePct": -0.14955489967619806
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 4003.067,
-        "changePct": 0.2941628922318043
+        "price": 3995.203,
+        "changePct": 0.09713563863237312
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 21953.33,
-        "changePct": -0.7820084279565135
+        "price": 21956.81,
+        "changePct": -0.7662805811710525
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I have a joke about trickle down economics, but 99% of you will never get it.",
+        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "like-pulling-teeth",
-    "title": "Like pulling teeth",
-    "glossZh": "“像拔牙一样痛苦” 或 “非常艰难的事情”。",
-    "interpretationEn": "This phrase originates from the extreme pain and discomfort associated with pulling teeth, used to describe a task that is exceptionally difficult or unpleasant, much like the experience of having a tooth removed. In modern usage, it frequently characterizes tasks that require significant effort to complete or challenges faced.",
-    "interpretationZh": "这个短语源自拔牙时的剧痛和不适感，用以形容某事极其困难或令人不愉快，就像是从牙床上拔掉牙齿一样难受。在现代使用中，经常被用来形容那些需要极大努力才能完成的任务或面临的难题。",
+    "id": "golden-opportunity",
+    "title": "Golden opportunity",
+    "glossZh": "“黄金机会” 或 “千载难逢的机会”。",
+    "interpretationEn": "This phrase emphasizes the precious and rare nature of an opportunity. Using “<em>golden</em>” to describe the chance indicates that it is a rare, potentially life-changing opportunity that is highly valuable and worth seizing. Such opportunities do not come by often, hence the term “golden opportunity.”",
+    "interpretationZh": "这个短语突出了机会的宝贵和稀有。它用 “黄金” 来形容机会，表明这是一个难得的甚至可能是改变人生的机会，非常值得把握。这样的机会并不常有，因此被称为 “<em>golden opportunity</em>”。",
     "examples": [
       {
-        "en": "Getting him to tidy up his room is <em>like pulling teeth</em>.",
-        "zh": "让他打扫房间就像拔牙一样难。"
+        "en": "This job offer is a <em>golden opportunity</em> you shouldn’t miss.",
+        "zh": "这个工作机会是一个你不应该错过的黄金机会。"
       },
       {
-        "en": "Convincing them to change their minds was <em>like pulling teeth</em>.",
-        "zh": "说服他们改变想法就像拔牙一样艰难。"
+        "en": "Winning the scholarship was a <em>golden opportunity</em> for her education.",
+        "zh": "赢得奖学金是她教育生涯中的一个黄金机会。"
       },
       {
-        "en": "Getting a straight answer from him is <em>like pulling teeth</em>.",
-        "zh": "从他那里得到直接的回答像拔牙一样难。"
+        "en": "The partnership presented a <em>golden opportunity</em> to expand the business.",
+        "zh": "这个合作关系提供了扩展业务的黄金机会。"
       }
     ]
   },
@@ -146,38 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Paul Maynard",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Official_portrait_of_Paul_Maynard_MP_crop_2.jpg/330px-Official_portrait_of_Paul_Maynard_MP_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British politician",
-        "extract": "Paul Maynard is a British politician who served from 2010 until 2024 as the Member of Parliament (MP) for Blackpool North and Cleveleys. A member of the Conservative Party, he served Parliamentary Under-Secretary of State for Pensions from 2023 to 2024. He previously as served as Parliamentary Under-Secretary of State for Justice in 2019 and for Transport from 2016 to 2018 and again from 2019 to 2020.",
+        "name": "George Santayana",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/George_Santayana_at_Santo_Stefano_Rotondo_Convent_1947.png/330px-George_Santayana_at_Santo_Stefano_Rotondo_Convent_1947.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Spanish American philosopher (1863–1952)",
+        "extract": "George Santayana was a Spanish American philosopher, essayist, poet, and novelist. Born in Spain, he moved to the United States at the age of eight.",
+        "born": 1863,
+        "highlights": [
+          "Spanish American philosopher and essayist",
+          "Prolific poet and novelist",
+          "Moved to the United States"
+        ]
+      },
+      {
+        "name": "Trevor Żahra",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Trevor_Zahra-MALTA.jpg/330px-Trevor_Zahra-MALTA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Maltese novelist, poet and illustrator (born 1947)",
+        "extract": "Trevor Żahra is a Maltese novelist, poet and illustrator. He has published over 120 books in the Maltese language since 1971.",
+        "born": 1947,
+        "highlights": [
+          "Maltese novelist, poet, and illustrator",
+          "Published over 120 Maltese books",
+          "Active author since 1971"
+        ]
+      },
+      {
+        "name": "Valentin Bădoi",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Valentin_B%C4%83doi.png/330px-Valentin_B%C4%83doi.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Romanian footballer",
+        "extract": "Valentin Emanoil Bădoi is a Romanian professional football manager and former player.",
         "born": 1975,
         "highlights": [
-          "MP for Blackpool North and Cleveleys from 2010 to 2024",
-          "Served as Parliamentary Under-Secretary of State for Pensions",
-          "Held ministerial roles in Justice and Transport"
-        ]
-      },
-      {
-        "name": "Károly Kós",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/K%C3%B3s_K%C3%A1roly_%C3%ADr%C3%B3_%281883%E2%80%931977%29.png/330px-K%C3%B3s_K%C3%A1roly_%C3%ADr%C3%B3_%281883%E2%80%931977%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Hungarian architect (1883–1977)",
-        "extract": "Károly Kós was a Hungarian architect, writer, illustrator, ethnologist and politician of Hungary and Romania.",
-        "born": 1883,
-        "highlights": [
-          "Hungarian architect, writer, illustrator, and ethnologist",
-          "Active as a politician in Hungary and Romania"
-        ]
-      },
-      {
-        "name": "Dennis Wise",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chelsea_Legends_1_Inter_Forever_4_%2828453485028%29_%28cropped%29.jpg/330px-Chelsea_Legends_1_Inter_Forever_4_%2828453485028%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English football player and manager (born 1966)",
-        "extract": "Dennis Frank Wise is an English former professional football player and manager who played as a central midfielder. He spent the majority of his career at Chelsea, from 1990 to 2001.",
-        "born": 1966,
-        "highlights": [
-          "English former professional football player and manager",
-          "Played as a central midfielder",
-          "Spent most of his career at Chelsea from 1990 to 2001"
+          "Romanian professional football manager",
+          "Former football player"
         ]
       }
     ]
