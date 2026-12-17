@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T18:13:09.544Z",
+  "generatedAt": "2026-12-17T22:39:04.381Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5,
+    "tempC": 3.1,
     "condition": "Overcast",
     "code": 3,
-    "highC": 5,
+    "highC": 5.8,
     "lowC": 0,
     "rainChance": 0
   },
@@ -14,51 +14,45 @@
     "topics": [
       {
         "keywords": [
-          "World",
-          "Sanctions",
-          "Russia"
+          "Business",
+          "Stock Market"
         ],
-        "summary": "The European Union adopted a new sanctions package targeting Russian athletes and cryptocurrency to increase economic pressure."
+        "summary": "The Dow surged over 1,000 points and the Nasdaq gained four percent as a major tech-led market rebound restored investor confidence."
       },
       {
         "keywords": [
-          "US/Politics",
-          "Epstein Files",
-          "Veto Override"
+          "World",
+          "European Union"
         ],
-        "summary": "The House debated overriding a presidential veto regarding the Epstein files, marking a significant political showdown."
+        "summary": "TikTok received a record 1.9 billion euro EU fine because its addictive app features harmed user well-being."
+      },
+      {
+        "keywords": [
+          "World",
+          "UK Politics"
+        ],
+        "summary": "Andy Burnham announced plans to abolish the UK's unelected House of Lords before 2030 to modernize governance."
       },
       {
         "keywords": [
           "Business",
-          "Stock Market",
-          "Oil Prices"
+          "Retail Logistics"
         ],
-        "summary": "Strong technology stocks buoyed U.S. markets while a rising oil rally put downward pressure on government bonds."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Spotify",
-          "Audio Streaming"
-        ],
-        "summary": "Spotify now allows users to upload and stream their personal audio files seamlessly across all connected devices."
+        "summary": "New York City passed legislation altering delivery methods for Amazon and other companies to curb urban traffic congestion."
       },
       {
         "keywords": [
           "Entertainment",
-          "Television",
-          "Harry Potter"
+          "Television"
         ],
-        "summary": "Early reactions praise HBO's upcoming Harry Potter series reboot, highlighting standout performances and faithful adaptation."
+        "summary": "Jimmy Kimmel publicly thanked Donald Trump for his ABC contract renewal, crediting the political climate for his career longevity."
       },
       {
         "keywords": [
           "Sports",
-          "College Football",
-          "CFP"
+          "College Football"
         ],
-        "summary": "Texas Tech faces a stunning playoff forfeit threat over a disputed roster ruling ahead of the tournament."
+        "summary": "Texas Tech evaluates quarterback Thomas Castellanos ahead of a crucial College Football Playoff matchup against Miami."
       }
     ]
   },
@@ -68,15 +62,15 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7179.92,
-        "changePct": 2.9515004129576967
+        "price": 7196.6,
+        "changePct": 3.190671744516846
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24353.613,
-        "changePct": 3.8600126967620767
+        "price": 24420.176,
+        "changePct": 4.143881625168485
       },
       {
         "region": "Europe",
@@ -118,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "ASCII silly question, get a silly ANSI.",
+        "joke": "Schrödinger's cat walks into a bar and doesn't.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+        "joke": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "go-against-the-grain",
-    "title": "Go against the grain",
-    "glossZh": "“逆势而为” 或 “违反常理”。",
-    "interpretationEn": "This phrase originates from woodworking terminology. In woodworking, cutting along the grain is the easiest and most effective, while cutting against the grain is laborious and may cause the wood to splinter. Therefore, this expression gradually came to describe doing things in a way that defies convention or is uniquely different.",
-    "interpretationZh": "这个短语起源于木工加工中的术语。在木工中，沿着木纹切割是最容易和最有效的，而逆着木纹切割（go against the grain）则费力且可能导致木材破裂。因此，这个表达逐渐用来形容做事不顺从常理，或与众不同的方式。",
+    "id": "fish-out-of-water",
+    "title": "Fish out of water",
+    "glossZh": "“如鱼离水” 或 “感到格格不入”。",
+    "interpretationEn": "This phrase originates from the helpless and unnatural state a fish finds itself in when out of water, unable to survive normally. Hence, when it’s used to describe someone, it means that the person feels very uneasy or uncomfortable in an unfamiliar or unsuitable environment.",
+    "interpretationZh": "这个短语源于鱼类离开水之后会显得极其无助和不自在，无法正常生存。因此，当形容某人像 “鱼离开水” 一样时，指的是这个人处于一个不熟悉或不擅长的环境中，感到非常不安或不舒服。",
     "examples": [
       {
-        "en": "He always likes to <em>go against the grain</em> and do things differently.",
-        "zh": "他总喜欢逆势而为，用不同的方式做事。"
+        "en": "At her new job, she felt like a <em>fish out of water</em>, not knowing anyone or how things worked.",
+        "zh": "在新工作中，她感到如鱼离水，不认识任何人，也不知道流程。"
       },
       {
-        "en": "Her decision to travel alone <em>goes against the grain</em> of what her family expects.",
-        "zh": "她独自旅行的决定与家人的期望背道而驰。"
+        "en": "John felt like a <em>fish out of water</em> at the elegant dinner party, dressed too casually.",
+        "zh": "约翰在那场高雅的晚宴上感到如鱼离水，因为他穿得太随意。"
       },
       {
-        "en": "It’s challenging to <em>go against the grain</em>, but sometimes it’s necessary for innovation.",
-        "zh": "虽然逆势而为充满挑战，但有时候为了创新这是必要的。"
+        "en": "When moving to a new city, feeling like a <em>fish out of water</em> is completely normal.",
+        "zh": "搬到一个新城市时，感到如鱼离水是完全正常的。"
       }
     ]
   },
@@ -152,39 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Frei Gilson",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Frei_Gilson%283x4%29.png/330px-Frei_Gilson%283x4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Brazilian Catholic priest and singer",
-        "extract": "Gilson da Silva Pupo Azevedo, known as Frei Gilson, is a Brazilian Catholic priest and singer. A Carmelite friar, he is known for leading the ministry Som do Monte, which seeks to spread religious messages through music. He gained prominence through his work on social media, becoming one of the most popular religious figures in Brazil. His biggest musical hit is the song Eu Te Levantarei.",
-        "born": 1986,
+        "name": "Patrick Müller (footballer)",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Patrick_M%C3%BCller_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Swiss footballer (born 1976)",
+        "extract": "Patrick Müller is a Swiss former professional footballer who played as a defender. In his fifteen-year professional career, Müller played for football clubs in Switzerland, France, and Spain, including two spells with Lyon.",
+        "born": 1976,
         "highlights": [
-          "Brazilian Catholic priest and singer",
-          "Leads the ministry Som do Monte",
-          "Known for the hit song Eu Te Levantarei"
+          "Swiss former professional football defender",
+          "Played in Switzerland, France, and Spain",
+          "Had two separate spells playing for Lyon"
         ]
       },
       {
-        "name": "Laurence F. Johnson",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Laurence_F._Johnson_at_WISE_2009.jpg/330px-Laurence_F._Johnson_at_WISE_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American futurist, author, and educator (born 1950)",
-        "extract": "Larry Johnson is an American futurist, author, and educator. Johnson is the founder and CEO of EdFutures.org, an international think tank, and as a Senior Fellow of the Center for Digital Education. From 2001 to 2016, he was chief executive officer of the New Media Consortium an international consortium of hundreds of universities, colleges, museums, research centers, and technology companies.",
-        "born": 1950,
+        "name": "Kåre Valebrokk",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Valebrokk.JPG/330px-Valebrokk.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "",
+        "extract": "Kåre Valebrokk was a Norwegian journalist and television executive. He was editor-in-chief and administrative director of TV 2 from October 1999 until June 2007, when he retired. He was the father of economist and editor Per Valebrokk.",
+        "born": 1940,
         "highlights": [
-          "American futurist, author, and educator",
-          "Founder and CEO of EdFutures.org",
-          "Led the New Media Consortium from 2001 to 2016"
+          "Norwegian journalist and television executive",
+          "Editor-in-chief of TV 2 from 1999 to 2007"
         ]
       },
       {
-        "name": "Stefanie Gurzanski Quenville",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Stefanie_Gurzanski_Cover_Model_%26_OnlyFans_Creator_OFTV_In_Real_Life_0-31_screenshot.png/330px-Stefanie_Gurzanski_Cover_Model_%26_OnlyFans_Creator_OFTV_In_Real_Life_0-31_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Canadian model and influencer (born 1994)",
-        "extract": "Stefanie Gurzanski Quenville, formerly known as Stefanie Knight, is a Canadian model, influencer, and singer based in the United States. Born in Thunder Bay, Ontario, she began modeling at the age of 17, and became a Playboy model at age 18, shortly after graduating high school. She is also an OnlyFans creator, being one of the top .01% creators in 2021. She was Playboy's cybergirl of the month in 2014 and Playboy Mexico's Playmate of the Year in 2017, and has been featured on the covers of Vogue, Elle, and Cosmopolitan.",
-        "born": 1994,
+        "name": "Ray Jablonski",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ray_Jablonski_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American baseball player (1926–1985)",
+        "extract": "Raymond Leo Jablonski was an American professional baseball third baseman. He played in Major League Baseball (MLB) for all or parts of eight MLB seasons between 1953 and 1960. A 1954 National League All-Star, Jablonski appeared in 812 games for the St. Louis Cardinals, Cincinnati Redlegs, New York / San Francisco Giants and Kansas City Athletics. The native of Chicago, Illinois, threw and batted right-handed and was listed as 5 feet 10 inches (1.78 m) tall and 175 pounds (79 kg).",
+        "born": 1926,
         "highlights": [
-          "Canadian model, influencer, and singer",
-          "Playboy Mexico's Playmate of the Year in 2017",
-          "Featured on Vogue, Elle, and Cosmopolitan covers"
+          "American professional baseball third baseman",
+          "Named a National League All-Star in 1954",
+          "Played eight seasons in Major League Baseball"
         ]
       }
     ]
