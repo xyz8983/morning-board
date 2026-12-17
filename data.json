@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T00:43:05.373Z",
+  "generatedAt": "2026-12-17T18:13:09.544Z",
   "weather": {
     "location": "New York City",
-    "tempC": 1.4,
-    "condition": "Light rain",
-    "code": 61,
-    "highC": 11.6,
-    "lowC": 0.5,
-    "rainChance": 88
+    "tempC": 5,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 5,
+    "lowC": 0,
+    "rainChance": 0
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,42 +15,42 @@
       {
         "keywords": [
           "World",
-          "Ukraine",
-          "Diplomacy"
+          "Sanctions",
+          "Russia"
         ],
-        "summary": "Ukraine and Russia exchanged one thousand prisoners, signaling ongoing diplomatic channels amidst the continued conflict."
+        "summary": "The European Union adopted a new sanctions package targeting Russian athletes and cryptocurrency to increase economic pressure."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Epstein Files",
+          "Veto Override"
+        ],
+        "summary": "The House debated overriding a presidential veto regarding the Epstein files, marking a significant political showdown."
       },
       {
         "keywords": [
           "Business",
-          "Google",
-          "FTC"
+          "Stock Market",
+          "Oil Prices"
         ],
-        "summary": "Google agreed to a one billion dollar FTC settlement that lets schools opt out of AI modes."
+        "summary": "Strong technology stocks buoyed U.S. markets while a rising oil rally put downward pressure on government bonds."
       },
       {
         "keywords": [
           "Tech",
-          "Apple",
-          "Vision Pro"
+          "Spotify",
+          "Audio Streaming"
         ],
-        "summary": "Apple scaled back Vision Pro sales, raising doubts about the long-term future of the mixed reality headset."
-      },
-      {
-        "keywords": [
-          "Business",
-          "AI",
-          "Regulation"
-        ],
-        "summary": "Several states sued major AI labs to halt frontier artificial intelligence development over safety concerns."
+        "summary": "Spotify now allows users to upload and stream their personal audio files seamlessly across all connected devices."
       },
       {
         "keywords": [
           "Entertainment",
           "Television",
-          "Jimmy Kimmel"
+          "Harry Potter"
         ],
-        "summary": "Jimmy Kimmel renewed his contract with ABC, securing his late-night hosting role for the foreseeable future."
+        "summary": "Early reactions praise HBO's upcoming Harry Potter series reboot, highlighting standout performances and faithful adaptation."
       },
       {
         "keywords": [
@@ -58,7 +58,7 @@
           "College Football",
           "CFP"
         ],
-        "summary": "The College Football Playoff will forfeit Texas Tech if an ineligible quarterback plays in their upcoming matchup."
+        "summary": "Texas Tech faces a stunning playoff forfeit threat over a disputed roster ruling ahead of the tournament."
       }
     ]
   },
@@ -68,83 +68,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6893.46,
-        "changePct": -1.3045881069441525
+        "price": 7179.92,
+        "changePct": 2.9515004129576967
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23448.498,
-        "changePct": 1.4804105593473802
+        "price": 24353.613,
+        "changePct": 3.8600126967620767
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 5948.72,
-        "changePct": -0.9916282475908315
+        "price": 6051.28,
+        "changePct": 1.724068371010898
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10496.61,
-        "changePct": -2.427005772609388
+        "price": 10596.25,
+        "changePct": 0.9492588559544407
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3622.139,
-        "changePct": -0.28742656734331534
+        "price": 3616.042,
+        "changePct": -0.4552687070897272
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3995.203,
-        "changePct": 0.09713563863237312
+        "price": 3992.5415,
+        "changePct": -0.06662739624220533
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 21956.81,
-        "changePct": -1.6818165535276108
+        "price": 21872.67,
+        "changePct": -2.058578567462535
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+        "joke": "ASCII silly question, get a silly ANSI.",
         "source": "JokeAPI"
       },
       {
-        "joke": "ASCII silly question, get a silly ANSI.",
+        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "armed-to-the-teeth",
-    "title": "Armed to the teeth",
-    "glossZh": "“全副武装” 或 “武装到牙齿”。",
-    "interpretationEn": "This phrase originates from scenarios in battle or conflict, referring to someone who is fully equipped and armed to the utmost. In modern English, this idiom is often used to describe someone who is very well prepared for something, possibly extending beyond physical armament to mental readiness.",
-    "interpretationZh": "这个短语起源于战斗或冲突中的情景，指的是某人装备齐全，武器装备到极致。在现代英语中，这个成语常用来形容某人对某事物或任务准备得非常充分，可能不仅限于物质上的装备，还可以指精神上的准备。",
+    "id": "go-against-the-grain",
+    "title": "Go against the grain",
+    "glossZh": "“逆势而为” 或 “违反常理”。",
+    "interpretationEn": "This phrase originates from woodworking terminology. In woodworking, cutting along the grain is the easiest and most effective, while cutting against the grain is laborious and may cause the wood to splinter. Therefore, this expression gradually came to describe doing things in a way that defies convention or is uniquely different.",
+    "interpretationZh": "这个短语起源于木工加工中的术语。在木工中，沿着木纹切割是最容易和最有效的，而逆着木纹切割（go against the grain）则费力且可能导致木材破裂。因此，这个表达逐渐用来形容做事不顺从常理，或与众不同的方式。",
     "examples": [
       {
-        "en": "The police officers were <em>armed to the teeth</em> during the raid.",
-        "zh": "警察在突袭过程中全副武装。"
+        "en": "He always likes to <em>go against the grain</em> and do things differently.",
+        "zh": "他总喜欢逆势而为，用不同的方式做事。"
       },
       {
-        "en": "He entered the meeting <em>armed to the teeth</em> with data and reports.",
-        "zh": "他带着各种数据和报告进入了会议，全副武装。"
+        "en": "Her decision to travel alone <em>goes against the grain</em> of what her family expects.",
+        "zh": "她独自旅行的决定与家人的期望背道而驰。"
       },
       {
-        "en": "The soldiers went into battle <em>armed to the teeth</em>.",
-        "zh": "士兵们全副武装地投入战斗。"
+        "en": "It’s challenging to <em>go against the grain</em>, but sometimes it’s necessary for innovation.",
+        "zh": "虽然逆势而为充满挑战，但有时候为了创新这是必要的。"
       }
     ]
   },
@@ -152,38 +152,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Sotiris Kaiafas",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sotiris_Kaiafas.jpg/330px-Sotiris_Kaiafas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Cypriot footballer (born 1949)",
-        "extract": "Sotirios Kaiafas is a Cypriot former footballer who is considered to be Cyprus's best footballer. He played for Omonia and the Cyprus national team. During his career at Omonia, he won the European Golden Boot (1975–76).",
-        "born": 1949,
+        "name": "Frei Gilson",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Frei_Gilson%283x4%29.png/330px-Frei_Gilson%283x4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Brazilian Catholic priest and singer",
+        "extract": "Gilson da Silva Pupo Azevedo, known as Frei Gilson, is a Brazilian Catholic priest and singer. A Carmelite friar, he is known for leading the ministry Som do Monte, which seeks to spread religious messages through music. He gained prominence through his work on social media, becoming one of the most popular religious figures in Brazil. His biggest musical hit is the song Eu Te Levantarei.",
+        "born": 1986,
         "highlights": [
-          "Considered Cyprus's best footballer",
-          "Played for Omonia and the national team",
-          "Won the 1975-76 European Golden Boot"
+          "Brazilian Catholic priest and singer",
+          "Leads the ministry Som do Monte",
+          "Known for the hit song Eu Te Levantarei"
         ]
       },
       {
-        "name": "Aubrey Faulkner",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aubrey_Faulkner_c1920.jpg/330px-Aubrey_Faulkner_c1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "South African cricketer (1881–1930)",
-        "extract": "George Aubrey Faulkner was a South African cricketer who played 25 Test matches for South Africa and fought in both the Second Boer War and World War I. In cricket, he was an all-rounder who was among the best batsmen in the world at his peak and was one of the first leg spin bowlers to use the googly.",
-        "born": 1881,
+        "name": "Laurence F. Johnson",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Laurence_F._Johnson_at_WISE_2009.jpg/330px-Laurence_F._Johnson_at_WISE_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American futurist, author, and educator (born 1950)",
+        "extract": "Larry Johnson is an American futurist, author, and educator. Johnson is the founder and CEO of EdFutures.org, an international think tank, and as a Senior Fellow of the Center for Digital Education. From 2001 to 2016, he was chief executive officer of the New Media Consortium an international consortium of hundreds of universities, colleges, museums, research centers, and technology companies.",
+        "born": 1950,
         "highlights": [
-          "Played 25 Test matches for South Africa",
-          "Ranked among the world's best batsmen",
-          "Pioneered the googly leg spin delivery"
+          "American futurist, author, and educator",
+          "Founder and CEO of EdFutures.org",
+          "Led the New Media Consortium from 2001 to 2016"
         ]
       },
       {
-        "name": "Jüri Talvet",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J%C3%BCri_Talvet.jpg/330px-J%C3%BCri_Talvet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Estonian poet and academic",
-        "extract": "Jüri Talvet is an Estonian poet and academic. He is the author of various literary works including poetry, criticism, and essays.",
-        "born": 1945,
+        "name": "Stefanie Gurzanski Quenville",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Stefanie_Gurzanski_Cover_Model_%26_OnlyFans_Creator_OFTV_In_Real_Life_0-31_screenshot.png/330px-Stefanie_Gurzanski_Cover_Model_%26_OnlyFans_Creator_OFTV_In_Real_Life_0-31_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Canadian model and influencer (born 1994)",
+        "extract": "Stefanie Gurzanski Quenville, formerly known as Stefanie Knight, is a Canadian model, influencer, and singer based in the United States. Born in Thunder Bay, Ontario, she began modeling at the age of 17, and became a Playboy model at age 18, shortly after graduating high school. She is also an OnlyFans creator, being one of the top .01% creators in 2021. She was Playboy's cybergirl of the month in 2014 and Playboy Mexico's Playmate of the Year in 2017, and has been featured on the covers of Vogue, Elle, and Cosmopolitan.",
+        "born": 1994,
         "highlights": [
-          "Estonian poet and academic",
-          "Author of poetry, criticism, and essays"
+          "Canadian model, influencer, and singer",
+          "Playboy Mexico's Playmate of the Year in 2017",
+          "Featured on Vogue, Elle, and Cosmopolitan covers"
         ]
       }
     ]
