@@ -1,13 +1,66 @@
 {
-  "generatedAt": "2026-12-16T21:30:58.862Z",
+  "generatedAt": "2026-12-17T00:43:05.373Z",
   "weather": {
     "location": "New York City",
-    "tempC": 1.8,
+    "tempC": 1.4,
     "condition": "Light rain",
     "code": 61,
     "highC": 11.6,
-    "lowC": 0.2,
+    "lowC": 0.5,
     "rainChance": 88
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Ukraine",
+          "Diplomacy"
+        ],
+        "summary": "Ukraine and Russia exchanged one thousand prisoners, signaling ongoing diplomatic channels amidst the continued conflict."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Google",
+          "FTC"
+        ],
+        "summary": "Google agreed to a one billion dollar FTC settlement that lets schools opt out of AI modes."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Apple",
+          "Vision Pro"
+        ],
+        "summary": "Apple scaled back Vision Pro sales, raising doubts about the long-term future of the mixed reality headset."
+      },
+      {
+        "keywords": [
+          "Business",
+          "AI",
+          "Regulation"
+        ],
+        "summary": "Several states sued major AI labs to halt frontier artificial intelligence development over safety concerns."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Television",
+          "Jimmy Kimmel"
+        ],
+        "summary": "Jimmy Kimmel renewed his contract with ABC, securing his late-night hosting role for the foreseeable future."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "College Football",
+          "CFP"
+        ],
+        "summary": "The College Football Playoff will forfeit Texas Tech if an ineligible quarterback plays in their upcoming matchup."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,8 +68,8 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6974.08,
-        "changePct": 1.1695142932576659
+        "price": 6893.46,
+        "changePct": -1.3045881069441525
       },
       {
         "region": "US",
@@ -65,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+        "joke": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
         "source": "JokeAPI"
       },
       {
-        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+        "joke": "ASCII silly question, get a silly ANSI.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "not-a-spark-of-decency",
-    "title": "Not a spark of decency",
-    "glossZh": "“一点礼貌也没有” 或 “毫无礼貌”。",
-    "interpretationEn": "This phrase can be traced back to the 19th century and is used to describe someone who is extremely uncouth and lacks the most basic manners and respect. It highlights extreme rudeness and disrespectful behavior.",
-    "interpretationZh": "这个短语可以追溯到 19 世纪，用来形容一个人非常没有教养，连最起码的礼貌和尊重都不具备。它强调的是极端的无礼和不尊重行为。",
+    "id": "armed-to-the-teeth",
+    "title": "Armed to the teeth",
+    "glossZh": "“全副武装” 或 “武装到牙齿”。",
+    "interpretationEn": "This phrase originates from scenarios in battle or conflict, referring to someone who is fully equipped and armed to the utmost. In modern English, this idiom is often used to describe someone who is very well prepared for something, possibly extending beyond physical armament to mental readiness.",
+    "interpretationZh": "这个短语起源于战斗或冲突中的情景，指的是某人装备齐全，武器装备到极致。在现代英语中，这个成语常用来形容某人对某事物或任务准备得非常充分，可能不仅限于物质上的装备，还可以指精神上的准备。",
     "examples": [
       {
-        "en": "He shouted at the waiter and showed <em>not a spark of decency</em>.",
-        "zh": "他对服务员大喊大叫，毫无礼貌。"
+        "en": "The police officers were <em>armed to the teeth</em> during the raid.",
+        "zh": "警察在突袭过程中全副武装。"
       },
       {
-        "en": "After cutting in line, she demonstrated <em>not a spark of decency</em>.",
-        "zh": "她插队后表现得一点礼貌也没有。"
+        "en": "He entered the meeting <em>armed to the teeth</em> with data and reports.",
+        "zh": "他带着各种数据和报告进入了会议，全副武装。"
       },
       {
-        "en": "I can’t believe he lied like that — <em>not a spark of decency</em>.",
-        "zh": "我真不敢相信他居然那样撒谎 —— 毫无礼貌。"
+        "en": "The soldiers went into battle <em>armed to the teeth</em>.",
+        "zh": "士兵们全副武装地投入战斗。"
       }
     ]
   },
@@ -99,37 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Anton Denikin",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Denikin1_%28cropped%29.PNG/330px-Denikin1_%28cropped%29.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Russian military and political leader (1872–1947)",
-        "extract": "Anton Ivanovich Denikin was a Russian military officer who served as a lieutenant general in the Imperial Russian Army and as a leading commander of the anti-Bolshevik White movement during the Russian Civil War.",
-        "born": 1872,
+        "name": "Sotiris Kaiafas",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sotiris_Kaiafas.jpg/330px-Sotiris_Kaiafas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Cypriot footballer (born 1949)",
+        "extract": "Sotirios Kaiafas is a Cypriot former footballer who is considered to be Cyprus's best footballer. He played for Omonia and the Cyprus national team. During his career at Omonia, he won the European Golden Boot (1975–76).",
+        "born": 1949,
         "highlights": [
-          "Imperial Russian Army lieutenant general",
-          "White movement commander in Russian Civil War"
+          "Considered Cyprus's best footballer",
+          "Played for Omonia and the national team",
+          "Won the 1975-76 European Golden Boot"
         ]
       },
       {
-        "name": "John Selden",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/John_Selden_from_NPG_cleaned.jpg/330px-John_Selden_from_NPG_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English jurist (1584–1654)",
-        "extract": "John Selden was an English jurist, a scholar of England's ancient laws and constitution and scholar of Jewish law. He was known as a polymath; John Milton hailed Selden in 1644 as \"the chief of learned men reputed in this land\".",
-        "born": 1584,
+        "name": "Aubrey Faulkner",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aubrey_Faulkner_c1920.jpg/330px-Aubrey_Faulkner_c1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "South African cricketer (1881–1930)",
+        "extract": "George Aubrey Faulkner was a South African cricketer who played 25 Test matches for South Africa and fought in both the Second Boer War and World War I. In cricket, he was an all-rounder who was among the best batsmen in the world at his peak and was one of the first leg spin bowlers to use the googly.",
+        "born": 1881,
         "highlights": [
-          "English jurist and scholar of ancient laws",
-          "Renowned polymath and scholar of Jewish law",
-          "Hailed in 1644 as chief of learned men"
+          "Played 25 Test matches for South Africa",
+          "Ranked among the world's best batsmen",
+          "Pioneered the googly leg spin delivery"
         ]
       },
       {
-        "name": "Marie Hall Ets",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Photo_of_Marie_Hall_Ets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American writer (1895–1984)",
-        "extract": "Marie Hall Ets was an American writer and illustrator who is best known for children's picture books.",
-        "born": 1895,
+        "name": "Jüri Talvet",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J%C3%BCri_Talvet.jpg/330px-J%C3%BCri_Talvet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Estonian poet and academic",
+        "extract": "Jüri Talvet is an Estonian poet and academic. He is the author of various literary works including poetry, criticism, and essays.",
+        "born": 1945,
         "highlights": [
-          "American writer and illustrator",
-          "Best known for children's picture books"
+          "Estonian poet and academic",
+          "Author of poetry, criticism, and essays"
         ]
       }
     ]
