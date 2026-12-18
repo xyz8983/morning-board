@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-18T17:58:52.066Z",
+  "generatedAt": "2026-12-18T22:37:05.424Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.7,
+    "tempC": 4.2,
     "condition": "Overcast",
     "code": 3,
-    "highC": 6.3,
+    "highC": 7.9,
     "lowC": -0.2,
-    "rainChance": 2
+    "rainChance": 1
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Japan Earthquake"
+        ],
+        "summary": "Japan issued a major earthquake warning following a magnitude 7.2 tremor off Hokkaido, prompting heightened emergency preparedness."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Stock Market"
+        ],
+        "summary": "The Dow surged 600 points and the Nasdaq rose nearly two percent, capping a strong three-day market rebound."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Legal System"
+        ],
+        "summary": "Luigi Mangione was sentenced to over 35 years in prison for the killing of the UnitedHealthcare CEO."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Artificial Intelligence"
+        ],
+        "summary": "Google launched Gemini Helium today, replacing the month-old Gemini 4 Hydrogen model with new capabilities."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Box Office"
+        ],
+        "summary": "Avengers: Doomsday set a new preview record with 75 million dollars, signaling massive demand for the franchise."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "Soccer"
+        ],
+        "summary": "The USMNT is finalizing an agreement to hire Roberto Martínez as its next head coach."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,15 +62,15 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7287.56,
-        "changePct": 1.263930189256038
+        "price": 7301.33,
+        "changePct": 1.4552705444237495
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24731.86,
-        "changePct": 1.276338057514414
+        "price": 24888.18,
+        "changePct": 1.9164644841216578
       },
       {
         "region": "Europe",
@@ -65,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+        "joke": "ASCII silly question, get a silly ANSI.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "hold-your-horses",
-    "title": "Hold your horses",
-    "glossZh": "“稍安勿躁” 或 “耐心等待”。",
-    "interpretationEn": "This idiom originates from the days of horse-drawn carriages and war horses, where handlers needed to control and calm the horses, especially when needing to pause or stop. The expression evolved into a common phrase telling someone to be patient or calm down when they are getting ahead of themselves.",
-    "interpretationZh": "这个短语的起源可以追溯到马车和战马的时代，当时要驾驭马匹，特别是在需要暂停或停止时，驾驭者会喊 “hold your horses”，意为稳住马匹。这个表达逐渐演变成了让人在需要等待或冷静时保持耐心的固定用语。",
+    "id": "rest-on-ones-laurels",
+    "title": "Rest on one’s laurels",
+    "glossZh": "“躺在功劳簿上” 或 “吃老本”。",
+    "interpretationEn": "This idiom originates from ancient Greece and Rome where laurel wreaths were awarded to victors and eminent individuals. Receiving a laurel wreath symbolized an achievement and honor. However, “rest on one’s laurels” implies that one has halted making efforts or progressing after achieving success, cautioning people not to become complacent and stagnant because of past accomplishments.",
+    "interpretationZh": "这个成语起源于古希腊和古罗马时期，当时月桂树叶冠冕被用来奖励胜利者和杰出人士。获得月桂树叶冠冕象征着一种成就和荣耀。然而，“rest on one’s laurels” 暗示着一个人在取得成功后停止努力和进步，它提醒人们不要因过去的成就而自满和停滞不前。",
     "examples": [
       {
-        "en": "<em>Hold your horses</em>, the meeting doesn’t start for another 30 minutes.",
-        "zh": "稍安勿躁，会议还有 30 分钟才开始。"
+        "en": "After winning the award, he started to rest on his laurels and stopped innovating.",
+        "zh": "获得奖项后，他开始吃老本，不再创新。"
       },
       {
-        "en": "<em>Hold your horses</em>, we’ll get there soon enough.",
-        "zh": "耐心点，我们很快就会到的。"
+        "en": "The company can’t afford to rest on its laurels if it wants to stay competitive.",
+        "zh": "如果公司想要保持竞争力，就不能躺在功劳簿上。"
       },
       {
-        "en": "<em>Hold your horses</em>, I need to finish this before we leave.",
-        "zh": "稍安勿躁，我需要在我们离开之前完成这个。"
+        "en": "Just because you’ve achieved a lot doesn’t mean you should rest on your laurels.",
+        "zh": "仅仅因为你已经取得了很多成就，并不意味着你可以躺在功劳簿上。"
       }
     ]
   },
@@ -99,25 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Lizmark",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Lizmark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Mexican professional wrestler (1950 – 2015)",
-        "extract": "Juan Baños was a Mexican professional wrestler better known by the ring name Lizmark. The name was taken from the German battleship Bismarck. He was a multiple-time champion, having held singles and tag team championships in both Empresa Mexicana de Lucha Libre / Consejo Mundial de Lucha Libre (EMLL/CMLL) and Asistencia Asesoría y Administración (AAA). In 2001, Lizmark was inducted into the Wrestling Observer Newsletter Hall of Fame. His nickname was El Geniecillo Azul, which is Spanish for \"The Little Blue Genius\". He has two sons who are also professional wrestlers, Lizmark, Jr. and El Hijo de Lizmark.",
-        "born": 1950
+        "name": "Edwin Howard Armstrong",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/EdwinHowardArmstrong.jpg/330px-EdwinHowardArmstrong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American electrical engineer and inventor (1890–1954)",
+        "extract": "Edwin Howard Armstrong was an American electrical engineer and inventor who developed FM radio and the superheterodyne receiver system.",
+        "born": 1890,
+        "highlights": [
+          "Developed FM radio",
+          "Invented the superheterodyne receiver system"
+        ]
       },
       {
-        "name": "Brian Orser",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Yuzuru_Hanyu_Brian_Orser_%28cropped%29_-_Brian_Orser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Canadian figure skater",
-        "extract": "Brian Ernest Orser is a Canadian former competitive and professional figure skater and coach to Olympic champions. He is the 1984 and 1988 Olympic silver medallist, 1987 World champion and eight-time (1981–88) Canadian national champion. At the 1988 Winter Olympics, the rivalry between Orser and American figure skater Brian Boitano, who were the two favorites to win the gold medal, captured media attention and was described as the \"Battle of the Brians\".",
-        "born": 1961
+        "name": "DMX",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/DMX.rapper_%28cropped%29.jpg/330px-DMX.rapper_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American rapper (1970–2021)",
+        "extract": "Earl Simmons, known professionally as DMX, was an American rapper, songwriter, and actor. His accolades included an AMAs, a Billboard Music Award, and four Grammy Award nominations. Regarded as an influential figure in the late 1990s and early 2000s and one of the greats of hip-hop, his music is characterized by his \"aggressive\" rapping style, with lyrical content varying from hardcore themes to personal themes such as trauma or childhood abuse.",
+        "born": 1970,
+        "highlights": [
+          "American rapper, songwriter, and actor",
+          "Received four Grammy Award nominations",
+          "Influential figure in late 90s hip-hop"
+        ]
       },
       {
-        "name": "Joseph Stalin",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/330px-StalinCropped1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Leader of the Soviet Union from 1924 to 1953",
-        "extract": "Joseph Vissarionovich Stalin was a Soviet politician and revolutionary who led the Soviet Union from the late 1920s until his death in 1953, holding the title of General Secretary of the Communist Party of the Soviet Union from 1922 to 1934, de facto to his death, and serving as the country's premier from 1941 to 1953. Initially part of a collective leadership within a one-party system, he ultimately consolidated personal power to become the country's de facto dictator by the 1930s. Ideologically committed to the Leninist interpretation of Marxism, Stalin helped to formalise these ideas as Marxism–Leninism, while his own policies became known as Stalinism.",
-        "born": 1878
+        "name": "Robert Moses",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Robert_Moses_with_Battery_Bridge_model_%28cropped%29.jpg/330px-Robert_Moses_with_Battery_Bridge_model_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American urban planner (1888–1981)",
+        "extract": "Robert Moses was an American urban planner and public official who worked in the New York metropolitan area during the early to mid-20th century. Moses is regarded as one of the most powerful and influential people in the history of New York City and the state of New York. Moses's construction projects transformed the New York area and revolutionized the way urban areas across the United States were designed and built. His philosophy of urban development influenced a generation of engineers, architects, and urban planners across the United States.",
+        "born": 1888,
+        "highlights": [
+          "American urban planner and public official",
+          "Transformed the New York metropolitan area",
+          "Influenced urban development across the US"
+        ]
       }
     ]
   }
