@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T17:27:51.692Z",
+  "generatedAt": "2026-12-19T21:51:45.230Z",
   "weather": {
     "location": "New York City",
-    "tempC": 4.3,
+    "tempC": 2.6,
     "condition": "Overcast",
     "code": 3,
     "highC": 4.5,
-    "lowC": -0.7,
+    "lowC": -1.3,
     "rainChance": 0
   },
   "hotTopics": {
@@ -17,42 +17,42 @@
           "World",
           "France Protests"
         ],
-        "summary": "France deploys 70,000 police nationwide to manage major cost-of-living protests and potential civil unrest."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Legal Sentencing"
-        ],
-        "summary": "Luigi Mangione receives a 35-year prison sentence for the high-profile killing of a US healthcare executive."
+        "summary": "French police arrested hundreds during major anti-government protests that disrupted the Christmas shopping rush, signaling deep economic and political unrest."
       },
       {
         "keywords": [
           "Business",
-          "Semiconductors"
+          "AI Investment"
         ],
-        "summary": "Taiwan launches an investigation into local firms sanctioned by the US over alleged semiconductor diversion."
+        "summary": "Markets face a major debate over whether astronomical artificial intelligence spending will yield returns or trigger a massive correction."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Immigration Policy"
+        ],
+        "summary": "Secretary of State nominee Marco Rubio has targeted Somali refugees for deportation, marking a significant shift in U.S. immigration enforcement priorities."
       },
       {
         "keywords": [
           "Tech",
-          "Apple Health"
+          "Hardware Benchmarks"
         ],
-        "summary": "Apple's redesigned Health app in iOS 27.3 mandates upgrading to a newer iPhone model for compatibility."
+        "summary": "Concerns are rising that television manufacturers may be manipulating benchmark tests to artificially inflate performance metrics for consumers."
       },
       {
         "keywords": [
           "Entertainment",
           "Box Office"
         ],
-        "summary": "The film 'Doomsday' is heading for a record-breaking $370 million global opening weekend at the box office."
+        "summary": "Avengers: Doomsday achieved a record-breaking $180 million opening day, dominating the box office and revitalizing theatrical film revenues."
       },
       {
         "keywords": [
           "Sports",
           "College Football"
         ],
-        "summary": "BYU defeated defending champion Indiana in the College Football Playoff opener following a crucial goal-line mistake."
+        "summary": "Iowa secured a dramatic 25-24 playoff victory over Tennessee thanks to a bizarre game-winning touchdown after a recovered fumble."
       }
     ]
   },
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
+        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "dyed-in-the-wool",
-    "title": "Dyed-in-the-wool",
-    "glossZh": "“根深蒂固的” 或 “坚定不移的”。",
-    "interpretationEn": "This phrase originates from the textile industry, where it describes wool that is dyed before it is spun, resulting in a permanent and lasting color. Figuratively, it refers to a person with deeply ingrained beliefs, attitudes, or traits that are unlikely to change.",
-    "interpretationZh": "这个短语起源于染色行业，指的是羊毛在纺织前就已经染过色，形成永久的颜色，比喻一个人的态度、信仰或特质非常坚定，不容易改变。在现代英语中，用来形容人们在某一方面非常坚定的特质或态度。",
+    "id": "couldnt-care-less",
+    "title": "Couldn’t care less",
+    "glossZh": "“不在乎” 或 “毫不关心”。",
+    "interpretationEn": "This phrase originates from English and is used to indicate that a person is completely indifferent to something, showing no interest or emotional involvement. In American English, it is often used to convey a sense of apathy or indifference.",
+    "interpretationZh": "这个短语起源于英语，用来表示一个人对某事完全不在意，没有任何兴趣或情感牵涉在内。在美式英语中，经常用来传达一种冷漠或无所谓的态度。",
     "examples": [
       {
-        "en": "He’s a <em>dyed-in-the-wool</em> conservative, no argument will change his mind.",
-        "zh": "他是个根深蒂固的保守主义者，无论如何争论都无法改变他的想法。"
+        "en": "He couldn’t care less about what others think of him.",
+        "zh": "他一点也不在乎别人怎么想他。"
       },
       {
-        "en": "She’s a <em>dyed-in-the-wool</em> coffee lover, always starting her day with a cup.",
-        "zh": "她是个坚定不移的咖啡爱好者，总是以一杯咖啡开始她的一天。"
+        "en": "I couldn’t care less if it rains or shines.",
+        "zh": "我完全不在乎是下雨还是出太阳。"
       },
       {
-        "en": "My grandfather is a <em>dyed-in-the-wool</em> Yankees fan; he watches every game.",
-        "zh": "我祖父是个坚定不移的洋基队粉丝；每场比赛他都会观看。"
+        "en": "She couldn’t care less about the latest fashion trends.",
+        "zh": "她对最新的时尚潮流毫不关心。"
       }
     ]
   },
@@ -146,39 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Pratibha Patil",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_President_of_India%2C_Smt._Pratibha_Patil.jpg/330px-The_President_of_India%2C_Smt._Pratibha_Patil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "President of India from 2007 to 2012",
-        "extract": "Pratibha Devisingh Patil, also known as Pratibha Patil Shekhawat, is an Indian stateswoman and lawyer who served as the president of India from 2007 to 2012. She was the first woman to become the president of India. A member of the Indian National Congress, she also served as the Governor of Rajasthan from 2004 to 2007, and was a member of the Lok Sabha from 1991 to 1996.",
-        "born": 1934,
+        "name": "Limahl",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Limahl_in_2016.jpg/330px-Limahl_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English singer (born 1958)",
+        "extract": "Christopher Hamill, known professionally as Limahl, is an English singer and songwriter. He was the lead vocalist of the pop band Kajagoogoo beginning in 1982, before embarking on a solo career, releasing the 1984 hit \"The NeverEnding Story\", the theme song for the 1984 film.",
+        "born": 1958,
         "highlights": [
-          "First woman to become president of India",
-          "Served as president of India from 2007 to 2012",
-          "Served as Governor of Rajasthan from 2004 to 2007"
+          "Lead vocalist of pop band Kajagoogoo",
+          "Released the 1984 hit The NeverEnding Story"
         ]
       },
       {
-        "name": "Alberto Tomba",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Alberto_Tomba_-_240422_185233.jpg/330px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Alberto_Tomba_-_240422_185233.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Italian alpine skier (born 1966)",
-        "extract": "Alberto Tomba is a former World Cup alpine ski racer from Italy. He was the dominant technical skier in the late 1980s and 1990s. At 182 cm and 90 kg, his powerful build was a contrast to the lighter, more traditional technical skiers who prioritised agility over muscle. Tomba was able to take advantage of the introduction of spring-loaded ski gates which replaced the older, solid gates in the early 1980s by using his power to maintain a faster, more direct line through courses. Tomba won three Olympic gold medals, two World Championships, and nine World Cup season titles: four in slalom, four in giant slalom, and one overall title. He was popularly called Tomba la Bomba.",
-        "born": 1966,
+        "name": "Felipe López (basketball)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Felipe_L%C3%B3pez%2C_2016_%28cropped%29.jpg/330px-Felipe_L%C3%B3pez%2C_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Dominican Republic basketball player (born 1974)",
+        "extract": "Luis Felipe López is a Dominican former professional basketball player. He starred as a high school player at Rice High School and for the St. John's Red Storm in college basketball. López played for four seasons in the National Basketball Association (NBA). He has played for teams in a half dozen countries, as well as in the Continental Basketball Association (CBA) in the U.S. Most recently, he has been a broadcaster with Spanish-language networks. His life story was the subject of an ESPN 30 for 30 documentary entitled The Dominican Dream.",
+        "born": 1974,
         "highlights": [
-          "Won three Olympic gold medals",
-          "Dominant technical alpine ski racer in late 1980s and 1990s",
-          "Popularly called Tomba la Bomba"
+          "Starred at Rice High School and St. John's",
+          "Played four seasons in the NBA",
+          "Subject of ESPN documentary The Dominican Dream"
         ]
       },
       {
-        "name": "Rob Portman",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rob_Portman_official_portrait.jpg/330px-Rob_Portman_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American lawyer and politician (born 1955)",
-        "extract": "Robert Jones Portman is an American attorney and politician who served as a United States senator from Ohio from 2011 to 2023. A member of the Republican Party, Portman was the 35th director of the Office of Management and Budget (OMB) from 2006 to 2007, the 14th United States trade representative from 2005 to 2006, and a U.S. representative from 1993 to 2005, representing Ohio's 2nd district.",
-        "born": 1955,
+        "name": "Mo Williams",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mo_Williams_%2801%29_%28cropped%29.jpg/330px-Mo_Williams_%2801%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American basketball player and coach (born 1982)",
+        "extract": "Maurice Williams is an assistant men's basketball coach at the University of Kentucky and a former professional basketball player who played 13 seasons in the National Basketball Association (NBA). After a successful high school career at Murrah High School in Jackson, Mississippi, Williams attended college at the University of Alabama, where he led his team as a freshman to a 27–8 record, and also shared an SEC regular-season championship. After two seasons at Alabama, Williams entered the 2003 NBA draft where he was selected with the 47th overall pick by the Utah Jazz. Throughout his career, he has also played for the Milwaukee Bucks, Los Angeles Clippers, Portland Trail Blazers, Minnesota Timberwolves, Charlotte Hornets and Cleveland Cavaliers. In 2009, Williams was selected as an NBA All-Star. In the 2016 NBA Finals, he won his only NBA championship with the Cavaliers. He retired as a player in 2017.",
+        "born": 1982,
         "highlights": [
-          "United States senator from Ohio from 2011 to 2023",
-          "Served as 35th director of the OMB",
-          "Served as 14th United States trade representative"
+          "Played 13 seasons in the NBA",
+          "Selected as an NBA All-Star in 2009",
+          "Won an NBA championship with the Cavaliers in 2016"
         ]
       }
     ]
