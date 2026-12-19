@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T22:37:05.424Z",
+  "generatedAt": "2026-12-19T17:27:51.692Z",
   "weather": {
     "location": "New York City",
-    "tempC": 4.2,
+    "tempC": 4.3,
     "condition": "Overcast",
     "code": 3,
-    "highC": 7.9,
-    "lowC": -0.2,
-    "rainChance": 1
+    "highC": 4.5,
+    "lowC": -0.7,
+    "rainChance": 0
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,44 +15,44 @@
       {
         "keywords": [
           "World",
-          "Japan Earthquake"
+          "France Protests"
         ],
-        "summary": "Japan issued a major earthquake warning following a magnitude 7.2 tremor off Hokkaido, prompting heightened emergency preparedness."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Stock Market"
-        ],
-        "summary": "The Dow surged 600 points and the Nasdaq rose nearly two percent, capping a strong three-day market rebound."
+        "summary": "France deploys 70,000 police nationwide to manage major cost-of-living protests and potential civil unrest."
       },
       {
         "keywords": [
           "US/Politics",
-          "Legal System"
+          "Legal Sentencing"
         ],
-        "summary": "Luigi Mangione was sentenced to over 35 years in prison for the killing of the UnitedHealthcare CEO."
+        "summary": "Luigi Mangione receives a 35-year prison sentence for the high-profile killing of a US healthcare executive."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Semiconductors"
+        ],
+        "summary": "Taiwan launches an investigation into local firms sanctioned by the US over alleged semiconductor diversion."
       },
       {
         "keywords": [
           "Tech",
-          "Artificial Intelligence"
+          "Apple Health"
         ],
-        "summary": "Google launched Gemini Helium today, replacing the month-old Gemini 4 Hydrogen model with new capabilities."
+        "summary": "Apple's redesigned Health app in iOS 27.3 mandates upgrading to a newer iPhone model for compatibility."
       },
       {
         "keywords": [
           "Entertainment",
           "Box Office"
         ],
-        "summary": "Avengers: Doomsday set a new preview record with 75 million dollars, signaling massive demand for the franchise."
+        "summary": "The film 'Doomsday' is heading for a record-breaking $370 million global opening weekend at the box office."
       },
       {
         "keywords": [
           "Sports",
-          "Soccer"
+          "College Football"
         ],
-        "summary": "The USMNT is finalizing an agreement to hire Roberto Martínez as its next head coach."
+        "summary": "BYU defeated defending champion Indiana in the College Football Playoff opener following a crucial goal-line mistake."
       }
     ]
   },
@@ -70,7 +70,7 @@
         "name": "Nasdaq",
         "symbol": "^IXIC",
         "price": 24888.18,
-        "changePct": 1.9164644841216578
+        "changePct": 1.9163643213405277
       },
       {
         "region": "Europe",
@@ -84,14 +84,14 @@
         "name": "FTSE 100",
         "symbol": "^FTSE",
         "price": 10684.84,
-        "changePct": 0.8360504895599872
+        "changePct": 0.8365263018818011
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3619.74,
-        "changePct": -0.06625917275423068
+        "changePct": 0.10232187697038247
       },
       {
         "region": "Asia",
@@ -105,40 +105,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22006.64,
-        "changePct": 0.22699118268600227
+        "changePct": 0.6123615282978265
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+        "joke": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
         "source": "JokeAPI"
       },
       {
-        "joke": "ASCII silly question, get a silly ANSI.",
+        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "rest-on-ones-laurels",
-    "title": "Rest on one’s laurels",
-    "glossZh": "“躺在功劳簿上” 或 “吃老本”。",
-    "interpretationEn": "This idiom originates from ancient Greece and Rome where laurel wreaths were awarded to victors and eminent individuals. Receiving a laurel wreath symbolized an achievement and honor. However, “rest on one’s laurels” implies that one has halted making efforts or progressing after achieving success, cautioning people not to become complacent and stagnant because of past accomplishments.",
-    "interpretationZh": "这个成语起源于古希腊和古罗马时期，当时月桂树叶冠冕被用来奖励胜利者和杰出人士。获得月桂树叶冠冕象征着一种成就和荣耀。然而，“rest on one’s laurels” 暗示着一个人在取得成功后停止努力和进步，它提醒人们不要因过去的成就而自满和停滞不前。",
+    "id": "dyed-in-the-wool",
+    "title": "Dyed-in-the-wool",
+    "glossZh": "“根深蒂固的” 或 “坚定不移的”。",
+    "interpretationEn": "This phrase originates from the textile industry, where it describes wool that is dyed before it is spun, resulting in a permanent and lasting color. Figuratively, it refers to a person with deeply ingrained beliefs, attitudes, or traits that are unlikely to change.",
+    "interpretationZh": "这个短语起源于染色行业，指的是羊毛在纺织前就已经染过色，形成永久的颜色，比喻一个人的态度、信仰或特质非常坚定，不容易改变。在现代英语中，用来形容人们在某一方面非常坚定的特质或态度。",
     "examples": [
       {
-        "en": "After winning the award, he started to rest on his laurels and stopped innovating.",
-        "zh": "获得奖项后，他开始吃老本，不再创新。"
+        "en": "He’s a <em>dyed-in-the-wool</em> conservative, no argument will change his mind.",
+        "zh": "他是个根深蒂固的保守主义者，无论如何争论都无法改变他的想法。"
       },
       {
-        "en": "The company can’t afford to rest on its laurels if it wants to stay competitive.",
-        "zh": "如果公司想要保持竞争力，就不能躺在功劳簿上。"
+        "en": "She’s a <em>dyed-in-the-wool</em> coffee lover, always starting her day with a cup.",
+        "zh": "她是个坚定不移的咖啡爱好者，总是以一杯咖啡开始她的一天。"
       },
       {
-        "en": "Just because you’ve achieved a lot doesn’t mean you should rest on your laurels.",
-        "zh": "仅仅因为你已经取得了很多成就，并不意味着你可以躺在功劳簿上。"
+        "en": "My grandfather is a <em>dyed-in-the-wool</em> Yankees fan; he watches every game.",
+        "zh": "我祖父是个坚定不移的洋基队粉丝；每场比赛他都会观看。"
       }
     ]
   },
@@ -146,38 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Edwin Howard Armstrong",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/EdwinHowardArmstrong.jpg/330px-EdwinHowardArmstrong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American electrical engineer and inventor (1890–1954)",
-        "extract": "Edwin Howard Armstrong was an American electrical engineer and inventor who developed FM radio and the superheterodyne receiver system.",
-        "born": 1890,
+        "name": "Pratibha Patil",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_President_of_India%2C_Smt._Pratibha_Patil.jpg/330px-The_President_of_India%2C_Smt._Pratibha_Patil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "President of India from 2007 to 2012",
+        "extract": "Pratibha Devisingh Patil, also known as Pratibha Patil Shekhawat, is an Indian stateswoman and lawyer who served as the president of India from 2007 to 2012. She was the first woman to become the president of India. A member of the Indian National Congress, she also served as the Governor of Rajasthan from 2004 to 2007, and was a member of the Lok Sabha from 1991 to 1996.",
+        "born": 1934,
         "highlights": [
-          "Developed FM radio",
-          "Invented the superheterodyne receiver system"
+          "First woman to become president of India",
+          "Served as president of India from 2007 to 2012",
+          "Served as Governor of Rajasthan from 2004 to 2007"
         ]
       },
       {
-        "name": "DMX",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/DMX.rapper_%28cropped%29.jpg/330px-DMX.rapper_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American rapper (1970–2021)",
-        "extract": "Earl Simmons, known professionally as DMX, was an American rapper, songwriter, and actor. His accolades included an AMAs, a Billboard Music Award, and four Grammy Award nominations. Regarded as an influential figure in the late 1990s and early 2000s and one of the greats of hip-hop, his music is characterized by his \"aggressive\" rapping style, with lyrical content varying from hardcore themes to personal themes such as trauma or childhood abuse.",
-        "born": 1970,
+        "name": "Alberto Tomba",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Alberto_Tomba_-_240422_185233.jpg/330px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Alberto_Tomba_-_240422_185233.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Italian alpine skier (born 1966)",
+        "extract": "Alberto Tomba is a former World Cup alpine ski racer from Italy. He was the dominant technical skier in the late 1980s and 1990s. At 182 cm and 90 kg, his powerful build was a contrast to the lighter, more traditional technical skiers who prioritised agility over muscle. Tomba was able to take advantage of the introduction of spring-loaded ski gates which replaced the older, solid gates in the early 1980s by using his power to maintain a faster, more direct line through courses. Tomba won three Olympic gold medals, two World Championships, and nine World Cup season titles: four in slalom, four in giant slalom, and one overall title. He was popularly called Tomba la Bomba.",
+        "born": 1966,
         "highlights": [
-          "American rapper, songwriter, and actor",
-          "Received four Grammy Award nominations",
-          "Influential figure in late 90s hip-hop"
+          "Won three Olympic gold medals",
+          "Dominant technical alpine ski racer in late 1980s and 1990s",
+          "Popularly called Tomba la Bomba"
         ]
       },
       {
-        "name": "Robert Moses",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Robert_Moses_with_Battery_Bridge_model_%28cropped%29.jpg/330px-Robert_Moses_with_Battery_Bridge_model_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American urban planner (1888–1981)",
-        "extract": "Robert Moses was an American urban planner and public official who worked in the New York metropolitan area during the early to mid-20th century. Moses is regarded as one of the most powerful and influential people in the history of New York City and the state of New York. Moses's construction projects transformed the New York area and revolutionized the way urban areas across the United States were designed and built. His philosophy of urban development influenced a generation of engineers, architects, and urban planners across the United States.",
-        "born": 1888,
+        "name": "Rob Portman",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rob_Portman_official_portrait.jpg/330px-Rob_Portman_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American lawyer and politician (born 1955)",
+        "extract": "Robert Jones Portman is an American attorney and politician who served as a United States senator from Ohio from 2011 to 2023. A member of the Republican Party, Portman was the 35th director of the Office of Management and Budget (OMB) from 2006 to 2007, the 14th United States trade representative from 2005 to 2006, and a U.S. representative from 1993 to 2005, representing Ohio's 2nd district.",
+        "born": 1955,
         "highlights": [
-          "American urban planner and public official",
-          "Transformed the New York metropolitan area",
-          "Influenced urban development across the US"
+          "United States senator from Ohio from 2011 to 2023",
+          "Served as 35th director of the OMB",
+          "Served as 14th United States trade representative"
         ]
       }
     ]
