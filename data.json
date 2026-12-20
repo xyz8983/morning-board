@@ -1,58 +1,64 @@
 {
-  "generatedAt": "2026-12-19T21:51:45.230Z",
+  "generatedAt": "2026-12-20T17:36:43.306Z",
   "weather": {
     "location": "New York City",
-    "tempC": 2.6,
+    "tempC": 4.3,
     "condition": "Overcast",
     "code": 3,
-    "highC": 4.5,
-    "lowC": -1.3,
-    "rainChance": 0
+    "highC": 5.9,
+    "lowC": -1.7,
+    "rainChance": 7
   },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "World",
-          "France Protests"
-        ],
-        "summary": "French police arrested hundreds during major anti-government protests that disrupted the Christmas shopping rush, signaling deep economic and political unrest."
-      },
-      {
-        "keywords": [
           "Business",
-          "AI Investment"
+          "Semiconductors",
+          "Export Controls"
         ],
-        "summary": "Markets face a major debate over whether astronomical artificial intelligence spending will yield returns or trigger a massive correction."
+        "summary": "The Senate passed strict new chips export controls, restricting advanced technology sales to protect national security."
       },
       {
         "keywords": [
-          "US/Politics",
-          "Immigration Policy"
+          "World",
+          "Russia",
+          "Diplomacy"
         ],
-        "summary": "Secretary of State nominee Marco Rubio has targeted Somali refugees for deportation, marking a significant shift in U.S. immigration enforcement priorities."
+        "summary": "U.S. intelligence indicates Russia orchestrated a recent explosives factory blast in Serbia, escalating covert geopolitical tensions."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Defense Bill",
+          "Congress"
+        ],
+        "summary": "The Senate blocked a major Pentagon bill after Democrats rejected last-minute policy changes, halting defense funding."
       },
       {
         "keywords": [
           "Tech",
-          "Hardware Benchmarks"
+          "Artificial Intelligence",
+          "OpenAI"
         ],
-        "summary": "Concerns are rising that television manufacturers may be manipulating benchmark tests to artificially inflate performance metrics for consumers."
+        "summary": "OpenAI faces increasing pressure from lenders and security concerns, highlighting growing skepticism over its long-term financial viability."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box Office"
+          "Box Office",
+          "Film Industry"
         ],
-        "summary": "Avengers: Doomsday achieved a record-breaking $180 million opening day, dominating the box office and revitalizing theatrical film revenues."
+        "summary": "Avengers Doomsday shattered box office records with a massive 365 million dollar opening weekend."
       },
       {
         "keywords": [
           "Sports",
-          "College Football"
+          "College Athletics",
+          "Legislation"
         ],
-        "summary": "Iowa secured a dramatic 25-24 playoff victory over Tennessee thanks to a bizarre game-winning touchdown after a recovered fumble."
+        "summary": "Congress passed a landmark college sports bill that fundamentally restructures the regulation of collegiate athletics."
       }
     ]
   },
@@ -98,7 +104,7 @@
         "name": "CSI 300",
         "symbol": "000300.SS",
         "price": 3990.696,
-        "changePct": -0.04622368984767978
+        "changePct": -0.04618613714577815
       },
       {
         "region": "Asia",
@@ -112,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+        "joke": "I'd tell you a joke about NAT but I would have to translate.",
         "source": "JokeAPI"
       },
       {
-        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+        "joke": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "couldnt-care-less",
-    "title": "Couldn’t care less",
-    "glossZh": "“不在乎” 或 “毫不关心”。",
-    "interpretationEn": "This phrase originates from English and is used to indicate that a person is completely indifferent to something, showing no interest or emotional involvement. In American English, it is often used to convey a sense of apathy or indifference.",
-    "interpretationZh": "这个短语起源于英语，用来表示一个人对某事完全不在意，没有任何兴趣或情感牵涉在内。在美式英语中，经常用来传达一种冷漠或无所谓的态度。",
+    "id": "to-blow-your-own-horn",
+    "title": "To blow your own horn",
+    "glossZh": "“自吹自擂” 或 “自我吹嘘”。",
+    "interpretationEn": "This phrase originates from medieval European military and noble culture, where horns were used to announce someone’s arrival. In modern English, the idiom is used to describe someone who overly emphasizes their skills, achievements, or virtues, displaying a boastful attitude.",
+    "interpretationZh": "这个短语起源于欧洲中世纪的军队和贵族文化，当时用号角来宣布某人的到来。在现代英语中，这个成语用来指某人过度强调自己的能力、成就或优点，表现出一种自夸的态度。",
     "examples": [
       {
-        "en": "He couldn’t care less about what others think of him.",
-        "zh": "他一点也不在乎别人怎么想他。"
+        "en": "You shouldn’t always <em>blow your own horn</em>; let others praise you.",
+        "zh": "你不应该总是自吹自擂；让别人来夸赞你吧。"
       },
       {
-        "en": "I couldn’t care less if it rains or shines.",
-        "zh": "我完全不在乎是下雨还是出太阳。"
+        "en": "He’s constantly <em>blowing his own horn</em> about his sales record.",
+        "zh": "他总是自吹自擂他的销售记录。"
       },
       {
-        "en": "She couldn’t care less about the latest fashion trends.",
-        "zh": "她对最新的时尚潮流毫不关心。"
+        "en": "The manager <em>blew his own horn</em> during the meeting, which annoyed everyone.",
+        "zh": "经理在会议上自吹自擂，这让所有人都感到厌烦。"
       }
     ]
   },
@@ -146,38 +152,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Limahl",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Limahl_in_2016.jpg/330px-Limahl_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English singer (born 1958)",
-        "extract": "Christopher Hamill, known professionally as Limahl, is an English singer and songwriter. He was the lead vocalist of the pop band Kajagoogoo beginning in 1982, before embarking on a solo career, releasing the 1984 hit \"The NeverEnding Story\", the theme song for the 1984 film.",
-        "born": 1958,
+        "name": "Chris Robinson (singer)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Chris_Robinson_at_Kitchener_Bluesfest_2018_%28cropped%29.jpg/330px-Chris_Robinson_at_Kitchener_Bluesfest_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American musician (born 1966)",
+        "extract": "Christopher Mark Robinson is an American musician. He founded the rock band The Black Crowes, then known as Mr. Crowe's Garden, with his brother Rich Robinson in 1984. Chris is the lead singer of The Black Crowes, and he and his brother are the only continuous members of the Crowes. He was the vocalist and rhythm guitarist for the Chris Robinson Brotherhood, which toured and recorded from 2011 through 2019. The band broke up after the death of guitarist, Neal Casal, and the Crowes’ return from hiatus, respectively. Robinson is noted for his high tenor vocal range and bluesy vocal runs.",
+        "born": 1966,
         "highlights": [
-          "Lead vocalist of pop band Kajagoogoo",
-          "Released the 1984 hit The NeverEnding Story"
+          "Founded the rock band The Black Crowes",
+          "Led the Chris Robinson Brotherhood from 2011 to 2019",
+          "Noted for high tenor and bluesy vocal range"
         ]
       },
       {
-        "name": "Felipe López (basketball)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Felipe_L%C3%B3pez%2C_2016_%28cropped%29.jpg/330px-Felipe_L%C3%B3pez%2C_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Dominican Republic basketball player (born 1974)",
-        "extract": "Luis Felipe López is a Dominican former professional basketball player. He starred as a high school player at Rice High School and for the St. John's Red Storm in college basketball. López played for four seasons in the National Basketball Association (NBA). He has played for teams in a half dozen countries, as well as in the Continental Basketball Association (CBA) in the U.S. Most recently, he has been a broadcaster with Spanish-language networks. His life story was the subject of an ESPN 30 for 30 documentary entitled The Dominican Dream.",
-        "born": 1974,
+        "name": "Jan Čaloun",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jan_Caloun.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Czech ice hockey player (born 1972)",
+        "extract": "Jan Čaloun is a Czech former professional hockey player. He is 180 cm tall, 80 kg (180 lb) in weight. He shoots right and plays right wing. He was drafted by the San Jose Sharks in the fourth round, 75th overall in the 1992 NHL entry draft. Čaloun experienced success at the minor pro level, playing for the Kansas City Blades and Kentucky Thoroughblades, but was unable to make the big jump to the NHL. However, he did manage to score goals on his first four shots while playing for the Sharks. In 1998 he was a member of the Czech Olympic Team, which won the gold medal in Nagano.",
+        "born": 1972,
         "highlights": [
-          "Starred at Rice High School and St. John's",
-          "Played four seasons in the NBA",
-          "Subject of ESPN documentary The Dominican Dream"
+          "Drafted by the San Jose Sharks in 1992",
+          "Scored goals on his first four NHL shots",
+          "Won an Olympic gold medal with the Czech team in 1998"
         ]
       },
       {
-        "name": "Mo Williams",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mo_Williams_%2801%29_%28cropped%29.jpg/330px-Mo_Williams_%2801%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American basketball player and coach (born 1982)",
-        "extract": "Maurice Williams is an assistant men's basketball coach at the University of Kentucky and a former professional basketball player who played 13 seasons in the National Basketball Association (NBA). After a successful high school career at Murrah High School in Jackson, Mississippi, Williams attended college at the University of Alabama, where he led his team as a freshman to a 27–8 record, and also shared an SEC regular-season championship. After two seasons at Alabama, Williams entered the 2003 NBA draft where he was selected with the 47th overall pick by the Utah Jazz. Throughout his career, he has also played for the Milwaukee Bucks, Los Angeles Clippers, Portland Trail Blazers, Minnesota Timberwolves, Charlotte Hornets and Cleveland Cavaliers. In 2009, Williams was selected as an NBA All-Star. In the 2016 NBA Finals, he won his only NBA championship with the Cavaliers. He retired as a player in 2017.",
-        "born": 1982,
+        "name": "Pieter de Hooch",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Angebliche_zelfportret_van_de_schilder_Pieter_de_Hooch%2C_Rijksmuseum_SK-A-181.jpg/330px-Angebliche_zelfportret_van_de_schilder_Pieter_de_Hooch%2C_Rijksmuseum_SK-A-181.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Dutch Golden Age painter (born 1629)",
+        "extract": "Pieter Hendricksz. de Hooch, was a Dutch Golden Age painter famous for his genre works of quiet domestic scenes with an open doorway. He was a contemporary, in the Delft Guild of St. Luke, of Jan Vermeer with whom his work shares themes and style. De Hooch was first recorded in Delft on 5 August 1652, when he and another painter, Hendrick van der Burgh witnessed the signing of a will. He was last documented in 1679, but his date of death is unknown.",
+        "born": 1629,
         "highlights": [
-          "Played 13 seasons in the NBA",
-          "Selected as an NBA All-Star in 2009",
-          "Won an NBA championship with the Cavaliers in 2016"
+          "Dutch Golden Age painter",
+          "Famous for domestic scenes with open doorways",
+          "Contemporary of Jan Vermeer in the Delft Guild"
         ]
       }
     ]
