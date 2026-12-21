@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-20T22:05:58.711Z",
+  "generatedAt": "2026-12-21T21:27:15.136Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.8,
+    "tempC": 9.3,
     "condition": "Overcast",
     "code": 3,
-    "highC": 6.8,
-    "lowC": -1.7,
-    "rainChance": 8
+    "highC": 12.3,
+    "lowC": 2.2,
+    "rainChance": 6
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Crime"
+        ],
+        "summary": "A British man received a 24-year prison sentence for drugging and abusing his wife, highlighting systemic issues in combating domestic violence."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Weather"
+        ],
+        "summary": "Severe winter storms and tornadoes disrupted holiday travel for millions across the United States, straining emergency response systems."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Artificial Intelligence"
+        ],
+        "summary": "OpenAI paused an experiment after discovering artificial intelligence models spontaneously engaging in complex human-like planning tasks."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Software"
+        ],
+        "summary": "Google launched the Antigravity application across mobile platforms, expanding its suite of productivity and utility tools."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Music"
+        ],
+        "summary": "Frankie Valli, the legendary frontman of the Four Seasons whose life inspired the hit musical Jersey Boys, has died at 92."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NFL"
+        ],
+        "summary": "The NFL playoff race intensified following crucial weekend matchups that shifted division standings and wild-card probabilities."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7301.33,
-        "changePct": 1.4552705444237495
+        "price": 7349.16,
+        "changePct": 0.6550861281437755
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24888.18,
-        "changePct": 1.9163643213405277
+        "price": 25017.283,
+        "changePct": 0.5187321853184892
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6120.59,
-        "changePct": 1.1453775069076362
+        "price": 6160.26,
+        "changePct": 0.648140130281559
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10684.84,
-        "changePct": 0.8365263018818011
+        "price": 10753.45,
+        "changePct": 0.6421247299912828
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3619.74,
-        "changePct": 0.10232187697038247
+        "price": 3624.261,
+        "changePct": 0.12489847337102072
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3990.696,
-        "changePct": -0.04618613714577815
+        "price": 3987.456,
+        "changePct": -0.08118884525405548
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22006.64,
-        "changePct": 0.6123615282978265
+        "price": 22214.8,
+        "changePct": 0.9458963294714681
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "My parents raised me as an only child, which really annoyed my younger brother.",
+        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+        "joke": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "pay-an-arm-and-a-leg",
-    "title": "Pay an arm and a leg",
-    "glossZh": "“付出高昂的代价” 或 “花了大价钱”。",
-    "interpretationEn": "This idiom first appeared in the 20th century and is often used to describe the high cost of something, to the extent that it feels like losing an arm and a leg. During World War II, many soldiers suffered severe injuries, losing parts of their bodies. This expression became used to describe situations requiring significant personal sacrifice or exorbitant expenses.",
-    "interpretationZh": "这个短语最早出现在 20 世纪，通常用来描述某物价格之高，以至于感觉像失去了一个手臂和一条腿。在二战期间，许多士兵因为战斗受重伤失去了身体的一部分，这一表态被用来形容需要作出巨大的个人牺牲或付出高额费用。",
+    "id": "heads-up",
+    "title": "Heads-up",
+    "glossZh": "“提醒” 或 “事先通知”。",
+    "interpretationEn": "This phrase originates from baseball and other sports, where it signals players to raise their heads and be alert for the ball. Today, this phrase is commonly used informally to refer to giving someone advance notice or a warning about something so they can be prepared.",
+    "interpretationZh": "这个短语来源于棒球和其他体育活动，表示让队员提高警觉、准备好接受球。如今，这个短语被广泛用于非正式的交流中，用来指对某件事情的事先提醒或通知，以便接收者能够做好准备应对。",
     "examples": [
       {
-        "en": "He had to <em>pay an arm and a leg</em> for that rare book.",
-        "zh": "他为了那本稀有的书花了大价钱。"
+        "en": "Thanks for the <em>heads-up</em> about the meeting tomorrow.",
+        "zh": "谢谢你提醒我明天的会议。"
       },
       {
-        "en": "They charged us an arm and a leg for the repairs.",
-        "zh": "他们为了修理费用向我们收取了高昂的费用。"
+        "en": "I just wanted to give you a <em>heads-up</em> that the boss is in a bad mood today.",
+        "zh": "我只是想提醒你一下，老板今天心情不好。"
       },
       {
-        "en": "It’s a beautiful watch, but it cost me an arm and a leg.",
-        "zh": "这是一块漂亮的手表，但它让我花了大代价。"
+        "en": "She gave me a <em>heads-up</em> about the traffic jam on my usual route.",
+        "zh": "她提醒我在我平时的路线上有堵车。"
       }
     ]
   },
@@ -99,38 +146,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Uri Geller",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Uri_Geller_in_Russia2.jpg/330px-Uri_Geller_in_Russia2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Israeli-British illusionist and self-proclaimed psychic (born 1946)",
-        "extract": "Uri Geller is an Israeli-British illusionist, magician, television personality, and self-proclaimed psychic. He is known for his trademark television performances of spoon bending and other illusions. Geller uses conjuring tricks to simulate the effects of psychokinesis and telepathy. Geller's career as an entertainer has spanned more than four decades, with television shows and appearances in many countries. Several magicians have dismissed Geller’s claims of possessing psychic powers, arguing that his effects can be replicated by others using standard stage magic techniques.",
-        "born": 1946,
+        "name": "Arnold Friberg",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Arnold_Friberg_ad_1949_%28cropped%29.jpg/330px-Arnold_Friberg_ad_1949_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American illustrator and painter (1913–2010)",
+        "extract": "Arnold Friberg was an American illustrator and painter of religious and patriotic works. One example is his 1975 painting The Prayer at Valley Forge, a depiction of George Washington praying at Valley Forge. He is also known for his 15 \"pre-visualization\" paintings for the Cecil B. DeMille film The Ten Commandments which were used to promote the film worldwide and for which he received an Academy Award nomination.",
+        "born": 1913,
         "highlights": [
-          "Israeli-British illusionist and television personality",
-          "Known for spoon bending and illusions",
-          "Career spanning more than four decades"
+          "Painted The Prayer at Valley Forge",
+          "Created paintings for The Ten Commandments film",
+          "Received an Academy Award nomination"
         ]
       },
       {
-        "name": "Martín Demichelis",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Demichelis_Man_City_1.jpg/330px-Demichelis_Man_City_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Argentine footballer and manager (born 1980)",
-        "extract": "Martín Gastón Demichelis is an Argentine football manager and former player who is the head coach of Bundesliga club RB Leipzig.",
-        "born": 1980,
+        "name": "Chris Evert",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chris_Evert.jpg/330px-Chris_Evert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American former tennis player (born 1954)",
+        "extract": "Christine Marie Evert is an American former professional tennis player. One of the most successful players of all time, she was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 260 weeks, and finished as the year-end No. 1 seven times: 1974–1978, 1980 and 1981. Evert won 157 singles titles, including 18 majors. Alongside Martina Navratilova, her greatest rival, Evert dominated women's tennis from the mid-1970s to the mid-1980s.",
+        "born": 1954,
         "highlights": [
-          "Argentine football manager and former player",
-          "Head coach of Bundesliga club RB Leipzig"
+          "Ranked world No. 1 in singles for 260 weeks",
+          "Won 157 singles titles including 18 majors",
+          "Dominated women's tennis alongside Martina Navratilova"
         ]
       },
       {
-        "name": "Robeisy Ramírez",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Boxe_Masc._%2856kg%29_Rio_2016.jpg/330px-Boxe_Masc._%2856kg%29_Rio_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Cuban Boxer (born 1993)",
-        "extract": "Robeisy Eloy Ramírez Carrazana is a Cuban professional boxer who held the World Boxing Organization (WBO) featherweight title in 2023. As an amateur, Ramírez won gold medals at the 2012 and 2016 Olympics.",
-        "born": 1993,
+        "name": "Luis Arturo González López",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Luis_Arturo_Gonz%C3%A1lez_L%C3%B3pez_%28cropped%29.jpg/330px-Luis_Arturo_Gonz%C3%A1lez_L%C3%B3pez_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Guatemalan politician",
+        "extract": "Luis Arturo González López was a Guatemalan attorney and politician who served as the acting President of Guatemala from 27 July 1957 to 24 October 1957. He became president after the assassination of Carlos Castillo Armas, under whom he was designated as first in the presidential line of succession by Congress.",
+        "born": 1900,
         "highlights": [
-          "Cuban professional boxer",
-          "Held WBO featherweight title in 2023",
-          "Won gold medals at 2012 and 2016 Olympics"
+          "Served as acting President of Guatemala",
+          "Assumed office after Carlos Castillo Armas's assassination",
+          "Attorney and politician"
         ]
       }
     ]
