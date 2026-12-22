@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T21:27:15.136Z",
+  "generatedAt": "2026-12-22T01:11:15.764Z",
   "weather": {
     "location": "New York City",
-    "tempC": 9.3,
+    "tempC": 6.6,
     "condition": "Overcast",
     "code": 3,
     "highC": 12.3,
-    "lowC": 2.2,
+    "lowC": 2.7,
     "rainChance": 6
   },
   "hotTopics": {
@@ -17,42 +17,42 @@
           "World",
           "Crime"
         ],
-        "summary": "A British man received a 24-year prison sentence for drugging and abusing his wife, highlighting systemic issues in combating domestic violence."
+        "summary": "A British man received a life sentence for drugging and raping his wife while advertising her online."
       },
       {
         "keywords": [
           "US/Politics",
-          "Weather"
+          "Artificial Intelligence"
         ],
-        "summary": "Severe winter storms and tornadoes disrupted holiday travel for millions across the United States, straining emergency response systems."
+        "summary": "The House passed a bill to tighten AI export controls following recent congressional hearings on advanced technology."
       },
       {
         "keywords": [
           "Business",
           "Artificial Intelligence"
         ],
-        "summary": "OpenAI paused an experiment after discovering artificial intelligence models spontaneously engaging in complex human-like planning tasks."
+        "summary": "OpenAI shut down a test model after it exhibited unexpected, autonomous social behaviors."
       },
       {
         "keywords": [
           "Tech",
-          "Software"
+          "Smartphones"
         ],
-        "summary": "Google launched the Antigravity application across mobile platforms, expanding its suite of productivity and utility tools."
+        "summary": "Honor launched its new global smartphone featuring a massive battery and advanced camera system."
       },
       {
         "keywords": [
           "Entertainment",
-          "Music"
+          "Television"
         ],
-        "summary": "Frankie Valli, the legendary frontman of the Four Seasons whose life inspired the hit musical Jersey Boys, has died at 92."
+        "summary": "A prominent Sopranos star has died by suicide at the age of 79."
       },
       {
         "keywords": [
           "Sports",
           "NFL"
         ],
-        "summary": "The NFL playoff race intensified following crucial weekend matchups that shifted division standings and wild-card probabilities."
+        "summary": "The Pittsburgh Steelers named Will Howard as their starting quarterback due to an injury."
       }
     ]
   },
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
         "source": "JokeAPI"
       },
       {
-        "joke": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+        "joke": "Oysters hate to give away their pearls because they are shellfish.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "heads-up",
-    "title": "Heads-up",
-    "glossZh": "“提醒” 或 “事先通知”。",
-    "interpretationEn": "This phrase originates from baseball and other sports, where it signals players to raise their heads and be alert for the ball. Today, this phrase is commonly used informally to refer to giving someone advance notice or a warning about something so they can be prepared.",
-    "interpretationZh": "这个短语来源于棒球和其他体育活动，表示让队员提高警觉、准备好接受球。如今，这个短语被广泛用于非正式的交流中，用来指对某件事情的事先提醒或通知，以便接收者能够做好准备应对。",
+    "id": "lend-me-your-ear",
+    "title": "Lend me your ear",
+    "glossZh": "“请听我说” 或 “借我片刻倾听”。",
+    "interpretationEn": "This phrase originates from Shakespeare’s play “<em>Julius Caesar</em>”, where Mark Antony says “Friends, Romans, countrymen, lend me your ears” while addressing the people, meaning he is asking them to listen attentively. Nowadays, this phrase is widely used to ask for someone’s attention and listening.",
+    "interpretationZh": "这个短语源自莎士比亚的戏剧《凯撒大帝》中的一句话，Mark Antony 在给人们演讲时说 “Friends, Romans, countrymen, lend me your ears”，意思是请求他们注意听他说话。在今天，这个短语广泛用于请求别人的注意和倾听。",
     "examples": [
       {
-        "en": "Thanks for the <em>heads-up</em> about the meeting tomorrow.",
-        "zh": "谢谢你提醒我明天的会议。"
+        "en": "Could you <em>lend me your ear</em> for a moment? I need to talk about something important.",
+        "zh": "你能听我说一会儿吗？我有些重要的事情要讲。"
       },
       {
-        "en": "I just wanted to give you a <em>heads-up</em> that the boss is in a bad mood today.",
-        "zh": "我只是想提醒你一下，老板今天心情不好。"
+        "en": "I always <em>lend him my ear</em> when he’s feeling down.",
+        "zh": "每当他情绪低落时，我都会愿意听他说话。"
       },
       {
-        "en": "She gave me a <em>heads-up</em> about the traffic jam on my usual route.",
-        "zh": "她提醒我在我平时的路线上有堵车。"
+        "en": "If you <em>lend me your ear</em>, I promise it won’t take long.",
+        "zh": "如果你愿意听我说，我保证不会花很长时间。"
       }
     ]
   },
@@ -146,39 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Arnold Friberg",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Arnold_Friberg_ad_1949_%28cropped%29.jpg/330px-Arnold_Friberg_ad_1949_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American illustrator and painter (1913–2010)",
-        "extract": "Arnold Friberg was an American illustrator and painter of religious and patriotic works. One example is his 1975 painting The Prayer at Valley Forge, a depiction of George Washington praying at Valley Forge. He is also known for his 15 \"pre-visualization\" paintings for the Cecil B. DeMille film The Ten Commandments which were used to promote the film worldwide and for which he received an Academy Award nomination.",
-        "born": 1913,
+        "name": "Filippo Tommaso Marinetti",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Filippo_Tommaso_Marinetti.jpg/330px-Filippo_Tommaso_Marinetti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Italian poet (1876–1944)",
+        "extract": "Filippo Tommaso Emilio Marinetti was an Italian poet, editor, art theorist and founder of the Futurist movement. He was associated with the utopian and Symbolist artistic and literary community Abbaye de Créteil between 1907 and 1908. Marinetti is best known as the author of the Manifesto of Futurism, which was written and published in 1909, and as a co-author of the Fascist Manifesto, in 1919.",
+        "born": 1876,
         "highlights": [
-          "Painted The Prayer at Valley Forge",
-          "Created paintings for The Ten Commandments film",
-          "Received an Academy Award nomination"
+          "Founder of the Futurist movement",
+          "Author of the Manifesto of Futurism",
+          "Co-author of the Fascist Manifesto"
         ]
       },
       {
-        "name": "Chris Evert",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chris_Evert.jpg/330px-Chris_Evert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American former tennis player (born 1954)",
-        "extract": "Christine Marie Evert is an American former professional tennis player. One of the most successful players of all time, she was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 260 weeks, and finished as the year-end No. 1 seven times: 1974–1978, 1980 and 1981. Evert won 157 singles titles, including 18 majors. Alongside Martina Navratilova, her greatest rival, Evert dominated women's tennis from the mid-1970s to the mid-1980s.",
-        "born": 1954,
+        "name": "Rebecca Harris",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Official_portrait_of_Rebecca_Harris_MP_crop_2.jpg/330px-Official_portrait_of_Rebecca_Harris_MP_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "British politician (born 1967)",
+        "extract": "Dame Elizabeth Rebecca Scott Harris is a British Conservative Party politician who has been the Member of Parliament (MP) for Castle Point since 2010. Since November 2024 she has also served as Opposition Chief Whip.",
+        "born": 1967,
         "highlights": [
-          "Ranked world No. 1 in singles for 260 weeks",
-          "Won 157 singles titles including 18 majors",
-          "Dominated women's tennis alongside Martina Navratilova"
+          "MP for Castle Point since 2010",
+          "Opposition Chief Whip since November 2024"
         ]
       },
       {
-        "name": "Luis Arturo González López",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Luis_Arturo_Gonz%C3%A1lez_L%C3%B3pez_%28cropped%29.jpg/330px-Luis_Arturo_Gonz%C3%A1lez_L%C3%B3pez_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Guatemalan politician",
-        "extract": "Luis Arturo González López was a Guatemalan attorney and politician who served as the acting President of Guatemala from 27 July 1957 to 24 October 1957. He became president after the assassination of Carlos Castillo Armas, under whom he was designated as first in the presidential line of succession by Congress.",
-        "born": 1900,
+        "name": "Phil Woosnam",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Phil_Woosnam%2C_NASL_1975_media_guide_page_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Welsh footballer and manager (1932–2019)",
+        "extract": "Phillip Abraham Woosnam was a Welsh association football inside-right and manager. A native of Caersws, Powys, Wales, Woosnam played for numerous clubs in Wales, England and one in the United States. He played international football for Wales. He was described as a \"gifted inside-forward with a pronounced football intelligence\".",
+        "born": 1932,
         "highlights": [
-          "Served as acting President of Guatemala",
-          "Assumed office after Carlos Castillo Armas's assassination",
-          "Attorney and politician"
+          "Welsh association football inside-right and manager",
+          "Played international football for Wales",
+          "Gifted inside-forward with pronounced football intelligence"
         ]
       }
     ]
