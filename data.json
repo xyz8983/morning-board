@@ -1,13 +1,66 @@
 {
-  "generatedAt": "2026-12-22T19:48:57.473Z",
+  "generatedAt": "2026-12-22T23:39:09.695Z",
   "weather": {
     "location": "New York City",
-    "tempC": 8.1,
+    "tempC": 3.9,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.1,
+    "highC": 8.4,
     "lowC": 0.3,
     "rainChance": 0
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "World",
+          "Middle East",
+          "Diplomacy"
+        ],
+        "summary": "Israel plans to shift its Iran strategy during meetings with the incoming US administration."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Semiconductors",
+          "Trade"
+        ],
+        "summary": "The European Union and the Netherlands are pushing back against new US semiconductor restrictions."
+      },
+      {
+        "keywords": [
+          "Technology",
+          "SpaceX",
+          "Aerospace"
+        ],
+        "summary": "SpaceX successfully caught its Starship spacecraft at the launch tower, advancing reusable rocket technology."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Immigration",
+          "Law"
+        ],
+        "summary": "A federal judge ordered the release of a woman detained by immigration officials on a Seattle airport jet bridge."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Film",
+          "Trailers"
+        ],
+        "summary": "Nintendo released the first trailer for its upcoming live-action adaptation of The Legend of Zelda."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NFL",
+          "Football"
+        ],
+        "summary": "Recent NFL power rankings show major shifts with the Panthers and Giants entering the top ten."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,15 +68,15 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7305.99,
-        "changePct": -0.5874140718122898
+        "price": 7318.07,
+        "changePct": -0.4230415448840431
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24707.541,
-        "changePct": -1.2381120683648914
+        "price": 24745.98,
+        "changePct": -1.0844622895300016
       },
       {
         "region": "Europe",
@@ -65,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
+        "joke": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "Oysters hate to give away their pearls because they are shellfish.",
+        "joke": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "give-someone-the-cold-shoulder",
-    "title": "Give someone the cold shoulder",
-    "glossZh": "“冷落某人” 或 “对某人爱理不理”。",
-    "interpretationEn": "This phrase originated in the Middle Ages when a guest who was not well-received might be given cold food or a cold shoulder of mutton, indicating that they were no longer welcome. This action symbolized rejection and distancing. “<em>Give someone the cold shoulder</em>” has become widely used to describe treating someone with indifference or intentionally ignoring them.",
-    "interpretationZh": "这个短语起源于中世纪，当时如果一位客人在主人的家中受到了冷落，他可能会被提供冷的食物或冷的肩肉（通常是羊肩肉），表示不再受欢迎。这个动作象征了拒绝与疏远。“Give someone the cold shoulder” 已经广泛用于形容冷淡对待或故意忽视某人。",
+    "id": "when-push-comes-to-shove",
+    "title": "When push comes to shove",
+    "glossZh": "“当情况紧急（关键时刻）” 或 “不得不面对现实的时候”。",
+    "interpretationEn": "This phrase originates from situations of struggle or competition, where pushing escalates to shoving, representing the moment when a situation has deteriorated to the point where decisive action must be taken. When push comes to shove, it signifies the critical moment where one must confront reality and respond accordingly.",
+    "interpretationZh": "这个短语的起源可以追溯到争斗或比赛中的情景，推推搡搡最终变成真正的打斗。当情形恶化到必须采取行动时，推搡（push）升级为逼迫（shove），因此它表示在必须采取行动或做出决定的关键时刻。",
     "examples": [
       {
-        "en": "After their argument, she gave him the <em>cold shoulder</em> all week.",
-        "zh": "争吵过后，她整整一周都对他冷眼相对。"
+        "en": "<em>When push comes to shove</em>, we can always count on Susan to take charge.",
+        "zh": "当情况紧急时，我们总是可以依靠苏珊来掌控局面。"
       },
       {
-        "en": "I can’t believe he would give me the <em>cold shoulder</em> after all we’ve been through.",
-        "zh": "我无法相信在我们经历了这么多之后，他会冷落我。"
+        "en": "We may disagree, but <em>when push comes to shove</em>, we’ll work together.",
+        "zh": "我们可能有分歧，但在关键时刻，我们会合作。"
       },
       {
-        "en": "If you’re unhappy, don’t just give me the <em>cold shoulder</em> — let’s talk about it.",
-        "zh": "如果你不开心，不要只是冷落我 —— 我们谈谈吧。"
+        "en": "<em>When push comes to shove</em>, they’ll prioritize their family over work.",
+        "zh": "在关键时刻，他们会优先考虑家庭而不是工作。"
       }
     ]
   },
@@ -99,14 +152,15 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Camille Guérin",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_%28cropped%29.jpg/330px-Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "French veterinarian, bacteriologist, immunologist (1872–1961)",
-        "extract": "Jean-Marie Camille Guérin was a French veterinarian, bacteriologist and immunologist who, together with Albert Calmette, developed the Bacillus Calmette–Guérin (BCG) vaccine for immunization against tuberculosis.",
-        "born": 1872,
+        "name": "Herman Potočnik",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Herman_Potocnik_Noordung.jpg/330px-Herman_Potocnik_Noordung.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Slovene electrical engineer, astronautics theorist and military officer (1892–1929)",
+        "extract": "Herman Potočnik was a Slovene rocket engineer, pioneer of astronautics and officer of the Austro-Hungarian Army. He is regarded as a pioneer and visionary of modern space flight and is remembered mainly for his work concerning the long-term human habitation of space.",
+        "born": 1892,
         "highlights": [
-          "French veterinarian and bacteriologist",
-          "Developed the BCG tuberculosis vaccine"
+          "Slovene rocket engineer and astronautics pioneer",
+          "Visionary of modern space flight",
+          "Known for work on long-term space habitation"
         ]
       },
       {
@@ -122,14 +176,15 @@
         ]
       },
       {
-        "name": "Pierre Brasseur",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Brasseur_Harcourt_1943.jpg/330px-Brasseur_Harcourt_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "French actor (1905–1972)",
-        "extract": "Pierre Brasseur, born Pierre-Albert Espinasse, was a French actor.",
-        "born": 1905,
+        "name": "Franz Abt",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Harvard_Theatre_Collection_-_Franz_Abt_TCS_1.35_-_cropped.jpg/330px-Harvard_Theatre_Collection_-_Franz_Abt_TCS_1.35_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German composer and conductor (1819–1885)",
+        "extract": "Franz Wilhelm Abt was a German composer and choral conductor. He composed roughly 3,000 individual works mostly in the area of vocal music. Several of his songs were at one time universally sung, and have obtained a more or less permanent place in the popular repertory. Abt was a renowned choral conductor, and he spent much of the last three decades of his life working as a guest conductor with choirs throughout Europe and in the United States.",
+        "born": 1819,
         "highlights": [
-          "French actor",
-          "Born Pierre-Albert Espinasse"
+          "German composer and choral conductor",
+          "Composed roughly 3,000 individual works",
+          "Renowned international guest conductor"
         ]
       }
     ]
