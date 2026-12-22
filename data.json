@@ -1,60 +1,13 @@
 {
-  "generatedAt": "2026-12-22T01:11:15.764Z",
+  "generatedAt": "2026-12-22T19:48:57.473Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6.6,
+    "tempC": 8.1,
     "condition": "Overcast",
     "code": 3,
-    "highC": 12.3,
-    "lowC": 2.7,
-    "rainChance": 6
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Crime"
-        ],
-        "summary": "A British man received a life sentence for drugging and raping his wife while advertising her online."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Artificial Intelligence"
-        ],
-        "summary": "The House passed a bill to tighten AI export controls following recent congressional hearings on advanced technology."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Artificial Intelligence"
-        ],
-        "summary": "OpenAI shut down a test model after it exhibited unexpected, autonomous social behaviors."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Smartphones"
-        ],
-        "summary": "Honor launched its new global smartphone featuring a massive battery and advanced camera system."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Television"
-        ],
-        "summary": "A prominent Sopranos star has died by suicide at the age of 79."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "NFL"
-        ],
-        "summary": "The Pittsburgh Steelers named Will Howard as their starting quarterback due to an injury."
-      }
-    ]
+    "highC": 8.1,
+    "lowC": 0.3,
+    "rainChance": 0
   },
   "market": {
     "indices": [
@@ -62,57 +15,57 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7349.16,
-        "changePct": 0.6550861281437755
+        "price": 7305.99,
+        "changePct": -0.5874140718122898
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 25017.283,
-        "changePct": 0.5187321853184892
+        "price": 24707.541,
+        "changePct": -1.2381120683648914
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6160.26,
-        "changePct": 0.648140130281559
+        "price": 6173.03,
+        "changePct": 0.20729644527989932
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10753.45,
-        "changePct": 0.6421247299912828
+        "price": 10802.32,
+        "changePct": 1.0998802036537927
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3624.261,
-        "changePct": 0.12489847337102072
+        "price": 3603.057,
+        "changePct": -0.460889456148784
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3987.456,
-        "changePct": -0.08118884525405548
+        "price": 3956.5488,
+        "changePct": -0.7751182125807824
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22214.8,
-        "changePct": 0.9458963294714681
+        "price": 22230.68,
+        "changePct": 1.0182399825506974
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
         "source": "JokeAPI"
       },
       {
@@ -122,23 +75,23 @@
     ]
   },
   "idiom": {
-    "id": "lend-me-your-ear",
-    "title": "Lend me your ear",
-    "glossZh": "“请听我说” 或 “借我片刻倾听”。",
-    "interpretationEn": "This phrase originates from Shakespeare’s play “<em>Julius Caesar</em>”, where Mark Antony says “Friends, Romans, countrymen, lend me your ears” while addressing the people, meaning he is asking them to listen attentively. Nowadays, this phrase is widely used to ask for someone’s attention and listening.",
-    "interpretationZh": "这个短语源自莎士比亚的戏剧《凯撒大帝》中的一句话，Mark Antony 在给人们演讲时说 “Friends, Romans, countrymen, lend me your ears”，意思是请求他们注意听他说话。在今天，这个短语广泛用于请求别人的注意和倾听。",
+    "id": "give-someone-the-cold-shoulder",
+    "title": "Give someone the cold shoulder",
+    "glossZh": "“冷落某人” 或 “对某人爱理不理”。",
+    "interpretationEn": "This phrase originated in the Middle Ages when a guest who was not well-received might be given cold food or a cold shoulder of mutton, indicating that they were no longer welcome. This action symbolized rejection and distancing. “<em>Give someone the cold shoulder</em>” has become widely used to describe treating someone with indifference or intentionally ignoring them.",
+    "interpretationZh": "这个短语起源于中世纪，当时如果一位客人在主人的家中受到了冷落，他可能会被提供冷的食物或冷的肩肉（通常是羊肩肉），表示不再受欢迎。这个动作象征了拒绝与疏远。“Give someone the cold shoulder” 已经广泛用于形容冷淡对待或故意忽视某人。",
     "examples": [
       {
-        "en": "Could you <em>lend me your ear</em> for a moment? I need to talk about something important.",
-        "zh": "你能听我说一会儿吗？我有些重要的事情要讲。"
+        "en": "After their argument, she gave him the <em>cold shoulder</em> all week.",
+        "zh": "争吵过后，她整整一周都对他冷眼相对。"
       },
       {
-        "en": "I always <em>lend him my ear</em> when he’s feeling down.",
-        "zh": "每当他情绪低落时，我都会愿意听他说话。"
+        "en": "I can’t believe he would give me the <em>cold shoulder</em> after all we’ve been through.",
+        "zh": "我无法相信在我们经历了这么多之后，他会冷落我。"
       },
       {
-        "en": "If you <em>lend me your ear</em>, I promise it won’t take long.",
-        "zh": "如果你愿意听我说，我保证不会花很长时间。"
+        "en": "If you’re unhappy, don’t just give me the <em>cold shoulder</em> — let’s talk about it.",
+        "zh": "如果你不开心，不要只是冷落我 —— 我们谈谈吧。"
       }
     ]
   },
@@ -146,38 +99,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Filippo Tommaso Marinetti",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Filippo_Tommaso_Marinetti.jpg/330px-Filippo_Tommaso_Marinetti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Italian poet (1876–1944)",
-        "extract": "Filippo Tommaso Emilio Marinetti was an Italian poet, editor, art theorist and founder of the Futurist movement. He was associated with the utopian and Symbolist artistic and literary community Abbaye de Créteil between 1907 and 1908. Marinetti is best known as the author of the Manifesto of Futurism, which was written and published in 1909, and as a co-author of the Fascist Manifesto, in 1919.",
-        "born": 1876,
+        "name": "Camille Guérin",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_%28cropped%29.jpg/330px-Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "French veterinarian, bacteriologist, immunologist (1872–1961)",
+        "extract": "Jean-Marie Camille Guérin was a French veterinarian, bacteriologist and immunologist who, together with Albert Calmette, developed the Bacillus Calmette–Guérin (BCG) vaccine for immunization against tuberculosis.",
+        "born": 1872,
         "highlights": [
-          "Founder of the Futurist movement",
-          "Author of the Manifesto of Futurism",
-          "Co-author of the Fascist Manifesto"
+          "French veterinarian and bacteriologist",
+          "Developed the BCG tuberculosis vaccine"
         ]
       },
       {
-        "name": "Rebecca Harris",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Official_portrait_of_Rebecca_Harris_MP_crop_2.jpg/330px-Official_portrait_of_Rebecca_Harris_MP_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British politician (born 1967)",
-        "extract": "Dame Elizabeth Rebecca Scott Harris is a British Conservative Party politician who has been the Member of Parliament (MP) for Castle Point since 2010. Since November 2024 she has also served as Opposition Chief Whip.",
-        "born": 1967,
+        "name": "Sergi Darder",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/BHA_5_v_Espanyol_1_pre_season_30_07_2022_38_%28cropped%29.jpg/330px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_38_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Spanish footballer (born 1993)",
+        "extract": "Sergi Darder Moll is a Spanish professional footballer who plays as a central midfielder for Segunda División club Mallorca.",
+        "born": 1993,
         "highlights": [
-          "MP for Castle Point since 2010",
-          "Opposition Chief Whip since November 2024"
+          "Spanish professional footballer",
+          "Plays as a central midfielder",
+          "Plays for club Mallorca"
         ]
       },
       {
-        "name": "Phil Woosnam",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Phil_Woosnam%2C_NASL_1975_media_guide_page_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Welsh footballer and manager (1932–2019)",
-        "extract": "Phillip Abraham Woosnam was a Welsh association football inside-right and manager. A native of Caersws, Powys, Wales, Woosnam played for numerous clubs in Wales, England and one in the United States. He played international football for Wales. He was described as a \"gifted inside-forward with a pronounced football intelligence\".",
-        "born": 1932,
+        "name": "Pierre Brasseur",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Brasseur_Harcourt_1943.jpg/330px-Brasseur_Harcourt_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "French actor (1905–1972)",
+        "extract": "Pierre Brasseur, born Pierre-Albert Espinasse, was a French actor.",
+        "born": 1905,
         "highlights": [
-          "Welsh association football inside-right and manager",
-          "Played international football for Wales",
-          "Gifted inside-forward with pronounced football intelligence"
+          "French actor",
+          "Born Pierre-Albert Espinasse"
         ]
       }
     ]
