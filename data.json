@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T23:39:09.695Z",
+  "generatedAt": "2026-12-23T19:27:36.910Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.9,
+    "tempC": 15.7,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.4,
-    "lowC": 0.3,
-    "rainChance": 0
+    "highC": 16.7,
+    "lowC": 1.7,
+    "rainChance": 15
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Middle East",
-          "Diplomacy"
+          "Ukraine",
+          "Russia"
         ],
-        "summary": "Israel plans to shift its Iran strategy during meetings with the incoming US administration."
+        "summary": "A massive Russian barrage killed seventeen people in Ukraine just before a planned Christmas ceasefire."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Weather",
+          "Travel"
+        ],
+        "summary": "A severe Christmas storm brought deadly tornadoes and blizzards, severely disrupting holiday travel across the nation."
       },
       {
         "keywords": [
           "Business",
-          "Semiconductors",
-          "Trade"
+          "Economy",
+          "Inflation"
         ],
-        "summary": "The European Union and the Netherlands are pushing back against new US semiconductor restrictions."
+        "summary": "The Nasdaq slipped following a hot inflation reading and political uncertainty surrounding major chip legislation."
       },
       {
         "keywords": [
-          "Technology",
-          "SpaceX",
-          "Aerospace"
+          "Tech",
+          "Apple",
+          "Cybersecurity"
         ],
-        "summary": "SpaceX successfully caught its Starship spacecraft at the launch tower, advancing reusable rocket technology."
+        "summary": "Apple warned users about an actively exploited security flaw used in an extremely sophisticated targeted attack."
       },
       {
         "keywords": [
-          "Politics",
-          "Immigration",
-          "Law"
+          "US/Politics",
+          "Legal",
+          "Oakland"
         ],
-        "summary": "A federal judge ordered the release of a woman detained by immigration officials on a Seattle airport jet bridge."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Film",
-          "Trailers"
-        ],
-        "summary": "Nintendo released the first trailer for its upcoming live-action adaptation of The Legend of Zelda."
+        "summary": "A jury found former Oakland Mayor Sheng Thao guilty on all corruption charges."
       },
       {
         "keywords": [
           "Sports",
-          "NFL",
-          "Football"
+          "UFC",
+          "Health"
         ],
-        "summary": "Recent NFL power rankings show major shifts with the Panthers and Giants entering the top ten."
+        "summary": "Retired UFC star Dustin Poirier revealed he is dealing with irreversible brain damage from his fighting career."
       }
     ]
   },
@@ -68,50 +68,50 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7318.07,
-        "changePct": -0.4230415448840431
+        "price": 7357.22,
+        "changePct": 0.5349771182839266
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24745.98,
-        "changePct": -1.0844622895300016
+        "price": 24935.766,
+        "changePct": 0.7669366903230345
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6173.03,
-        "changePct": 0.20729644527989932
+        "price": 6241.5,
+        "changePct": 1.10917977071228
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10802.32,
-        "changePct": 1.0998802036537927
+        "price": 10907.42,
+        "changePct": 0.9729391464055903
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3603.057,
-        "changePct": -0.460889456148784
+        "price": 3578.627,
+        "changePct": -1.1357998088260437
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3956.5488,
-        "changePct": -0.7751182125807824
+        "price": 3929.449,
+        "changePct": -0.6849353153435125
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22230.68,
-        "changePct": 1.0182399825506974
+        "price": 22593.49,
+        "changePct": 2.6668817536557357
       }
     ]
   },
@@ -122,29 +122,29 @@
         "source": "JokeAPI"
       },
       {
-        "joke": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+        "joke": "Yo mama is so old, she knew Burger King while he was still a prince.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "when-push-comes-to-shove",
-    "title": "When push comes to shove",
-    "glossZh": "“当情况紧急（关键时刻）” 或 “不得不面对现实的时候”。",
-    "interpretationEn": "This phrase originates from situations of struggle or competition, where pushing escalates to shoving, representing the moment when a situation has deteriorated to the point where decisive action must be taken. When push comes to shove, it signifies the critical moment where one must confront reality and respond accordingly.",
-    "interpretationZh": "这个短语的起源可以追溯到争斗或比赛中的情景，推推搡搡最终变成真正的打斗。当情形恶化到必须采取行动时，推搡（push）升级为逼迫（shove），因此它表示在必须采取行动或做出决定的关键时刻。",
+    "id": "guinea-pig",
+    "title": "Guinea pig",
+    "glossZh": "“小白鼠” 或 “试验对象”。",
+    "interpretationEn": "This idiom originates from the historical use of guinea pigs in scientific research and experiments. Over time, the phrase has evolved to refer to any person or thing that is used as a subject for experimentation or testing.",
+    "interpretationZh": "“<em>Guinea pig</em>” 原指豚鼠，这种小动物常用于科学研究和实验，因此在英语中，这个短语逐渐延伸为指代某人或某物被用作试验或测试的对象。 这个短语源自于豚鼠作为实验动物的历史。在科学实验中，豚鼠常被用来进行各种医学和心理研究，因此 “<em>Guinea pig</em>” 自然衍生出了 “试验对象” 的意思，通常用来形容某人为某些新事物或新方法进行尝试或测试。",
     "examples": [
       {
-        "en": "<em>When push comes to shove</em>, we can always count on Susan to take charge.",
-        "zh": "当情况紧急时，我们总是可以依靠苏珊来掌控局面。"
+        "en": "They used me as a <em>guinea pig</em> for their new training program.",
+        "zh": "他们把我当作他们新培训计划的小白鼠。"
       },
       {
-        "en": "We may disagree, but <em>when push comes to shove</em>, we’ll work together.",
-        "zh": "我们可能有分歧，但在关键时刻，我们会合作。"
+        "en": "I don’t want to be the <em>guinea pig</em> for this new medication.",
+        "zh": "我不想成为这种新药物的试验对象。"
       },
       {
-        "en": "<em>When push comes to shove</em>, they’ll prioritize their family over work.",
-        "zh": "在关键时刻，他们会优先考虑家庭而不是工作。"
+        "en": "She volunteered to be the <em>guinea pig</em> for the experiment.",
+        "zh": "她自愿成为这个实验的小白鼠。"
       }
     ]
   },
@@ -152,39 +152,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Herman Potočnik",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Herman_Potocnik_Noordung.jpg/330px-Herman_Potocnik_Noordung.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Slovene electrical engineer, astronautics theorist and military officer (1892–1929)",
-        "extract": "Herman Potočnik was a Slovene rocket engineer, pioneer of astronautics and officer of the Austro-Hungarian Army. He is regarded as a pioneer and visionary of modern space flight and is remembered mainly for his work concerning the long-term human habitation of space.",
-        "born": 1892,
+        "name": "Bertrand Gachot",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bertrand_Gachot_-_1991_US_GP.jpg/330px-Bertrand_Gachot_-_1991_US_GP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Racing driver (born 1962)",
+        "extract": "Bertrand Jean Louis Gachot is a former racing driver and businessman who competed in Formula One from 1989 to 1995. In endurance racing, Gachot won the 24 Hours of Le Mans in 1991 with Mazda.",
+        "born": 1962,
         "highlights": [
-          "Slovene rocket engineer and astronautics pioneer",
-          "Visionary of modern space flight",
-          "Known for work on long-term space habitation"
+          "Competed in Formula One from 1989 to 1995",
+          "Won the 1991 24 Hours of Le Mans"
         ]
       },
       {
-        "name": "Sergi Darder",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/BHA_5_v_Espanyol_1_pre_season_30_07_2022_38_%28cropped%29.jpg/330px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_38_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Spanish footballer (born 1993)",
-        "extract": "Sergi Darder Moll is a Spanish professional footballer who plays as a central midfielder for Segunda División club Mallorca.",
-        "born": 1993,
+        "name": "Gharib Niwaz (Manipur)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Manipur.svg/330px-Flag_of_Manipur.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "King of Manipur from 1709 to 1748",
+        "extract": "Gharib Niwaz, also known as Pamheiba, was the ruler of the Manipur Kingdom, ruling from c. 1709 until his death in 1748. He introduced Hinduism as the state religion of his kingdom (1717), and changed the name of the kingdom from \"Kangleipak\" to the Sanskrit Manipur (1724). He changed his royal name from his birth name Pamheipa or Pamheiba to the Persianate \"Gharib Niwaz\". During most of his reign, he was engaged in warfare against the weakened Burmese Toungoo Dynasty.",
+        "born": 1690,
         "highlights": [
-          "Spanish professional footballer",
-          "Plays as a central midfielder",
-          "Plays for club Mallorca"
+          "Ruler of the Manipur Kingdom from 1709 to 1748",
+          "Introduced Hinduism as the state religion in 1717",
+          "Changed the kingdom's name to Manipur in 1724"
         ]
       },
       {
-        "name": "Franz Abt",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Harvard_Theatre_Collection_-_Franz_Abt_TCS_1.35_-_cropped.jpg/330px-Harvard_Theatre_Collection_-_Franz_Abt_TCS_1.35_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German composer and conductor (1819–1885)",
-        "extract": "Franz Wilhelm Abt was a German composer and choral conductor. He composed roughly 3,000 individual works mostly in the area of vocal music. Several of his songs were at one time universally sung, and have obtained a more or less permanent place in the popular repertory. Abt was a renowned choral conductor, and he spent much of the last three decades of his life working as a guest conductor with choirs throughout Europe and in the United States.",
-        "born": 1819,
+        "name": "Carl Gustaf Wrangel",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Portr%C3%A4tt_av_greve_Carl_Gustaf_Wrangel_%281613-1676%29%2C_riksmarsk_och_generalf%C3%A4ltherre_-_Skoklosters_slott_-_97392.tif/lossy-page1-330px-Portr%C3%A4tt_av_greve_Carl_Gustaf_Wrangel_%281613-1676%29%2C_riksmarsk_och_generalf%C3%A4ltherre_-_Skoklosters_slott_-_97392.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Field Marshal of Sweden (1613–1676)",
+        "extract": "Fältmarskalk Carl Gustaf Wrangel was a Swedish statesman and military commander who commanded the Swedish forces in the Thirty Years' War, as well as the Torstenson, Bremen, Second Northern and Scanian Wars.",
+        "born": 1613,
         "highlights": [
-          "German composer and choral conductor",
-          "Composed roughly 3,000 individual works",
-          "Renowned international guest conductor"
+          "Swedish statesman and military commander",
+          "Commanded forces in the Thirty Years' War"
         ]
       }
     ]
