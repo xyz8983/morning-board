@@ -1,58 +1,55 @@
 {
-  "generatedAt": "2026-12-24T19:24:16.346Z",
-  "weather": {
-    "location": "New York City",
-    "tempC": 16.3,
-    "condition": "Heavy rain",
-    "code": 65,
-    "highC": 16.6,
-    "lowC": 13.6,
-    "rainChance": 100
-  },
+  "generatedAt": "2026-12-24T23:20:33.067Z",
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
       {
         "keywords": [
-          "World",
-          "Ukraine Russia War"
+          "Business",
+          "AI chips",
+          "China"
         ],
-        "summary": "Ukraine and Russia traded blame over violations as a temporary Christmas truce began along the front lines."
+        "summary": "Incoming export restrictions on advanced AI chips target China, prompting warnings of potential countermeasures from Beijing."
       },
       {
         "keywords": [
-          "Business",
-          "Export Controls"
+          "World",
+          "Ukraine",
+          "Christmas truce"
         ],
-        "summary": "President Trump will sign a sweeping export controls bill despite his previous reservations about the legislation."
+        "summary": "Ukraine and Russia traded blame over violations as a temporary Christmas truce officially began."
       },
       {
         "keywords": [
           "Technology",
-          "Artificial Intelligence"
+          "OpenAI",
+          "Federal oversight"
         ],
-        "summary": "OpenAI CEO Sam Altman warned that artificial intelligence has reached a critical turning point and urged stronger federal oversight."
+        "summary": "OpenAI chief Sam Altman warned that artificial intelligence has reached a critical turning point and urged stronger federal oversight."
       },
       {
         "keywords": [
-          "US Politics",
-          "Travel Disruptions"
+          "US/Politics",
+          "Cuba",
+          "Military action"
         ],
-        "summary": "Christmas Eve travelers faced widespread flight delays and flooded roads due to severe winter weather."
+        "summary": "Political leaders stated they will decide in the coming weeks whether to pursue potential military action against Cuba."
       },
       {
         "keywords": [
           "Entertainment",
-          "Clint Eastwood"
+          "Clint Eastwood",
+          "Legacy"
         ],
-        "summary": "Hollywood legend Clint Eastwood passed away, leaving behind an extensive cinematic legacy and vast fortune."
+        "summary": "Hollywood legend Clint Eastwood left behind a vast fortune and an enduring cinematic legacy following his passing."
       },
       {
         "keywords": [
           "Sports",
-          "NBA Christmas"
+          "NBA",
+          "Christmas games"
         ],
-        "summary": "LeBron James headlines the five most anticipated players to watch during the annual NBA Christmas Day games."
+        "summary": "The upcoming 2026 NBA Christmas Day schedule features major matchups, including high-profile rivalries and finals rematches."
       }
     ]
   },
@@ -112,33 +109,33 @@
   "joke": {
     "items": [
       {
-        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
         "source": "JokeAPI"
       },
       {
-        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
+        "joke": "I'm reading a book about anti-gravity. It's impossible to put down!",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "brainstorm",
-    "title": "Brainstorm",
-    "glossZh": "“头脑风暴” 或 “集思广益”。",
-    "interpretationEn": "This idiom first appeared in the 1930s and was coined by Alex Osborn, an advertising executive. Osborn developed a meeting technique that encouraged groups to generate a large number of ideas in a short amount of time, without being criticized or evaluated. He called this method “brainstorming,” denoting the process of generating new ideas through collective thinking and discussion.",
-    "interpretationZh": "这个成语最早出现在 1930 年代，由广告界的 Alex Osborn 创造。Osborn 开发了一种会议方法，鼓励团队在短时间内提出大量创意，而不受批评或评估的影响。他称这种方法为 “头脑风暴”，表示通过集体思考和讨论来产生新想法。",
+    "id": "you-cant-take-it-with-you",
+    "title": "You can’t take it with you",
+    "glossZh": "“身外之物，生不带来，死不带去。” 或 “钱财乃身外之物，带不走。”",
+    "interpretationEn": "This phrase originates from the Bible, specifically from the Book of Job, which states “Naked I came from my mother’s womb, and naked I will depart.” This idiom is used to remind people that material possessions are temporary and cannot be taken with them after death, encouraging them to focus on more meaningful aspects of life.",
+    "interpretationZh": "这个短语出自圣经 《约伯记》 的一句名言 “大限来时，尽皆空无” (Naked I came forth from my mother’s womb, and naked shall I return)，意指在世拥有的一切，无论是财富还是物质财产，最终都不能带到墓地。这句话常用来提醒人们珍惜眼前，拒绝一味追求物质财富。",
     "examples": [
       {
-        "en": "Let’s <em>brainstorm</em> ideas for the new marketing campaign.",
-        "zh": "我们来为新的营销活动集思广益吧。"
+        "en": "He amassed a great fortune, but in the end, <em>you can’t take it with you</em>.",
+        "zh": "他积累了很多财富，但最终，这些钱财都是身外之物，带不走。"
       },
       {
-        "en": "During the meeting, they <em>brainstormed</em> possible solutions to the problem.",
-        "zh": "在会议期间，他们集思广益地提出了可能的解决方案。"
+        "en": "<em>You can’t take it with you</em>, so it’s better to spend your money enjoying life.",
+        "zh": "钱财都是身外之物，所以还不如花钱享受生活。"
       },
       {
-        "en": "We need to <em>brainstorm</em> ways to increase sales next quarter.",
-        "zh": "我们需要集思广益，找出下季度增加销售的方法。"
+        "en": "<em>You can’t take it with you</em>, so focus on love and relationships instead.",
+        "zh": "钱财带不走，还是多关注亲情和感情吧。"
       }
     ]
   },
@@ -146,25 +143,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Louis Tomlinson",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Louis_Tomlinson_2019_MTV.png/330px-Louis_Tomlinson_2019_MTV.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "English singer-songwriter (born 1991)",
-        "extract": "Louis William Tomlinson is an English singer-songwriter. Born and raised in Doncaster, England, Tomlinson auditioned for British singing competition The X Factor as a solo artist in 2010, where he and four rejected solo contestants were placed into a group which became the British-Irish band One Direction, one of the best-selling boy bands of all time.",
-        "born": 1991
+        "name": "Emre Özkan",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Emre_%C3%96zkan.JPG/330px-Emre_%C3%96zkan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Turkish footballer",
+        "extract": "Emre Özkan is a Turkish football defender who plays for TFF Third League club Ergene Velimeşe.",
+        "born": 1988,
+        "highlights": [
+          "Turkish football defender",
+          "Plays for Ergene Velimeşe"
+        ]
       },
       {
-        "name": "Ricky Martin",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ricky_Martin-4262.jpg/330px-Ricky_Martin-4262.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Puerto Rican singer (born 1971)",
-        "extract": "Enrique \"Ricky\" Martín Morales is a Puerto Rican singer and songwriter. He is known for his musical versatility, with his discography incorporating a wide variety of many elements, such as Latin pop, dance, reggaeton, salsa, and other genres. Dubbed the \"King of Latin Pop\", the \"King of Latin Music\", and the \"Latin Pop God\", he is regarded as one of the most influential artists in the world. Born in San Juan, Martin began appearing in television commercials at age nine and began his musical career at twelve, as a member of Puerto Rican boy band Menudo. He began his solo career in 1991 while in Sony Music Mexico, gaining recognition in Latin America with the release of his first two studio albums, Ricky Martin (1991) and Me Amaras (1993), both of which were focused on ballads.",
-        "born": 1971
+        "name": "Karl Eduard Zachariae von Lingenthal",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Zachariae_von_Lingenthal%2C_Karl_Eduard_%E2%80%93_Ius_graeco-romanum%2C_1856_%E2%80%93_BEIC_14269071.jpg/330px-Zachariae_von_Lingenthal%2C_Karl_Eduard_%E2%80%93_Ius_graeco-romanum%2C_1856_%E2%80%93_BEIC_14269071.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German jurist (1812–1894)",
+        "extract": "Karl Eduard Zachariae von Lingenthal was a German jurist and the son of Karl Salomo Zachariae von Lingenthal.",
+        "born": 1812,
+        "highlights": [
+          "German jurist",
+          "Son of Karl Salomo Zachariae von Lingenthal"
+        ]
       },
       {
-        "name": "Stephenie Meyer",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Stephenie_Meyer_by_Gage_Skidmore.jpg/330px-Stephenie_Meyer_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American novelist (born 1973)",
-        "extract": "Stephenie Meyer is an American novelist and film producer. She wrote the vampire romance series Twilight, which has sold over 160 million copies, with translations in 37 different languages. She was the bestselling author of 2008 and 2009 in the United States, having sold over 29 million books in 2008 and 26.5 million in 2009.",
-        "born": 1973
+        "name": "Brigetta Barrett",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brigetta_Barrett_by_Augustas_Didzgalvis.jpg/330px-Brigetta_Barrett_by_Augustas_Didzgalvis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American high jumper",
+        "extract": "Brigetta LaShea Barrett, also known as Beloved Promise, is a former high jumper from the United States. Her biggest success is winning the silver medal at the 2012 Olympic Games in London and the gold medal at the 2013 World Championships in Moscow. She retired in 2016 at the age of 25 before coming back in 2017.",
+        "born": 1990,
+        "highlights": [
+          "Won silver at 2012 Olympic Games",
+          "Won gold at 2013 World Championships",
+          "Former American high jumper"
+        ]
       }
     ]
   }
