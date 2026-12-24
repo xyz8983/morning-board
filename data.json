@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T23:38:14.135Z",
+  "generatedAt": "2026-12-24T19:24:16.346Z",
   "weather": {
     "location": "New York City",
-    "tempC": 14,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 16.7,
-    "lowC": 1.7,
-    "rainChance": 21
+    "tempC": 16.3,
+    "condition": "Heavy rain",
+    "code": 65,
+    "highC": 16.6,
+    "lowC": 13.6,
+    "rainChance": 100
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,44 +15,44 @@
       {
         "keywords": [
           "World",
-          "Ukraine"
+          "Ukraine Russia War"
         ],
-        "summary": "Russian missile strikes kill at least 20 people in Ukraine just hours before a proposed Christmas ceasefire."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Immigration"
-        ],
-        "summary": "A federal judge temporarily blocks the Trump administration's effort to deport Somali refugees."
+        "summary": "Ukraine and Russia traded blame over violations as a temporary Christmas truce began along the front lines."
       },
       {
         "keywords": [
           "Business",
-          "Inflation"
+          "Export Controls"
         ],
-        "summary": "Gasoline prices tempered monthly US PCE inflation, though broader price pressures remain elevated."
+        "summary": "President Trump will sign a sweeping export controls bill despite his previous reservations about the legislation."
       },
       {
         "keywords": [
-          "Tech",
-          "Smartphones"
+          "Technology",
+          "Artificial Intelligence"
         ],
-        "summary": "New leaks reveal upcoming design and hardware changes for the upcoming iPhone Duo 2 and iPhone 20 Pro."
+        "summary": "OpenAI CEO Sam Altman warned that artificial intelligence has reached a critical turning point and urged stronger federal oversight."
+      },
+      {
+        "keywords": [
+          "US Politics",
+          "Travel Disruptions"
+        ],
+        "summary": "Christmas Eve travelers faced widespread flight delays and flooded roads due to severe winter weather."
       },
       {
         "keywords": [
           "Entertainment",
-          "Filmmaking"
+          "Clint Eastwood"
         ],
-        "summary": "The directors of 'Avengers: Doomsday' defend their project by reminding audiences that the franchise is ultimately for kids."
+        "summary": "Hollywood legend Clint Eastwood passed away, leaving behind an extensive cinematic legacy and vast fortune."
       },
       {
         "keywords": [
           "Sports",
-          "Soccer"
+          "NBA Christmas"
         ],
-        "summary": "Portland Thorns MVP Sophia Wilson is leaving the team, raising questions about her next career move."
+        "summary": "LeBron James headlines the five most anticipated players to watch during the annual NBA Christmas Day games."
       }
     ]
   },
@@ -62,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7378.44,
-        "changePct": 0.8249442817573471
+        "price": 7430.93,
+        "changePct": 0.7113969890654487
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 25028.963,
-        "changePct": 1.143551397034994
+        "price": 25187.15,
+        "changePct": 0.6320157970587983
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6241.5,
-        "changePct": 1.10917977071228
+        "price": 6257.19,
+        "changePct": 1.36334992702125
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10907.42,
-        "changePct": 0.9729391464055903
+        "price": 10938,
+        "changePct": 0.2803596084133546
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3578.627,
-        "changePct": -1.1357998088260437
+        "price": 3583.724,
+        "changePct": -1.1184628034412558
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3929.449,
-        "changePct": -0.6849353153435125
+        "price": 3929.497,
+        "changePct": 0.0012215453107999226
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22593.49,
-        "changePct": 2.6668817536557357
+        "price": 22697.41,
+        "changePct": 2.1724706051821334
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "I'm reading a book about anti-gravity. It's impossible to put down!",
+        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
         "source": "JokeAPI"
       },
       {
-        "joke": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+        "joke": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "run-circles-around-someone",
-    "title": "Run circles around someone",
-    "glossZh": "轻松超过某人；在某方面表现得比某人好很多。",
-    "interpretationEn": "This phrase originates from running competitions. Running circles or laps around someone implies that one person is running at a significantly faster pace and with more energy around others, symbolizing their outstanding performance in a particular activity. Literally, it’s like someone in a race who can run multiple laps more than another person. Consequently, this idiom describes a situation where someone is vastly outperformed.",
-    "interpretationZh": "这个短语起源于跑步比赛。跑圈或绕圈跑意味着一个人以更快的速度和更多的精力绕着别人跑，暗示他在某种活动中明显地超越了对方。从字面上看，就像在一场比赛中，一个人能够比另一个人多跑几圈一样。同样地，这个短语用来形容在某方面强得多、明显胜过某人的情况。",
+    "id": "brainstorm",
+    "title": "Brainstorm",
+    "glossZh": "“头脑风暴” 或 “集思广益”。",
+    "interpretationEn": "This idiom first appeared in the 1930s and was coined by Alex Osborn, an advertising executive. Osborn developed a meeting technique that encouraged groups to generate a large number of ideas in a short amount of time, without being criticized or evaluated. He called this method “brainstorming,” denoting the process of generating new ideas through collective thinking and discussion.",
+    "interpretationZh": "这个成语最早出现在 1930 年代，由广告界的 Alex Osborn 创造。Osborn 开发了一种会议方法，鼓励团队在短时间内提出大量创意，而不受批评或评估的影响。他称这种方法为 “头脑风暴”，表示通过集体思考和讨论来产生新想法。",
     "examples": [
       {
-        "en": "In chess, she can <em>run circles around</em> most of her friends.",
-        "zh": "在国际象棋方面，她比大多数朋友都强得多。"
+        "en": "Let’s <em>brainstorm</em> ideas for the new marketing campaign.",
+        "zh": "我们来为新的营销活动集思广益吧。"
       },
       {
-        "en": "The new software lets our team <em>run circles around</em> the competition.",
-        "zh": "新的软件让我们的团队能轻松超越竞争对手。"
+        "en": "During the meeting, they <em>brainstormed</em> possible solutions to the problem.",
+        "zh": "在会议期间，他们集思广益地提出了可能的解决方案。"
       },
       {
-        "en": "When it comes to negotiations, he can <em>run circles around</em> others.",
-        "zh": "谈判方面，他可以轻松胜过其它人。"
+        "en": "We need to <em>brainstorm</em> ways to increase sales next quarter.",
+        "zh": "我们需要集思广益，找出下季度增加销售的方法。"
       }
     ]
   },
@@ -146,38 +146,25 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Jari Mäenpää",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wintersun_Rockharz_2019_14_%28cropped%29.jpg/330px-Wintersun_Rockharz_2019_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Finnish heavy metal musician",
-        "extract": "Jari Mäenpää is a Finnish singer, guitarist, multi-instrumentalist and songwriter. He is the founder of the melodic death metal band Wintersun for which he sings and records the majority of instruments except the drums. Before forming Wintersun, Mäenpää was also known for his role in the folk metal band Ensiferum, which he joined in 1996 after leaving his prior band named Immemorial. Wintersun was initially planned as a parallel project alongside Ensiferum, but in January 2004 he was forced to leave Ensiferum due to clashes between their touring schedule and the studio recording time he had booked for Wintersun.",
-        "born": 1977,
-        "highlights": [
-          "Founder of melodic death metal band Wintersun",
-          "Played in folk metal band Ensiferum",
-          "Finnish singer, guitarist, and songwriter"
-        ]
+        "name": "Louis Tomlinson",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Louis_Tomlinson_2019_MTV.png/330px-Louis_Tomlinson_2019_MTV.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English singer-songwriter (born 1991)",
+        "extract": "Louis William Tomlinson is an English singer-songwriter. Born and raised in Doncaster, England, Tomlinson auditioned for British singing competition The X Factor as a solo artist in 2010, where he and four rejected solo contestants were placed into a group which became the British-Irish band One Direction, one of the best-selling boy bands of all time.",
+        "born": 1991
       },
       {
-        "name": "Rick Wohlhuter",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rick_Wohlhuter_1976_Olympics.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American middle-distance runner",
-        "extract": "Rick Wohlhuter is a retired American middle-distance runner.",
-        "born": 1948,
-        "highlights": [
-          "Retired American middle-distance runner"
-        ]
+        "name": "Ricky Martin",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ricky_Martin-4262.jpg/330px-Ricky_Martin-4262.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Puerto Rican singer (born 1971)",
+        "extract": "Enrique \"Ricky\" Martín Morales is a Puerto Rican singer and songwriter. He is known for his musical versatility, with his discography incorporating a wide variety of many elements, such as Latin pop, dance, reggaeton, salsa, and other genres. Dubbed the \"King of Latin Pop\", the \"King of Latin Music\", and the \"Latin Pop God\", he is regarded as one of the most influential artists in the world. Born in San Juan, Martin began appearing in television commercials at age nine and began his musical career at twelve, as a member of Puerto Rican boy band Menudo. He began his solo career in 1991 while in Sony Music Mexico, gaining recognition in Latin America with the release of his first two studio albums, Ricky Martin (1991) and Me Amaras (1993), both of which were focused on ballads.",
+        "born": 1971
       },
       {
-        "name": "Mitch Haniger",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mitch_Haniger_3A8A0157_%28Cropped%29.jpg/330px-Mitch_Haniger_3A8A0157_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American baseball player (born 1990)",
-        "extract": "Mitchell Evan Haniger is an American professional baseball outfielder who is a free agent. He has previously played in Major League Baseball (MLB) for the Arizona Diamondbacks, Seattle Mariners, and San Francisco Giants.",
-        "born": 1990,
-        "highlights": [
-          "Professional baseball outfielder",
-          "Played for Arizona Diamondbacks and Seattle Mariners",
-          "Played for San Francisco Giants"
-        ]
+        "name": "Stephenie Meyer",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Stephenie_Meyer_by_Gage_Skidmore.jpg/330px-Stephenie_Meyer_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American novelist (born 1973)",
+        "extract": "Stephenie Meyer is an American novelist and film producer. She wrote the vampire romance series Twilight, which has sold over 160 million copies, with translations in 37 different languages. She was the bestselling author of 2008 and 2009 in the United States, having sold over 29 million books in 2008 and 26.5 million in 2009.",
+        "born": 1973
       }
     ]
   }
