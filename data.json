@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T19:11:59.808Z",
+  "generatedAt": "2026-12-25T23:16:38.018Z",
   "weather": {
     "location": "New York City",
-    "tempC": 2.2,
+    "tempC": 0.3,
     "condition": "Light rain",
     "code": 61,
     "highC": 13.9,
-    "lowC": -0.1,
+    "lowC": 0,
     "rainChance": 99
   },
   "hotTopics": {
@@ -15,48 +15,49 @@
       {
         "keywords": [
           "World",
-          "AI risks"
-        ],
-        "summary": "Pope Francis warned against the dark realities of modern warfare and the escalating risks of artificial intelligence in his Christmas message."
-      },
-      {
-        "keywords": [
-          "World",
-          "Russia",
           "Finland"
         ],
-        "summary": "Finland confirmed that an aerial object recently shot down within its airspace was likely a Russian cruise missile."
+        "summary": "Finland identified a downed object as likely a Russian cruise missile, highlighting ongoing regional security tensions."
       },
       {
         "keywords": [
           "Business",
-          "AI chips",
-          "China"
+          "China",
+          "AI Chips"
         ],
-        "summary": "Incoming legislation backed by Donald State aims to restrict the export of advanced AI microchips to China."
+        "summary": "Legislation restricting China's access to advanced AI chips aims to protect national security despite threats of retaliation."
       },
       {
         "keywords": [
           "US/Politics",
-          "Severe weather"
+          "Winter Storm",
+          "Infrastructure"
         ],
-        "summary": "Severe holiday storms caused hundreds of flight cancellations and left thousands of households without power on Christmas Day."
+        "summary": "A severe winter storm caused widespread power outages and travel disruptions across parts of the United States."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Housing",
+          "Economy"
+        ],
+        "summary": "Persistently high housing costs are driving a notable rise in multigenerational living arrangements nationwide."
       },
       {
         "keywords": [
           "Entertainment",
-          "Harry Potter",
+          "Television",
           "HBO"
         ],
-        "summary": "HBO released a well-received adaptation returning audiences to the wizarding world of Harry Potter."
+        "summary": "HBO's upcoming Harry Potter television series is set to introduce significant creative changes in its premiere."
       },
       {
         "keywords": [
           "Sports",
-          "NBA",
-          "Christmas games"
+          "NFL",
+          "Playoffs"
         ],
-        "summary": "NBA teams prepared for their marquee Christmas Day matchups featuring prominent games like Knicks versus Spurs."
+        "summary": "The Detroit Lions successfully clinched a playoff berth following a crucial loss by the Green Packers."
       }
     ]
   },
@@ -116,33 +117,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+        "joke": "ASCII silly question, get a silly ANSI.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
+        "joke": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "walking-on-air",
-    "title": "Walking on air",
-    "glossZh": "“飘飘然” 或 “感到无比快乐”。",
-    "interpretationEn": "This idiom originates from the sensation that one feels like they are walking above the ground, experiencing an overwhelming sense of joy and excitement. In everyday conversation, “<em>walking on air</em>” is used to describe a state of extreme happiness and elation.",
-    "interpretationZh": "这个成语来源于一种感觉，即人会在极度高兴和兴奋时感觉像是脚不沾地、在空中行走一样。在日常对话中，“walking on air” 用于描述极度的愉悦和幸福感。",
+    "id": "dont-give-up-your-day-job",
+    "title": "Don’t give up your day job",
+    "glossZh": "“不要放弃你的日常工作” 或 “别辞掉你的本职工作”。",
+    "interpretationEn": "This phrase is commonly used as a humorous or sarcastic comment when someone attempts an activity (<em>like performing or singing</em>) and doesn’t do it particularly well. Others suggest they continue their regular job for which they are more suited. The intention is to say that the person may not be good enough at their new endeavor to make a living from it.",
+    "interpretationZh": "这个短语通常用作一种幽默的或讽刺的评论，当某人尝试做事（例如表演或唱歌），但不太成功时，别人建议他们还是继续做自己擅长的本职工作。这个表达方式的意图是告诉对方可能在业余尝试的新技能上还不够专业，最好不依靠这个新技能谋生。",
     "examples": [
       {
-        "en": "After hearing the good news, she was literally <em>walking on air</em>.",
-        "zh": "听到好消息后，她简直是飘飘然了。"
+        "en": "After hearing him sing, I wanted to tell him: ‘Don’t give up your day job.’",
+        "zh": "听完他唱歌后，我真想告诉他：‘别辞掉你的本职工作’。"
       },
       {
-        "en": "He felt like he was <em>walking on air</em> after winning the contest.",
-        "zh": "赢得比赛后，他感觉像是脚不沾地一样快乐。"
+        "en": "She tried acting, but after seeing her performance, I think she shouldn’t give up her day job.",
+        "zh": "她尝试过演戏，但看了她的表演后，我觉得她还是别辞掉她的本职工作。"
       },
       {
-        "en": "Whenever she talks about her new job, she’s <em>walking on air</em>.",
-        "zh": "每次她谈到她的新工作，她都会感到无比快乐。"
+        "en": "Your painting is nice, but don’t give up your day job just yet.",
+        "zh": "你的画不错，但暂时还不要辞掉你的本职工作。"
       }
     ]
   },
@@ -150,38 +151,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Marcus Trufant",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Marcus_Trufant.JPG/330px-Marcus_Trufant.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American football player (born 1980)",
-        "extract": "Marcus Lavon Trufant is an American former professional football player who was a cornerback in the National Football League (NFL) for ten seasons. He played college football for the Washington State Cougars, and was chosen by the Seattle Seahawks 11th overall in the 2003 NFL draft.",
-        "born": 1980,
+        "name": "Chris Kenner",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Chris_kenner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American singer and songwriter (1929–1976)",
+        "extract": "Christophe Kenner was an American, New Orleans–based R&B singer and songwriter, best known for two hit singles in the early 1960s, \"I Like It Like That\" and \"Land of 1000 Dances\", which became staples in the repertoires of many other musicians.",
+        "born": 1929,
         "highlights": [
-          "Played ten seasons as an NFL cornerback",
-          "Drafted 11th overall by Seattle Seahawks in 2003",
-          "Played college football for Washington State Cougars"
+          "R&B singer and songwriter from New Orleans",
+          "Wrote the hit single \"I Like It Like That\"",
+          "Wrote the hit single \"Land of 1000 Dances\""
         ]
       },
       {
-        "name": "Benjamin Pierce (politician)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Benjamin-Pierce-1893.webp/330px-Benjamin-Pierce-1893.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American politician (1757–1839)",
-        "extract": "Benjamin Pierce was an American politician who twice served as the governor of New Hampshire from 1827 to 1828 and from 1829 to 1830. Pierce fought during the American Revolutionary War before becoming a Democratic-Republican Party politician. He was the father of Franklin Pierce, the 14th president of the United States.",
-        "born": 1757,
+        "name": "Akong Rinpoche",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dr_Akong_Tulku_Rinpoche.jpg/330px-Dr_Akong_Tulku_Rinpoche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Tibetan Buddhist tulku (1940–2013)",
+        "extract": "Chöje Akong Tulku Rinpoche was a tulku in the Kagyu school of Tibetan Buddhism and co-founder of the Samye Ling Monastery in Scotland, Tara Rokpa Therapy and charity ROKPA International.",
+        "born": 1939,
         "highlights": [
-          "Twice served as Governor of New Hampshire",
-          "Fought during the American Revolutionary War",
-          "Father of President Franklin Pierce"
+          "Tulku in the Kagyu school of Tibetan Buddhism",
+          "Co-founder of the Samye Ling Monastery in Scotland",
+          "Co-founder of ROKPA International and Tara Rokpa Therapy"
         ]
       },
       {
-        "name": "Christina of Saxony",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Christina_of_Denmark%2C_Norway_%26_Sweden_%281497%29_sculpture_c_1530_%28photo_2009%29.jpg/330px-Christina_of_Denmark%2C_Norway_%26_Sweden_%281497%29_sculpture_c_1530_%28photo_2009%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Queen of Denmark, Norway, and Sweden (1461–1521)",
-        "extract": "Christina of Saxony was Queen of Denmark, Norway and Sweden as the wife of King John.",
-        "born": 1461,
+        "name": "Jim Dowd (ice hockey)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/JimDowd.jpg/330px-JimDowd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American ice hockey player (born 1968)",
+        "extract": "James Thomas Dowd is an American former professional ice hockey center who played in the National Hockey League (NHL) for ten different teams over the course of 17 NHL seasons. Dowd, who won the 1995 Stanley Cup with his hometown New Jersey Devils, was the second New Jersey high school hockey player to make it to the NHL. He is also a frequent guest on NHL Live.",
+        "born": 1968,
         "highlights": [
-          "Served as Queen of Denmark, Norway and Sweden",
-          "Wife of King John"
+          "Played 17 NHL seasons for ten different teams",
+          "Won the 1995 Stanley Cup with the New Jersey Devils",
+          "Second New Jersey high school player to make the NHL"
         ]
       }
     ]
