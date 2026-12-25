@@ -1,47 +1,54 @@
 {
-  "generatedAt": "2026-12-24T23:20:33.067Z",
+  "generatedAt": "2026-12-25T19:11:59.808Z",
+  "weather": {
+    "location": "New York City",
+    "tempC": 2.2,
+    "condition": "Light rain",
+    "code": 61,
+    "highC": 13.9,
+    "lowC": -0.1,
+    "rainChance": 99
+  },
   "hotTopics": {
     "headline": "Today's news",
     "topics": [
+      {
+        "keywords": [
+          "World",
+          "AI risks"
+        ],
+        "summary": "Pope Francis warned against the dark realities of modern warfare and the escalating risks of artificial intelligence in his Christmas message."
+      },
+      {
+        "keywords": [
+          "World",
+          "Russia",
+          "Finland"
+        ],
+        "summary": "Finland confirmed that an aerial object recently shot down within its airspace was likely a Russian cruise missile."
+      },
       {
         "keywords": [
           "Business",
           "AI chips",
           "China"
         ],
-        "summary": "Incoming export restrictions on advanced AI chips target China, prompting warnings of potential countermeasures from Beijing."
-      },
-      {
-        "keywords": [
-          "World",
-          "Ukraine",
-          "Christmas truce"
-        ],
-        "summary": "Ukraine and Russia traded blame over violations as a temporary Christmas truce officially began."
-      },
-      {
-        "keywords": [
-          "Technology",
-          "OpenAI",
-          "Federal oversight"
-        ],
-        "summary": "OpenAI chief Sam Altman warned that artificial intelligence has reached a critical turning point and urged stronger federal oversight."
+        "summary": "Incoming legislation backed by Donald State aims to restrict the export of advanced AI microchips to China."
       },
       {
         "keywords": [
           "US/Politics",
-          "Cuba",
-          "Military action"
+          "Severe weather"
         ],
-        "summary": "Political leaders stated they will decide in the coming weeks whether to pursue potential military action against Cuba."
+        "summary": "Severe holiday storms caused hundreds of flight cancellations and left thousands of households without power on Christmas Day."
       },
       {
         "keywords": [
           "Entertainment",
-          "Clint Eastwood",
-          "Legacy"
+          "Harry Potter",
+          "HBO"
         ],
-        "summary": "Hollywood legend Clint Eastwood left behind a vast fortune and an enduring cinematic legacy following his passing."
+        "summary": "HBO released a well-received adaptation returning audiences to the wizarding world of Harry Potter."
       },
       {
         "keywords": [
@@ -49,7 +56,7 @@
           "NBA",
           "Christmas games"
         ],
-        "summary": "The upcoming 2026 NBA Christmas Day schedule features major matchups, including high-profile rivalries and finals rematches."
+        "summary": "NBA teams prepared for their marquee Christmas Day matchups featuring prominent games like Knicks versus Spurs."
       }
     ]
   },
@@ -87,55 +94,55 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3583.724,
-        "changePct": -1.1184628034412558
+        "price": 3557.737,
+        "changePct": -0.5838267716975498
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3929.497,
-        "changePct": 0.0012215453107999226
+        "price": 3902.8423,
+        "changePct": -0.6783310424974767
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22697.41,
-        "changePct": 2.1724706051821334
+        "changePct": 0.4599110363600144
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
         "source": "JokeAPI"
       },
       {
-        "joke": "I'm reading a book about anti-gravity. It's impossible to put down!",
+        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "you-cant-take-it-with-you",
-    "title": "You can’t take it with you",
-    "glossZh": "“身外之物，生不带来，死不带去。” 或 “钱财乃身外之物，带不走。”",
-    "interpretationEn": "This phrase originates from the Bible, specifically from the Book of Job, which states “Naked I came from my mother’s womb, and naked I will depart.” This idiom is used to remind people that material possessions are temporary and cannot be taken with them after death, encouraging them to focus on more meaningful aspects of life.",
-    "interpretationZh": "这个短语出自圣经 《约伯记》 的一句名言 “大限来时，尽皆空无” (Naked I came forth from my mother’s womb, and naked shall I return)，意指在世拥有的一切，无论是财富还是物质财产，最终都不能带到墓地。这句话常用来提醒人们珍惜眼前，拒绝一味追求物质财富。",
+    "id": "walking-on-air",
+    "title": "Walking on air",
+    "glossZh": "“飘飘然” 或 “感到无比快乐”。",
+    "interpretationEn": "This idiom originates from the sensation that one feels like they are walking above the ground, experiencing an overwhelming sense of joy and excitement. In everyday conversation, “<em>walking on air</em>” is used to describe a state of extreme happiness and elation.",
+    "interpretationZh": "这个成语来源于一种感觉，即人会在极度高兴和兴奋时感觉像是脚不沾地、在空中行走一样。在日常对话中，“walking on air” 用于描述极度的愉悦和幸福感。",
     "examples": [
       {
-        "en": "He amassed a great fortune, but in the end, <em>you can’t take it with you</em>.",
-        "zh": "他积累了很多财富，但最终，这些钱财都是身外之物，带不走。"
+        "en": "After hearing the good news, she was literally <em>walking on air</em>.",
+        "zh": "听到好消息后，她简直是飘飘然了。"
       },
       {
-        "en": "<em>You can’t take it with you</em>, so it’s better to spend your money enjoying life.",
-        "zh": "钱财都是身外之物，所以还不如花钱享受生活。"
+        "en": "He felt like he was <em>walking on air</em> after winning the contest.",
+        "zh": "赢得比赛后，他感觉像是脚不沾地一样快乐。"
       },
       {
-        "en": "<em>You can’t take it with you</em>, so focus on love and relationships instead.",
-        "zh": "钱财带不走，还是多关注亲情和感情吧。"
+        "en": "Whenever she talks about her new job, she’s <em>walking on air</em>.",
+        "zh": "每次她谈到她的新工作，她都会感到无比快乐。"
       }
     ]
   },
@@ -143,37 +150,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Emre Özkan",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Emre_%C3%96zkan.JPG/330px-Emre_%C3%96zkan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Turkish footballer",
-        "extract": "Emre Özkan is a Turkish football defender who plays for TFF Third League club Ergene Velimeşe.",
-        "born": 1988,
+        "name": "Marcus Trufant",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Marcus_Trufant.JPG/330px-Marcus_Trufant.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American football player (born 1980)",
+        "extract": "Marcus Lavon Trufant is an American former professional football player who was a cornerback in the National Football League (NFL) for ten seasons. He played college football for the Washington State Cougars, and was chosen by the Seattle Seahawks 11th overall in the 2003 NFL draft.",
+        "born": 1980,
         "highlights": [
-          "Turkish football defender",
-          "Plays for Ergene Velimeşe"
+          "Played ten seasons as an NFL cornerback",
+          "Drafted 11th overall by Seattle Seahawks in 2003",
+          "Played college football for Washington State Cougars"
         ]
       },
       {
-        "name": "Karl Eduard Zachariae von Lingenthal",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Zachariae_von_Lingenthal%2C_Karl_Eduard_%E2%80%93_Ius_graeco-romanum%2C_1856_%E2%80%93_BEIC_14269071.jpg/330px-Zachariae_von_Lingenthal%2C_Karl_Eduard_%E2%80%93_Ius_graeco-romanum%2C_1856_%E2%80%93_BEIC_14269071.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German jurist (1812–1894)",
-        "extract": "Karl Eduard Zachariae von Lingenthal was a German jurist and the son of Karl Salomo Zachariae von Lingenthal.",
-        "born": 1812,
+        "name": "Benjamin Pierce (politician)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Benjamin-Pierce-1893.webp/330px-Benjamin-Pierce-1893.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American politician (1757–1839)",
+        "extract": "Benjamin Pierce was an American politician who twice served as the governor of New Hampshire from 1827 to 1828 and from 1829 to 1830. Pierce fought during the American Revolutionary War before becoming a Democratic-Republican Party politician. He was the father of Franklin Pierce, the 14th president of the United States.",
+        "born": 1757,
         "highlights": [
-          "German jurist",
-          "Son of Karl Salomo Zachariae von Lingenthal"
+          "Twice served as Governor of New Hampshire",
+          "Fought during the American Revolutionary War",
+          "Father of President Franklin Pierce"
         ]
       },
       {
-        "name": "Brigetta Barrett",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brigetta_Barrett_by_Augustas_Didzgalvis.jpg/330px-Brigetta_Barrett_by_Augustas_Didzgalvis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American high jumper",
-        "extract": "Brigetta LaShea Barrett, also known as Beloved Promise, is a former high jumper from the United States. Her biggest success is winning the silver medal at the 2012 Olympic Games in London and the gold medal at the 2013 World Championships in Moscow. She retired in 2016 at the age of 25 before coming back in 2017.",
-        "born": 1990,
+        "name": "Christina of Saxony",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Christina_of_Denmark%2C_Norway_%26_Sweden_%281497%29_sculpture_c_1530_%28photo_2009%29.jpg/330px-Christina_of_Denmark%2C_Norway_%26_Sweden_%281497%29_sculpture_c_1530_%28photo_2009%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Queen of Denmark, Norway, and Sweden (1461–1521)",
+        "extract": "Christina of Saxony was Queen of Denmark, Norway and Sweden as the wife of King John.",
+        "born": 1461,
         "highlights": [
-          "Won silver at 2012 Olympic Games",
-          "Won gold at 2013 World Championships",
-          "Former American high jumper"
+          "Served as Queen of Denmark, Norway and Sweden",
+          "Wife of King John"
         ]
       }
     ]
