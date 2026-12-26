@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T23:16:38.018Z",
+  "generatedAt": "2026-12-26T17:55:31.064Z",
   "weather": {
     "location": "New York City",
-    "tempC": 0.3,
-    "condition": "Light rain",
-    "code": 61,
-    "highC": 13.9,
-    "lowC": 0,
-    "rainChance": 99
+    "tempC": 5.5,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 6,
+    "lowC": -0.4,
+    "rainChance": 1
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,49 +15,49 @@
       {
         "keywords": [
           "World",
-          "Finland"
+          "Ukraine conflict"
         ],
-        "summary": "Finland identified a downed object as likely a Russian cruise missile, highlighting ongoing regional security tensions."
+        "summary": "Russian strikes hit Ukraine after the Christmas ceasefire ended, continuing the destructive war and threatening regional stability."
       },
       {
         "keywords": [
           "Business",
-          "China",
-          "AI Chips"
+          "Semiconductors",
+          "US China relations"
         ],
-        "summary": "Legislation restricting China's access to advanced AI chips aims to protect national security despite threats of retaliation."
+        "summary": "China warned of countermeasures after Trump announced plans to sign a chip export bill restricting advanced technology."
       },
       {
         "keywords": [
           "US/Politics",
-          "Winter Storm",
-          "Infrastructure"
+          "Severe weather",
+          "Power outages"
         ],
-        "summary": "A severe winter storm caused widespread power outages and travel disruptions across parts of the United States."
+        "summary": "Severe winter storms disrupted holiday travel and knocked out power for thousands across the United States."
       },
       {
         "keywords": [
-          "Business",
-          "Housing",
-          "Economy"
+          "Tech",
+          "Artificial intelligence",
+          "Digital likeness"
         ],
-        "summary": "Persistently high housing costs are driving a notable rise in multigenerational living arrangements nationwide."
+        "summary": "An artist's experience selling her likeness to an AI firm highlights growing legal and ethical concerns over digital identity."
       },
       {
         "keywords": [
           "Entertainment",
-          "Television",
-          "HBO"
+          "Box office",
+          "Holiday films"
         ],
-        "summary": "HBO's upcoming Harry Potter television series is set to introduce significant creative changes in its premiere."
+        "summary": "Major holiday releases drove near-record box office revenues, signaling strong economic recovery for the theater industry."
       },
       {
         "keywords": [
           "Sports",
           "NFL",
-          "Playoffs"
+          "Los Angeles Rams"
         ],
-        "summary": "The Detroit Lions successfully clinched a playoff berth following a crucial loss by the Green Packers."
+        "summary": "Coach Sean McVay took the blame for a costly play call as the Rams' playoff chances dwindled."
       }
     ]
   },
@@ -96,7 +96,7 @@
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3557.737,
-        "changePct": -0.5838267716975498
+        "changePct": -0.7250287410846752
       },
       {
         "region": "Asia",
@@ -110,40 +110,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22697.41,
-        "changePct": 0.4599110363600144
+        "changePct": 0.45995550045609707
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "ASCII silly question, get a silly ANSI.",
+        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "dont-give-up-your-day-job",
-    "title": "Don’t give up your day job",
-    "glossZh": "“不要放弃你的日常工作” 或 “别辞掉你的本职工作”。",
-    "interpretationEn": "This phrase is commonly used as a humorous or sarcastic comment when someone attempts an activity (<em>like performing or singing</em>) and doesn’t do it particularly well. Others suggest they continue their regular job for which they are more suited. The intention is to say that the person may not be good enough at their new endeavor to make a living from it.",
-    "interpretationZh": "这个短语通常用作一种幽默的或讽刺的评论，当某人尝试做事（例如表演或唱歌），但不太成功时，别人建议他们还是继续做自己擅长的本职工作。这个表达方式的意图是告诉对方可能在业余尝试的新技能上还不够专业，最好不依靠这个新技能谋生。",
+    "id": "to-make-matters-worse",
+    "title": "To make matters worse",
+    "glossZh": "“更糟的是” 或 “更进一步的是”。",
+    "interpretationEn": "This phrase is used to describe a situation that becomes even worse. When narrating events, if something bad happens and then something else makes the situation even worse, you can use “<em>to make matters worse</em>” to emphasize this worsening condition. It is typically used in writing or speaking to annotate how certain factors make the situation more unfavorable.",
+    "interpretationZh": "这个短语用于描述一种情况变得更糟的情形。在叙述事情时，如果一件已经不好的事情变得更糟，就可以用 “<em>to make matters worse</em>” 来加强这种不好的情绪。这种表达方式一般用于写作或说话中，用来注释某种情况由于某些因素变得更加不利。",
     "examples": [
       {
-        "en": "After hearing him sing, I wanted to tell him: ‘Don’t give up your day job.’",
-        "zh": "听完他唱歌后，我真想告诉他：‘别辞掉你的本职工作’。"
+        "en": "He lost his wallet, and <em>to make matters worse</em>, his phone died.",
+        "zh": "他丢了钱包，更糟的是，他的手机也没电了。"
       },
       {
-        "en": "She tried acting, but after seeing her performance, I think she shouldn’t give up her day job.",
-        "zh": "她尝试过演戏，但看了她的表演后，我觉得她还是别辞掉她的本职工作。"
+        "en": "We were caught in the rain, and <em>to make matters worse</em>, the car broke down.",
+        "zh": "我们被雨困住了，更糟的是，车子还坏了。"
       },
       {
-        "en": "Your painting is nice, but don’t give up your day job just yet.",
-        "zh": "你的画不错，但暂时还不要辞掉你的本职工作。"
+        "en": "She was late for the meeting, and <em>to make matters worse</em>, she forgot her notes.",
+        "zh": "她开会迟到了，更糟的是，她还忘了带笔记。"
       }
     ]
   },
@@ -151,40 +151,25 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Chris Kenner",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Chris_kenner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American singer and songwriter (1929–1976)",
-        "extract": "Christophe Kenner was an American, New Orleans–based R&B singer and songwriter, best known for two hit singles in the early 1960s, \"I Like It Like That\" and \"Land of 1000 Dances\", which became staples in the repertoires of many other musicians.",
-        "born": 1929,
-        "highlights": [
-          "R&B singer and songwriter from New Orleans",
-          "Wrote the hit single \"I Like It Like That\"",
-          "Wrote the hit single \"Land of 1000 Dances\""
-        ]
+        "name": "Jean Ferrat",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jean_Ferrat_%28chanteur%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "French singer-songwriter and poet",
+        "extract": "Jean Ferrat was a French singer-songwriter and poet. He specialized in singing poetry, particularly that of Louis Aragon.",
+        "born": 1930
       },
       {
-        "name": "Akong Rinpoche",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dr_Akong_Tulku_Rinpoche.jpg/330px-Dr_Akong_Tulku_Rinpoche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Tibetan Buddhist tulku (1940–2013)",
-        "extract": "Chöje Akong Tulku Rinpoche was a tulku in the Kagyu school of Tibetan Buddhism and co-founder of the Samye Ling Monastery in Scotland, Tara Rokpa Therapy and charity ROKPA International.",
-        "born": 1939,
-        "highlights": [
-          "Tulku in the Kagyu school of Tibetan Buddhism",
-          "Co-founder of the Samye Ling Monastery in Scotland",
-          "Co-founder of ROKPA International and Tara Rokpa Therapy"
-        ]
+        "name": "Todd Dunivant",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Todd_Dunivant.jpg/330px-Todd_Dunivant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American soccer executive and former player",
+        "extract": "Todd Dunivant is an American soccer executive and former defender who played 13 years in Major League Soccer winning 5 MLS Cup trophies. After retirement he spearheaded the San Francisco Deltas professional soccer team as the Director of Soccer Operations and Business Development, winning the NASL Championship in its expansion season. He served as the president and general manager of Sacramento Republic FC from 2018 to 2025, leading the team to the 2022 U.S. Open Cup Final. Beginning in 2026, Dunivant will be the new sporting director of Major League Soccer side New York City FC.",
+        "born": 1980
       },
       {
-        "name": "Jim Dowd (ice hockey)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/JimDowd.jpg/330px-JimDowd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American ice hockey player (born 1968)",
-        "extract": "James Thomas Dowd is an American former professional ice hockey center who played in the National Hockey League (NHL) for ten different teams over the course of 17 NHL seasons. Dowd, who won the 1995 Stanley Cup with his hometown New Jersey Devils, was the second New Jersey high school hockey player to make it to the NHL. He is also a frequent guest on NHL Live.",
-        "born": 1968,
-        "highlights": [
-          "Played 17 NHL seasons for ten different teams",
-          "Won the 1995 Stanley Cup with the New Jersey Devils",
-          "Second New Jersey high school player to make the NHL"
-        ]
+        "name": "Candy Crowley",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CandyCrowley.jpg/330px-CandyCrowley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American news anchor",
+        "extract": "Candy Alt Crowley is an American news anchor who was employed as CNN's chief political correspondent, specializing in American national and state elections. She was based in CNN's Washington, D.C. bureau and was the anchor of its Sunday morning talk show State of the Union with Candy Crowley. She has covered elections for over two decades.",
+        "born": 1948
       }
     ]
   }
