@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T17:55:31.064Z",
+  "generatedAt": "2026-12-26T22:36:58.579Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.5,
+    "tempC": 4.2,
     "condition": "Overcast",
     "code": 3,
-    "highC": 6,
+    "highC": 7.4,
     "lowC": -0.4,
     "rainChance": 1
   },
@@ -17,47 +17,42 @@
           "World",
           "Ukraine conflict"
         ],
-        "summary": "Russian strikes hit Ukraine after the Christmas ceasefire ended, continuing the destructive war and threatening regional stability."
+        "summary": "Russian missile strikes hit Kyiv following the end of the Christmas truce, killing one person."
+      },
+      {
+        "keywords": [
+          "Politics",
+          "Severe weather"
+        ],
+        "summary": "A powerful nor'easter threatens holiday travel as millions face flood alerts across the United States."
       },
       {
         "keywords": [
           "Business",
-          "Semiconductors",
-          "US China relations"
+          "Data breach"
         ],
-        "summary": "China warned of countermeasures after Trump announced plans to sign a chip export bill restricting advanced technology."
+        "summary": "A security breach at payment processor Nexi exposed sensitive financial data from thousands of transactions."
       },
       {
         "keywords": [
-          "US/Politics",
-          "Severe weather",
-          "Power outages"
+          "Technology",
+          "Artificial intelligence"
         ],
-        "summary": "Severe winter storms disrupted holiday travel and knocked out power for thousands across the United States."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Artificial intelligence",
-          "Digital likeness"
-        ],
-        "summary": "An artist's experience selling her likeness to an AI firm highlights growing legal and ethical concerns over digital identity."
+        "summary": "Workers are adapting their career paths to find roles that remain resilient against automation."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box office",
-          "Holiday films"
+          "Box office"
         ],
-        "summary": "Major holiday releases drove near-record box office revenues, signaling strong economic recovery for the theater industry."
+        "summary": "Avengers: Doomsday maintained the top box office spot while Jumanji 3 delivered a strong opening day."
       },
       {
         "keywords": [
           "Sports",
-          "NFL",
-          "Los Angeles Rams"
+          "NFL football"
         ],
-        "summary": "Coach Sean McVay took the blame for a costly play call as the Rams' playoff chances dwindled."
+        "summary": "Coach Sean McVay took full accountability for a critical fourth-down play call in the Rams' loss."
       }
     ]
   },
@@ -89,7 +84,7 @@
         "name": "FTSE 100",
         "symbol": "^FTSE",
         "price": 10938,
-        "changePct": 0.2803596084133546
+        "changePct": 0.2805434842400606
       },
       {
         "region": "Asia",
@@ -102,48 +97,48 @@
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3902.8423,
-        "changePct": -0.6783310424974767
+        "price": 3902.842,
+        "changePct": -0.678406922000252
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22697.41,
-        "changePct": 0.45995550045609707
+        "changePct": 0.4599110363600144
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
         "source": "JokeAPI"
       },
       {
-        "joke": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+        "joke": "The generation of random numbers is too important to be left to chance.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "to-make-matters-worse",
-    "title": "To make matters worse",
-    "glossZh": "“更糟的是” 或 “更进一步的是”。",
-    "interpretationEn": "This phrase is used to describe a situation that becomes even worse. When narrating events, if something bad happens and then something else makes the situation even worse, you can use “<em>to make matters worse</em>” to emphasize this worsening condition. It is typically used in writing or speaking to annotate how certain factors make the situation more unfavorable.",
-    "interpretationZh": "这个短语用于描述一种情况变得更糟的情形。在叙述事情时，如果一件已经不好的事情变得更糟，就可以用 “<em>to make matters worse</em>” 来加强这种不好的情绪。这种表达方式一般用于写作或说话中，用来注释某种情况由于某些因素变得更加不利。",
+    "id": "cat-nap",
+    "title": "Cat nap",
+    "glossZh": "“小睡” 或 “打盹”。",
+    "interpretationEn": "This phrase originates from the behavior of cats. Cats are known to take short, relaxed naps at various times of the day. Similar to this quick and simple form of rest, the idiom is used to describe a short sleep or nap that helps a person quickly restore energy.",
+    "interpretationZh": "这个短语来源于猫的习性。猫经常会在一天中的任何时间进行短暂的、轻松的小睡。与猫的这种快速、简单的休息方式类似，这个 idiom 用来描述人类的短暂小憩。通常它指的是一种短时间的睡眠，能够迅速恢复能量。",
     "examples": [
       {
-        "en": "He lost his wallet, and <em>to make matters worse</em>, his phone died.",
-        "zh": "他丢了钱包，更糟的是，他的手机也没电了。"
+        "en": "I took a quick <em>cat nap</em> during my lunch break.",
+        "zh": "我在午休时间打了个盹。"
       },
       {
-        "en": "We were caught in the rain, and <em>to make matters worse</em>, the car broke down.",
-        "zh": "我们被雨困住了，更糟的是，车子还坏了。"
+        "en": "She always feels rejuvenated after a short <em>cat nap</em>.",
+        "zh": "她每次小睡一会儿后总会感觉精力充沛。"
       },
       {
-        "en": "She was late for the meeting, and <em>to make matters worse</em>, she forgot her notes.",
-        "zh": "她开会迟到了，更糟的是，她还忘了带笔记。"
+        "en": "After a <em>cat nap</em>, I can focus better in the afternoon.",
+        "zh": "打个盹儿后，我下午会更能集中注意力。"
       }
     ]
   },
@@ -151,25 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Jean Ferrat",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jean_Ferrat_%28chanteur%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "French singer-songwriter and poet",
-        "extract": "Jean Ferrat was a French singer-songwriter and poet. He specialized in singing poetry, particularly that of Louis Aragon.",
-        "born": 1930
+        "name": "Frank Swift",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e5/Frank_Swift.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "English footballer",
+        "extract": "Frank Victor Swift was an English footballer, who played as a goalkeeper for Manchester City and England. After starting his career with Fleetwood, near his hometown of Blackpool, in 1932 he was signed by First Division Manchester City, with whom he played his entire professional career.",
+        "born": 1913,
+        "highlights": [
+          "Goalkeeper for Manchester City and England",
+          "Played his entire professional career for Manchester City"
+        ]
       },
       {
-        "name": "Todd Dunivant",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Todd_Dunivant.jpg/330px-Todd_Dunivant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American soccer executive and former player",
-        "extract": "Todd Dunivant is an American soccer executive and former defender who played 13 years in Major League Soccer winning 5 MLS Cup trophies. After retirement he spearheaded the San Francisco Deltas professional soccer team as the Director of Soccer Operations and Business Development, winning the NASL Championship in its expansion season. He served as the president and general manager of Sacramento Republic FC from 2018 to 2025, leading the team to the 2022 U.S. Open Cup Final. Beginning in 2026, Dunivant will be the new sporting director of Major League Soccer side New York City FC.",
-        "born": 1980
+        "name": "Raja Pervez Ashraf",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Raja_Pervez_Ashraf.jpg/330px-Raja_Pervez_Ashraf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Pakistani politician (born 1950)",
+        "extract": "Raja Pervez Ashraf is a Pakistani politician, businessman and agriculturist who served as the 17th prime minister of Pakistan from June 2012 to March 2013 and as the Speaker of the National Assembly from April 2022 to March 2024. Ashraf was a member of the National Assembly of Pakistan from NA-58 (Rawalpindi-II). He has also served as the Senior Vice President of the Pakistan Democratic Movement (PDM), an alliance of political parties opposed to Imran Khan's PTI party.",
+        "born": 1950,
+        "highlights": [
+          "Served as the 17th prime minister of Pakistan",
+          "Speaker of the National Assembly from 2022 to 2024"
+        ]
       },
       {
-        "name": "Candy Crowley",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CandyCrowley.jpg/330px-CandyCrowley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American news anchor",
-        "extract": "Candy Alt Crowley is an American news anchor who was employed as CNN's chief political correspondent, specializing in American national and state elections. She was based in CNN's Washington, D.C. bureau and was the anchor of its Sunday morning talk show State of the Union with Candy Crowley. She has covered elections for over two decades.",
-        "born": 1948
+        "name": "Tim Legler",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cavs_Fan_Fest_%2827077662426%29.jpg/330px-Cavs_Fan_Fest_%2827077662426%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American basketball player (born 1966)",
+        "extract": "Timothy Eugene Legler, nicknamed \"Legs\", is an American former professional basketball player who played in the National Basketball Association (NBA). He is currently an ESPN basketball analyst and co-host/analyst on SiriusXM NBA Radio.",
+        "born": 1966,
+        "highlights": [
+          "Former professional basketball player in the NBA",
+          "Currently serves as an ESPN basketball analyst"
+        ]
       }
     ]
   }
