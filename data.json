@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T18:20:50.102Z",
+  "generatedAt": "2026-12-27T22:45:35.352Z",
   "weather": {
     "location": "New York City",
-    "tempC": 7.3,
-    "condition": "Light drizzle",
-    "code": 51,
-    "highC": 8,
+    "tempC": 4.5,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 8.3,
     "lowC": 0.6,
-    "rainChance": 15
+    "rainChance": 13
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Middle East",
-          "Hezbollah"
+          "Ukraine",
+          "Russia"
         ],
-        "summary": "Israel killed Hezbollah's military chief in Lebanon, escalating regional conflict and threatening further retaliation."
+        "summary": "Russian attacks killed ten people in Ukraine as ongoing drone incursions escalated regional security concerns."
       },
       {
         "keywords": [
           "Business",
-          "Retirement",
-          "Student Loans"
-        ],
-        "summary": "Millions of older Americans face lifelong debt burdens as retirement security becomes increasingly out of reach."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Artificial Intelligence",
+          "Taiwan",
           "Semiconductors"
         ],
-        "summary": "Micron is heavily investing in physical artificial intelligence hardware, betting on massive enterprise growth by 2030."
+        "summary": "Trump warned that a Chinese invasion of Taiwan is inevitable following new congressional chip legislation."
       },
       {
         "keywords": [
           "US/Politics",
           "Weather",
-          "Maryland"
+          "Nor'easter"
         ],
-        "summary": "A powerful nor'easter threatens severe flooding along the Mid-Atlantic coast, disrupting travel and local infrastructure."
+        "summary": "A powerful nor'easter threatens millions of residents with severe coastal flooding, heavy snow, and damaging winds."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Apple",
+          "iPhone"
+        ],
+        "summary": "Rumors suggest Apple may finally introduce solid-state buttons on future iPhone models."
       },
       {
         "keywords": [
           "Entertainment",
-          "Television",
-          "Harry Potter"
+          "Box Office",
+          "Avengers"
         ],
-        "summary": "Recent audience ratings for the latest franchise content match historical highs, proving enduring popularity among viewers."
+        "summary": "Avengers: Doomsday successfully defended its box office lead against new theatrical releases Jumanji and Werwulf."
       },
       {
         "keywords": [
           "Sports",
           "NFL",
-          "Vikings"
+          "Commanders"
         ],
-        "summary": "Kirk Cousins faced heavy criticism after a costly late interception delayed the Vikings' playoff qualification."
+        "summary": "The Commanders secured a dramatic game-winning touchdown against the Vikings using a rival team's play."
       }
     ]
   },
@@ -118,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "Oysters hate to give away their pearls because they are shellfish.",
+        "joke": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
         "source": "JokeAPI"
       },
       {
-        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "real-mccoy",
-    "title": "Real McCoy",
-    "glossZh": "“正牌货” 或 “真品”。",
-    "interpretationEn": "There are various theories about the origin of this phrase, one famous version dates back to a 19th-century Scottish illegal whiskey dealer case involving quality assurance marks. To distinguish genuine high-quality liquor from fakes, people began using this mark. This gradually evolved into the phrase “Real McCoy,” used to indicate genuine, unadulterated items or people.",
-    "interpretationZh": "这个短语的起源众说纷纭，但其中一个著名的说法是，源于 19 世纪苏格兰非法酿酒商件案的标记。为了区分其他冒牌酒，人们开始用这个标记代表真正高质量的酒。这种标记逐渐演变成了 “<em>Real McCoy</em>” 这个短语，用来表示真品、原版没有掺假的物品或人。",
+    "id": "head-in-the-clouds",
+    "title": "Head in the clouds",
+    "glossZh": "“心不在焉” 或 “不切实际”。",
+    "interpretationEn": "This phrase indicates someone is not paying attention or is daydreaming, rather than focusing on practical matters. The imagery for this idiom comes from the idea of a person standing with their head in the clouds, appearing disconnected from reality.",
+    "interpretationZh": "这个短语表示某人心思不集中，或者沉浸在自己的幻想与梦想之中，而不是着眼于现实问题。这个短语的意象来源于，想象一个人站在那里，但头却在云层中，显得与现实脱节。",
     "examples": [
       {
-        "en": "This vintage watch is the <em>Real McCoy</em>, not a replica.",
-        "zh": "这只古董手表是正牌货，不是仿制品。"
+        "en": "He always has his <em>head in the clouds</em> during meetings.",
+        "zh": "他开会时总是心不在焉。"
       },
       {
-        "en": "When it comes to Italian pizza, this restaurant serves the <em>Real McCoy</em>.",
-        "zh": "说到意大利披萨，这家餐厅提供的是真品。"
+        "en": "She’s a dreamer with her <em>head in the clouds</em>, but she has great ideas.",
+        "zh": "她是个梦想家，虽然有点不切实际，但主意很棒。"
       },
       {
-        "en": "She wanted an authentic experience, the <em>Real McCoy</em>, not just a touristy version.",
-        "zh": "她想要的是一次真实的体验，不是一个商业化的版本。"
+        "en": "You can’t have your <em>head in the clouds</em> if you want to succeed in business.",
+        "zh": "如果你想在生意上成功，就不能心不在焉。"
       }
     ]
   },
@@ -152,36 +152,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Jay Ellis",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jay_Ellis_Sundance_2024_Cropped_%28cropped%29.jpg/330px-Jay_Ellis_Sundance_2024_Cropped_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actor (born 1981)",
-        "extract": "Wendell Ramone \"Jay\" Ellis Jr. is an American actor. In 2013, Ellis received his first major role on BET's series The Game. His role as Martin \"Lawrence\" Walker in the HBO series Insecure (2016–2021), earned him an NAACP Image Award for Outstanding Actor in a Comedy Series. He later starred in the horror film Escape Room (2019) and appeared in Top Gun: Maverick (2022).",
-        "born": 1981,
+        "name": "Adil Rami",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Adil_Rami_in_2017.jpg/330px-Adil_Rami_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "French footballer (born 1985)",
+        "extract": "Adil Rami is a French former professional footballer who played as a centre-back.",
+        "born": 1985,
         "highlights": [
-          "Starred in HBO's series Insecure",
-          "Won an NAACP Image Award",
-          "Appeared in Top Gun: Maverick"
+          "French former professional footballer",
+          "Played as a centre-back"
         ]
       },
       {
-        "name": "Philipp Julius, Duke of Pomerania",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/PhilippJulius1750.JPG/330px-PhilippJulius1750.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Duke of Pomerania-Wolgast",
-        "extract": "Philipp Julius was duke of Pomerania in the Teilherzogtum Pomerania-Wolgast from 1592 to 1625.",
-        "born": 1584,
+        "name": "Duncan Ferguson",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Duncan_Ferguson%2C_November_2019.jpg/330px-Duncan_Ferguson%2C_November_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Scottish football manager and former player (born 1971)",
+        "extract": "Duncan Cowan Ferguson is a Scottish football manager and former player who is the head coach of NIFL Premiership club Glentoran.",
+        "born": 1971,
         "highlights": [
-          "Duke of Pomerania-Wolgast from 1592 to 1625"
+          "Scottish football manager and former player",
+          "Head coach of Glentoran"
         ]
       },
       {
-        "name": "Dave Marr",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Dave_Marr_signature.jpg/330px-Dave_Marr_signature.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American professional golfer (1933–1997)",
-        "extract": "David Francis Marr Jr. was an American professional golfer and sportscaster, best known for winning the 1965 PGA Championship.",
-        "born": 1933,
+        "name": "Johannes Kepler",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/JKepler.jpg/330px-JKepler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German astronomer and mathematician (1571–1630)",
+        "extract": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, philosopher and music theorist. He is a key figure in the 17th-century Scientific Revolution, best known for his laws of planetary motion, and his books Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernicanae. The variety and impact of his work made Kepler one of the founders and fathers of modern science, especially in astronomy and optics, but also due to his role in helping to formulate the scientific method. He has been described as the \"father of science fiction\" for his novel Somnium.",
+        "born": 1571,
         "highlights": [
-          "American professional golfer and sportscaster",
-          "Won the 1965 PGA Championship"
+          "Key figure in the Scientific Revolution",
+          "Formulated laws of planetary motion",
+          "Authored Astronomia nova and Harmonice Mundi"
         ]
       }
     ]
