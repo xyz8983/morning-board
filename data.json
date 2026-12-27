@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T22:36:58.579Z",
+  "generatedAt": "2026-12-27T18:20:50.102Z",
   "weather": {
     "location": "New York City",
-    "tempC": 4.2,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 7.4,
-    "lowC": -0.4,
-    "rainChance": 1
+    "tempC": 7.3,
+    "condition": "Light drizzle",
+    "code": 51,
+    "highC": 8,
+    "lowC": 0.6,
+    "rainChance": 15
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,44 +15,50 @@
       {
         "keywords": [
           "World",
-          "Ukraine conflict"
+          "Middle East",
+          "Hezbollah"
         ],
-        "summary": "Russian missile strikes hit Kyiv following the end of the Christmas truce, killing one person."
-      },
-      {
-        "keywords": [
-          "Politics",
-          "Severe weather"
-        ],
-        "summary": "A powerful nor'easter threatens holiday travel as millions face flood alerts across the United States."
+        "summary": "Israel killed Hezbollah's military chief in Lebanon, escalating regional conflict and threatening further retaliation."
       },
       {
         "keywords": [
           "Business",
-          "Data breach"
+          "Retirement",
+          "Student Loans"
         ],
-        "summary": "A security breach at payment processor Nexi exposed sensitive financial data from thousands of transactions."
+        "summary": "Millions of older Americans face lifelong debt burdens as retirement security becomes increasingly out of reach."
       },
       {
         "keywords": [
-          "Technology",
-          "Artificial intelligence"
+          "Tech",
+          "Artificial Intelligence",
+          "Semiconductors"
         ],
-        "summary": "Workers are adapting their career paths to find roles that remain resilient against automation."
+        "summary": "Micron is heavily investing in physical artificial intelligence hardware, betting on massive enterprise growth by 2030."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Weather",
+          "Maryland"
+        ],
+        "summary": "A powerful nor'easter threatens severe flooding along the Mid-Atlantic coast, disrupting travel and local infrastructure."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box office"
+          "Television",
+          "Harry Potter"
         ],
-        "summary": "Avengers: Doomsday maintained the top box office spot while Jumanji 3 delivered a strong opening day."
+        "summary": "Recent audience ratings for the latest franchise content match historical highs, proving enduring popularity among viewers."
       },
       {
         "keywords": [
           "Sports",
-          "NFL football"
+          "NFL",
+          "Vikings"
         ],
-        "summary": "Coach Sean McVay took full accountability for a critical fourth-down play call in the Rams' loss."
+        "summary": "Kirk Cousins faced heavy criticism after a costly late interception delayed the Vikings' playoff qualification."
       }
     ]
   },
@@ -70,7 +76,7 @@
         "name": "Nasdaq",
         "symbol": "^IXIC",
         "price": 25187.15,
-        "changePct": 0.6320157970587983
+        "changePct": 0.6318670342402871
       },
       {
         "region": "Europe",
@@ -112,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+        "joke": "Oysters hate to give away their pearls because they are shellfish.",
         "source": "JokeAPI"
       },
       {
-        "joke": "The generation of random numbers is too important to be left to chance.",
+        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "cat-nap",
-    "title": "Cat nap",
-    "glossZh": "“小睡” 或 “打盹”。",
-    "interpretationEn": "This phrase originates from the behavior of cats. Cats are known to take short, relaxed naps at various times of the day. Similar to this quick and simple form of rest, the idiom is used to describe a short sleep or nap that helps a person quickly restore energy.",
-    "interpretationZh": "这个短语来源于猫的习性。猫经常会在一天中的任何时间进行短暂的、轻松的小睡。与猫的这种快速、简单的休息方式类似，这个 idiom 用来描述人类的短暂小憩。通常它指的是一种短时间的睡眠，能够迅速恢复能量。",
+    "id": "real-mccoy",
+    "title": "Real McCoy",
+    "glossZh": "“正牌货” 或 “真品”。",
+    "interpretationEn": "There are various theories about the origin of this phrase, one famous version dates back to a 19th-century Scottish illegal whiskey dealer case involving quality assurance marks. To distinguish genuine high-quality liquor from fakes, people began using this mark. This gradually evolved into the phrase “Real McCoy,” used to indicate genuine, unadulterated items or people.",
+    "interpretationZh": "这个短语的起源众说纷纭，但其中一个著名的说法是，源于 19 世纪苏格兰非法酿酒商件案的标记。为了区分其他冒牌酒，人们开始用这个标记代表真正高质量的酒。这种标记逐渐演变成了 “<em>Real McCoy</em>” 这个短语，用来表示真品、原版没有掺假的物品或人。",
     "examples": [
       {
-        "en": "I took a quick <em>cat nap</em> during my lunch break.",
-        "zh": "我在午休时间打了个盹。"
+        "en": "This vintage watch is the <em>Real McCoy</em>, not a replica.",
+        "zh": "这只古董手表是正牌货，不是仿制品。"
       },
       {
-        "en": "She always feels rejuvenated after a short <em>cat nap</em>.",
-        "zh": "她每次小睡一会儿后总会感觉精力充沛。"
+        "en": "When it comes to Italian pizza, this restaurant serves the <em>Real McCoy</em>.",
+        "zh": "说到意大利披萨，这家餐厅提供的是真品。"
       },
       {
-        "en": "After a <em>cat nap</em>, I can focus better in the afternoon.",
-        "zh": "打个盹儿后，我下午会更能集中注意力。"
+        "en": "She wanted an authentic experience, the <em>Real McCoy</em>, not just a touristy version.",
+        "zh": "她想要的是一次真实的体验，不是一个商业化的版本。"
       }
     ]
   },
@@ -146,36 +152,36 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Frank Swift",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e5/Frank_Swift.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "English footballer",
-        "extract": "Frank Victor Swift was an English footballer, who played as a goalkeeper for Manchester City and England. After starting his career with Fleetwood, near his hometown of Blackpool, in 1932 he was signed by First Division Manchester City, with whom he played his entire professional career.",
-        "born": 1913,
+        "name": "Jay Ellis",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jay_Ellis_Sundance_2024_Cropped_%28cropped%29.jpg/330px-Jay_Ellis_Sundance_2024_Cropped_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actor (born 1981)",
+        "extract": "Wendell Ramone \"Jay\" Ellis Jr. is an American actor. In 2013, Ellis received his first major role on BET's series The Game. His role as Martin \"Lawrence\" Walker in the HBO series Insecure (2016–2021), earned him an NAACP Image Award for Outstanding Actor in a Comedy Series. He later starred in the horror film Escape Room (2019) and appeared in Top Gun: Maverick (2022).",
+        "born": 1981,
         "highlights": [
-          "Goalkeeper for Manchester City and England",
-          "Played his entire professional career for Manchester City"
+          "Starred in HBO's series Insecure",
+          "Won an NAACP Image Award",
+          "Appeared in Top Gun: Maverick"
         ]
       },
       {
-        "name": "Raja Pervez Ashraf",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Raja_Pervez_Ashraf.jpg/330px-Raja_Pervez_Ashraf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Pakistani politician (born 1950)",
-        "extract": "Raja Pervez Ashraf is a Pakistani politician, businessman and agriculturist who served as the 17th prime minister of Pakistan from June 2012 to March 2013 and as the Speaker of the National Assembly from April 2022 to March 2024. Ashraf was a member of the National Assembly of Pakistan from NA-58 (Rawalpindi-II). He has also served as the Senior Vice President of the Pakistan Democratic Movement (PDM), an alliance of political parties opposed to Imran Khan's PTI party.",
-        "born": 1950,
+        "name": "Philipp Julius, Duke of Pomerania",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/PhilippJulius1750.JPG/330px-PhilippJulius1750.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Duke of Pomerania-Wolgast",
+        "extract": "Philipp Julius was duke of Pomerania in the Teilherzogtum Pomerania-Wolgast from 1592 to 1625.",
+        "born": 1584,
         "highlights": [
-          "Served as the 17th prime minister of Pakistan",
-          "Speaker of the National Assembly from 2022 to 2024"
+          "Duke of Pomerania-Wolgast from 1592 to 1625"
         ]
       },
       {
-        "name": "Tim Legler",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cavs_Fan_Fest_%2827077662426%29.jpg/330px-Cavs_Fan_Fest_%2827077662426%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American basketball player (born 1966)",
-        "extract": "Timothy Eugene Legler, nicknamed \"Legs\", is an American former professional basketball player who played in the National Basketball Association (NBA). He is currently an ESPN basketball analyst and co-host/analyst on SiriusXM NBA Radio.",
-        "born": 1966,
+        "name": "Dave Marr",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Dave_Marr_signature.jpg/330px-Dave_Marr_signature.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American professional golfer (1933–1997)",
+        "extract": "David Francis Marr Jr. was an American professional golfer and sportscaster, best known for winning the 1965 PGA Championship.",
+        "born": 1933,
         "highlights": [
-          "Former professional basketball player in the NBA",
-          "Currently serves as an ESPN basketball analyst"
+          "American professional golfer and sportscaster",
+          "Won the 1965 PGA Championship"
         ]
       }
     ]
