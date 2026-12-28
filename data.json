@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T22:45:35.352Z",
+  "generatedAt": "2026-12-28T23:11:54.910Z",
   "weather": {
     "location": "New York City",
-    "tempC": 4.5,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 8.3,
-    "lowC": 0.6,
-    "rainChance": 13
+    "tempC": 6.9,
+    "condition": "Rain",
+    "code": 63,
+    "highC": 7.4,
+    "lowC": 4.7,
+    "rainChance": 100
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Ukraine",
-          "Russia"
+          "Russia",
+          "Finland"
         ],
-        "summary": "Russian attacks killed ten people in Ukraine as ongoing drone incursions escalated regional security concerns."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Taiwan",
-          "Semiconductors"
-        ],
-        "summary": "Trump warned that a Chinese invasion of Taiwan is inevitable following new congressional chip legislation."
+        "summary": "President Putin admitted a Russian missile crossed into Finland due to a technical fault, easing immediate tensions."
       },
       {
         "keywords": [
           "US/Politics",
           "Weather",
-          "Nor'easter"
+          "East Coast"
         ],
-        "summary": "A powerful nor'easter threatens millions of residents with severe coastal flooding, heavy snow, and damaging winds."
+        "summary": "A severe bomb cyclone nor'easter battered the East Coast, causing multiple fatalities and widespread travel disruptions."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Markets",
+          "Wall Street"
+        ],
+        "summary": "Wall Street closed lower as escalating geopolitical tensions and conflict concerns dampened investor risk appetite."
       },
       {
         "keywords": [
           "Tech",
           "Apple",
-          "iPhone"
+          "Software"
         ],
-        "summary": "Rumors suggest Apple may finally introduce solid-state buttons on future iPhone models."
+        "summary": "A new cloud development tool now allows users to preview iPhone applications directly without needing a Mac computer."
       },
       {
         "keywords": [
           "Entertainment",
-          "Box Office",
-          "Avengers"
+          "Television",
+          "Harry Potter"
         ],
-        "summary": "Avengers: Doomsday successfully defended its box office lead against new theatrical releases Jumanji and Werwulf."
+        "summary": "The premiere of the new Harry Potter television series drew a record-breaking 46.8 million global viewers in three days."
       },
       {
         "keywords": [
           "Sports",
           "NFL",
-          "Commanders"
+          "Draft Order"
         ],
-        "summary": "The Commanders secured a dramatic game-winning touchdown against the Vikings using a rival team's play."
+        "summary": "The Miami Dolphins secured the inside track to the top overall pick in the upcoming NFL draft following a crucial loss."
       }
     ]
   },
@@ -68,22 +68,22 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7430.93,
-        "changePct": 0.7113969890654487
+        "price": 7418.97,
+        "changePct": -0.1609488987246554
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 25187.15,
-        "changePct": 0.6318670342402871
+        "price": 25090.63,
+        "changePct": -0.38321128035526225
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6257.19,
-        "changePct": 1.36334992702125
+        "price": 6290.64,
+        "changePct": 0.5345850134005956
       },
       {
         "region": "Europe",
@@ -96,55 +96,55 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3557.737,
-        "changePct": -0.7250287410846752
+        "price": 3553.6697,
+        "changePct": -0.11431144171831775
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3902.842,
-        "changePct": -0.678406922000252
+        "price": 3899.9587,
+        "changePct": -0.0738846148100747
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22697.41,
-        "changePct": 0.4599110363600144
+        "price": 22383.55,
+        "changePct": -1.3828009451298653
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
         "source": "JokeAPI"
       },
       {
-        "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+        "joke": "The generation of random numbers is too important to be left to chance.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "head-in-the-clouds",
-    "title": "Head in the clouds",
-    "glossZh": "“心不在焉” 或 “不切实际”。",
-    "interpretationEn": "This phrase indicates someone is not paying attention or is daydreaming, rather than focusing on practical matters. The imagery for this idiom comes from the idea of a person standing with their head in the clouds, appearing disconnected from reality.",
-    "interpretationZh": "这个短语表示某人心思不集中，或者沉浸在自己的幻想与梦想之中，而不是着眼于现实问题。这个短语的意象来源于，想象一个人站在那里，但头却在云层中，显得与现实脱节。",
+    "id": "stab-someone-in-the-back",
+    "title": "Stab someone in the back",
+    "glossZh": "“在背后捅刀子” 或 “背叛某人”。",
+    "interpretationEn": "This phrase originated from ancient wars and crimes where an attacker would stab their opponent in the back to win or assassinate. In contemporary usage, it refers to someone betraying or harming another person who trusted them. It’s typically used between friends, coworkers, or business partners to denote severe acts of betrayal.",
+    "interpretationZh": "这个短语起源于古代战争和犯罪，其中攻击者为了取胜或暗杀，会从背后向对手捅刀子。现代用法则用来形容某人对原本信任他的人背后进行背叛或出卖行为。通常在朋友、同事或商业伙伴之间使用，表示严重的背信弃义。",
     "examples": [
       {
-        "en": "He always has his <em>head in the clouds</em> during meetings.",
-        "zh": "他开会时总是心不在焉。"
+        "en": "I can’t believe he would <em>stab me in the back</em> after all we’ve been through.",
+        "zh": "我无法相信他在我们经历了这么多之后会在背后捅我一刀。"
       },
       {
-        "en": "She’s a dreamer with her <em>head in the clouds</em>, but she has great ideas.",
-        "zh": "她是个梦想家，虽然有点不切实际，但主意很棒。"
+        "en": "She pretended to be my friend, but ended up <em>stabbing me in the back</em>.",
+        "zh": "她假装是我的朋友，但最后却在背后捅了我一刀。"
       },
       {
-        "en": "You can’t have your <em>head in the clouds</em> if you want to succeed in business.",
-        "zh": "如果你想在生意上成功，就不能心不在焉。"
+        "en": "In the corporate world, you have to be careful of those who will <em>stab you in the back</em> for their own gain.",
+        "zh": "在职场上，你必须提防那些为了自己利益而在背后捅你刀子的人。"
       }
     ]
   },
@@ -152,37 +152,39 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Adil Rami",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Adil_Rami_in_2017.jpg/330px-Adil_Rami_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "French footballer (born 1985)",
-        "extract": "Adil Rami is a French former professional footballer who played as a centre-back.",
-        "born": 1985,
+        "name": "Adam Vinatieri",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rigoberto_Sanchez%2C_Adam_Vinatieri_%2844679700592%29_%28cropped%29.jpg/330px-Rigoberto_Sanchez%2C_Adam_Vinatieri_%2844679700592%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American football player (born 1972)",
+        "extract": "Adam Matthew Vinatieri is an American former professional football placekicker who played in the National Football League (NFL) for 24 seasons with the New England Patriots and Indianapolis Colts. Vinatieri is the NFL's all-time leading scorer at 2,673 points, in addition to holding the NFL records for field goals made (599), postseason points (238), and overtime field goals made (12). He is considered one of the greatest placekickers of all time.",
+        "born": 1972,
         "highlights": [
-          "French former professional footballer",
-          "Played as a centre-back"
+          "Played 24 NFL seasons",
+          "NFL's all-time leading scorer",
+          "Holds record for field goals made"
         ]
       },
       {
-        "name": "Duncan Ferguson",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Duncan_Ferguson%2C_November_2019.jpg/330px-Duncan_Ferguson%2C_November_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Scottish football manager and former player (born 1971)",
-        "extract": "Duncan Cowan Ferguson is a Scottish football manager and former player who is the head coach of NIFL Premiership club Glentoran.",
-        "born": 1971,
+        "name": "George FitzRoy, Duke of Northumberland",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/1stDukeOfNorthumberland.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "British Army general",
+        "extract": "Lieutenant-General George FitzRoy, Duke of Northumberland, KG, PC was the third and youngest illegitimate son of King Charles II of England by Barbara Villiers, Countess of Castlemaine ; he was the fifth of Charles's eight illegitimate sons. On 1 October 1674, he was created Earl of Northumberland, Baron of Pontefract (Yorkshire) and Viscount Falmouth (Cornwall). On 6 April 1683, he was created Duke of Northumberland. He was described as \"a most worthy man\", and as \"...a tall, Black-Man, like his father, the King.\" The same John Macky files described his half-sibling, Charles Lennox, Duke of Richmond as Black complexion, also like his father, King Charles II.",
+        "born": 1665,
         "highlights": [
-          "Scottish football manager and former player",
-          "Head coach of Glentoran"
+          "Illegitimate son of King Charles II",
+          "Created Earl of Northumberland in 1674",
+          "Created Duke of Northumberland in 1683"
         ]
       },
       {
-        "name": "Johannes Kepler",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/JKepler.jpg/330px-JKepler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German astronomer and mathematician (1571–1630)",
-        "extract": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, philosopher and music theorist. He is a key figure in the 17th-century Scientific Revolution, best known for his laws of planetary motion, and his books Astronomia nova, Harmonice Mundi, and Epitome Astronomiae Copernicanae. The variety and impact of his work made Kepler one of the founders and fathers of modern science, especially in astronomy and optics, but also due to his role in helping to formulate the scientific method. He has been described as the \"father of science fiction\" for his novel Somnium.",
-        "born": 1571,
+        "name": "Hildegard Knef",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hildegard_Knef_254-8439.jpg/330px-Hildegard_Knef_254-8439.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German actress (1925–2002)",
+        "extract": "Hildegard Frieda Albertine Knef; was an actress, singer, and writer from Ulm in Germany. She became a US citizen in 1950, but renewed her German citizenship in 2001.",
+        "born": 1925,
         "highlights": [
-          "Key figure in the Scientific Revolution",
-          "Formulated laws of planetary motion",
-          "Authored Astronomia nova and Harmonice Mundi"
+          "German actress, singer, and writer",
+          "Became a US citizen in 1950",
+          "Renewed her German citizenship in 2001"
         ]
       }
     ]
