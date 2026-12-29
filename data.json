@@ -1,66 +1,13 @@
 {
-  "generatedAt": "2026-12-28T23:11:54.910Z",
+  "generatedAt": "2026-12-29T02:09:00.983Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6.9,
+    "tempC": 5.5,
     "condition": "Rain",
     "code": 63,
     "highC": 7.4,
-    "lowC": 4.7,
+    "lowC": 3.6,
     "rainChance": 100
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Russia",
-          "Finland"
-        ],
-        "summary": "President Putin admitted a Russian missile crossed into Finland due to a technical fault, easing immediate tensions."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Weather",
-          "East Coast"
-        ],
-        "summary": "A severe bomb cyclone nor'easter battered the East Coast, causing multiple fatalities and widespread travel disruptions."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Markets",
-          "Wall Street"
-        ],
-        "summary": "Wall Street closed lower as escalating geopolitical tensions and conflict concerns dampened investor risk appetite."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Apple",
-          "Software"
-        ],
-        "summary": "A new cloud development tool now allows users to preview iPhone applications directly without needing a Mac computer."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Television",
-          "Harry Potter"
-        ],
-        "summary": "The premiere of the new Harry Potter television series drew a record-breaking 46.8 million global viewers in three days."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "NFL",
-          "Draft Order"
-        ],
-        "summary": "The Miami Dolphins secured the inside track to the top overall pick in the upcoming NFL draft following a crucial loss."
-      }
-    ]
   },
   "market": {
     "indices": [
@@ -96,55 +43,55 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3553.6697,
-        "changePct": -0.11431144171831775
+        "price": 3553.02,
+        "changePct": -0.01828250948589676
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3899.9587,
-        "changePct": -0.0738846148100747
+        "price": 3902.4617,
+        "changePct": 0.06418016683098982
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22383.55,
-        "changePct": -1.3828009451298653
+        "price": 22565.01,
+        "changePct": 0.8106846322410839
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
         "source": "JokeAPI"
       },
       {
-        "joke": "The generation of random numbers is too important to be left to chance.",
+        "joke": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "stab-someone-in-the-back",
-    "title": "Stab someone in the back",
-    "glossZh": "“在背后捅刀子” 或 “背叛某人”。",
-    "interpretationEn": "This phrase originated from ancient wars and crimes where an attacker would stab their opponent in the back to win or assassinate. In contemporary usage, it refers to someone betraying or harming another person who trusted them. It’s typically used between friends, coworkers, or business partners to denote severe acts of betrayal.",
-    "interpretationZh": "这个短语起源于古代战争和犯罪，其中攻击者为了取胜或暗杀，会从背后向对手捅刀子。现代用法则用来形容某人对原本信任他的人背后进行背叛或出卖行为。通常在朋友、同事或商业伙伴之间使用，表示严重的背信弃义。",
+    "id": "pull-yourself-together",
+    "title": "Pull yourself together",
+    "glossZh": "“冷静下来” 或 “振作起来”。",
+    "interpretationEn": "This phrase originates from the physical action of pulling scattered things together. Subsequently, it came to be used to describe someone gaining control over their emotions or mental state, typically in response to stress or difficulties. It means to become calm and regain composure and stability.",
+    "interpretationZh": "这个短语起源于物理上的动作，即将分散的东西拉在一起。后来，这个短语被用来表示一个人控制自己的情绪或心态，通常是在面对压力或困难时。就是说要清醒过来，重新整理自己的思绪并恢复冷静和理智。",
     "examples": [
       {
-        "en": "I can’t believe he would <em>stab me in the back</em> after all we’ve been through.",
-        "zh": "我无法相信他在我们经历了这么多之后会在背后捅我一刀。"
+        "en": "After hearing the bad news, he took a moment to <em>pull himself together</em> before continuing the presentation.",
+        "zh": "听到坏消息后，他花了一分钟时间让自己冷静下来，然后继续进行演讲。"
       },
       {
-        "en": "She pretended to be my friend, but ended up <em>stabbing me in the back</em>.",
-        "zh": "她假装是我的朋友，但最后却在背后捅了我一刀。"
+        "en": "She had a good cry but then decided to <em>pull herself together</em> and face the problem head-on.",
+        "zh": "她痛痛快快地哭了一场，但随后决定振作起来，直接面对问题。"
       },
       {
-        "en": "In the corporate world, you have to be careful of those who will <em>stab you in the back</em> for their own gain.",
-        "zh": "在职场上，你必须提防那些为了自己利益而在背后捅你刀子的人。"
+        "en": "You need to <em>pull yourself together</em> and start making decisions about your future.",
+        "zh": "你需要冷静下来，开始对你的未来做出决定。"
       }
     ]
   },
@@ -152,39 +99,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Adam Vinatieri",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rigoberto_Sanchez%2C_Adam_Vinatieri_%2844679700592%29_%28cropped%29.jpg/330px-Rigoberto_Sanchez%2C_Adam_Vinatieri_%2844679700592%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American football player (born 1972)",
-        "extract": "Adam Matthew Vinatieri is an American former professional football placekicker who played in the National Football League (NFL) for 24 seasons with the New England Patriots and Indianapolis Colts. Vinatieri is the NFL's all-time leading scorer at 2,673 points, in addition to holding the NFL records for field goals made (599), postseason points (238), and overtime field goals made (12). He is considered one of the greatest placekickers of all time.",
-        "born": 1972,
+        "name": "William Gaddis",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/William_Gaddis_1975.jpg/330px-William_Gaddis_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American novelist (1922–1998)",
+        "extract": "William Thomas Gaddis Jr. was an American novelist.\nThe first and longest of his five novels, The Recognitions, was named one of TIME magazine's 100 best novels from 1923 to 2005\nand two others, J R and A Frolic of His Own, won the annual U.S. National Book Award for Fiction.\nA collection of his essays was published posthumously as The Rush for Second Place (2002). The Letters of William Gaddis was published by Dalkey Archive Press in February 2013.",
+        "born": 1922,
         "highlights": [
-          "Played 24 NFL seasons",
-          "NFL's all-time leading scorer",
-          "Holds record for field goals made"
+          "Wrote five novels including The Recognitions",
+          "Won National Book Award for J R",
+          "Won National Book Award for A Frolic of His Own"
         ]
       },
       {
-        "name": "George FitzRoy, Duke of Northumberland",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/1stDukeOfNorthumberland.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "British Army general",
-        "extract": "Lieutenant-General George FitzRoy, Duke of Northumberland, KG, PC was the third and youngest illegitimate son of King Charles II of England by Barbara Villiers, Countess of Castlemaine ; he was the fifth of Charles's eight illegitimate sons. On 1 October 1674, he was created Earl of Northumberland, Baron of Pontefract (Yorkshire) and Viscount Falmouth (Cornwall). On 6 April 1683, he was created Duke of Northumberland. He was described as \"a most worthy man\", and as \"...a tall, Black-Man, like his father, the King.\" The same John Macky files described his half-sibling, Charles Lennox, Duke of Richmond as Black complexion, also like his father, King Charles II.",
-        "born": 1665,
+        "name": "Angela Scanlon",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Angela_Scanlon_at_BBC_Radio_2.jpg/330px-Angela_Scanlon_at_BBC_Radio_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Irish television presenter",
+        "extract": "Angela Marie Scanlon is an Irish television and radio presenter. She initially broadcast on Irish television, presenting a number of programmes on RTÉ including the documentary Oi Ginger! in 2014.",
+        "born": 1983,
         "highlights": [
-          "Illegitimate son of King Charles II",
-          "Created Earl of Northumberland in 1674",
-          "Created Duke of Northumberland in 1683"
+          "Irish television and radio presenter",
+          "Broadcasted on Irish television",
+          "Presented documentary Oi Ginger! in 2014"
         ]
       },
       {
-        "name": "Hildegard Knef",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hildegard_Knef_254-8439.jpg/330px-Hildegard_Knef_254-8439.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German actress (1925–2002)",
-        "extract": "Hildegard Frieda Albertine Knef; was an actress, singer, and writer from Ulm in Germany. She became a US citizen in 1950, but renewed her German citizenship in 2001.",
-        "born": 1925,
+        "name": "John Langdon Sibley",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/John_Langdon_Sibley_c._1858.jpg/330px-John_Langdon_Sibley_c._1858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "",
+        "extract": "John Langdon Sibley was the librarian of Harvard University from 1856 to 1877.",
+        "born": 1804,
         "highlights": [
-          "German actress, singer, and writer",
-          "Became a US citizen in 1950",
-          "Renewed her German citizenship in 2001"
+          "Librarian of Harvard University from 1856 to 1877"
         ]
       }
     ]
