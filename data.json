@@ -1,13 +1,60 @@
 {
-  "generatedAt": "2026-12-29T02:09:00.983Z",
+  "generatedAt": "2026-12-29T20:38:20.795Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.5,
-    "condition": "Rain",
-    "code": 63,
-    "highC": 7.4,
-    "lowC": 3.6,
-    "rainChance": 100
+    "tempC": 6,
+    "condition": "Drizzle",
+    "code": 53,
+    "highC": 6.8,
+    "lowC": 1.9,
+    "rainChance": 35
+  },
+  "hotTopics": {
+    "headline": "Today's news",
+    "topics": [
+      {
+        "keywords": [
+          "Business",
+          "AI Safety"
+        ],
+        "summary": "Tech leaders including Musk and Altman will testify before Congress on artificial intelligence safety regulations."
+      },
+      {
+        "keywords": [
+          "World",
+          "Middle East"
+        ],
+        "summary": "Hezbollah exploited the fall of Syria's Assad to loot weapons and recruit chemical weapons experts."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Cybersecurity"
+        ],
+        "summary": "A hacker breached Google's systems and stole core source code for the Gemini AI model."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Congress"
+        ],
+        "summary": "House Democrats plan a war powers vote to challenge recent military strikes authorized by Donald Trump."
+      },
+      {
+        "keywords": [
+          "World",
+          "Vatican"
+        ],
+        "summary": "The Vatican confirmed that a chow chow puppy has officially joined the household of Pope Leo."
+      },
+      {
+        "keywords": [
+          "Entertainment",
+          "Television"
+        ],
+        "summary": "Studio executive David Ellison praised the record-breaking debut performance of HBO's new Harry Potter series."
+      }
+    ]
   },
   "market": {
     "indices": [
@@ -15,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7418.97,
-        "changePct": -0.1609488987246554
+        "price": 7395.75,
+        "changePct": -0.3129814516031235
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 25090.63,
-        "changePct": -0.38321128035526225
+        "price": 24939.527,
+        "changePct": -0.602228800153694
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6290.64,
-        "changePct": 0.5345850134005956
+        "price": 6296.88,
+        "changePct": 0.09919499446796799
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10938,
-        "changePct": 0.2805434842400606
+        "price": 10945.47,
+        "changePct": 0.0682940208447554
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3553.02,
-        "changePct": -0.01828250948589676
+        "price": 3562.5017,
+        "changePct": 0.24853182050092837
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3902.4617,
-        "changePct": 0.06418016683098982
+        "price": 3912.007,
+        "changePct": 0.30893404076304515
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22565.01,
-        "changePct": 0.8106846322410839
+        "price": 22496.09,
+        "changePct": 0.5027799433065839
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
+        "joke": "\"We messed up the keming again guys.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "pull-yourself-together",
-    "title": "Pull yourself together",
-    "glossZh": "“冷静下来” 或 “振作起来”。",
-    "interpretationEn": "This phrase originates from the physical action of pulling scattered things together. Subsequently, it came to be used to describe someone gaining control over their emotions or mental state, typically in response to stress or difficulties. It means to become calm and regain composure and stability.",
-    "interpretationZh": "这个短语起源于物理上的动作，即将分散的东西拉在一起。后来，这个短语被用来表示一个人控制自己的情绪或心态，通常是在面对压力或困难时。就是说要清醒过来，重新整理自己的思绪并恢复冷静和理智。",
+    "id": "up-a-gum-tree",
+    "title": "Up a gum tree",
+    "glossZh": "“陷入困境” 或 “束手无策”。",
+    "interpretationEn": "This phrase originates from Australia and refers to animals trapped in a gum (<em>eucalyptus</em>) tree, feeling confused and unable to get down. Hence, “<em>up a gum tree</em>” is used metaphorically to describe people who are in trouble or stuck in a difficult situation with no solution in sight.",
+    "interpretationZh": "这个短语源自澳大利亚，特指在桉树（gum tree）上困住的小动物，当它们在树上时，会感到困惑和无法脱身。因此，用 “up a gum tree” 来比喻人们遇到了困难或陷入困境，无法找到解决的办法。",
     "examples": [
       {
-        "en": "After hearing the bad news, he took a moment to <em>pull himself together</em> before continuing the presentation.",
-        "zh": "听到坏消息后，他花了一分钟时间让自己冷静下来，然后继续进行演讲。"
+        "en": "After his car broke down in the middle of nowhere, he was really <em>up a gum tree</em>.",
+        "zh": "当他的车在偏僻的地方抛锚时，他真是陷入了困境。"
       },
       {
-        "en": "She had a good cry but then decided to <em>pull herself together</em> and face the problem head-on.",
-        "zh": "她痛痛快快地哭了一场，但随后决定振作起来，直接面对问题。"
+        "en": "When the project lost its funding, the whole team felt <em>up a gum tree</em>.",
+        "zh": "当项目失去资金支持时，整个团队都感到束手无策。"
       },
       {
-        "en": "You need to <em>pull yourself together</em> and start making decisions about your future.",
-        "zh": "你需要冷静下来，开始对你的未来做出决定。"
+        "en": "Without the right tools, the technician found himself <em>up a gum tree</em> trying to fix the problem.",
+        "zh": "没有合适的工具，这名技师发现自己在解决问题时束手无策。"
       }
     ]
   },
@@ -99,37 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "William Gaddis",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/William_Gaddis_1975.jpg/330px-William_Gaddis_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American novelist (1922–1998)",
-        "extract": "William Thomas Gaddis Jr. was an American novelist.\nThe first and longest of his five novels, The Recognitions, was named one of TIME magazine's 100 best novels from 1923 to 2005\nand two others, J R and A Frolic of His Own, won the annual U.S. National Book Award for Fiction.\nA collection of his essays was published posthumously as The Rush for Second Place (2002). The Letters of William Gaddis was published by Dalkey Archive Press in February 2013.",
-        "born": 1922,
+        "name": "Jane Levy",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jane_Levy_WonderCon_2013.jpg/330px-Jane_Levy_WonderCon_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American actress (born 1989)",
+        "extract": "Jane Colburn Levy is an American actress. After attending the Stella Adler Studio of Acting, she debuted as the original Mandy Milkovich on the Showtime comedy-drama Shameless (2011). Levy left Shameless following its first season to portray the lead of the ABC sitcom Suburgatory from 2011 to 2014.",
+        "born": 1989,
         "highlights": [
-          "Wrote five novels including The Recognitions",
-          "Won National Book Award for J R",
-          "Won National Book Award for A Frolic of His Own"
+          "Played Mandy Milkovich on Shameless",
+          "Starred in the sitcom Suburgatory"
         ]
       },
       {
-        "name": "Angela Scanlon",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Angela_Scanlon_at_BBC_Radio_2.jpg/330px-Angela_Scanlon_at_BBC_Radio_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Irish television presenter",
-        "extract": "Angela Marie Scanlon is an Irish television and radio presenter. She initially broadcast on Irish television, presenting a number of programmes on RTÉ including the documentary Oi Ginger! in 2014.",
-        "born": 1983,
+        "name": "Scott Leary",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/J_Scott_Leary_1906.png/330px-J_Scott_Leary_1906.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American swimmer (1881–1958)",
+        "extract": "John Scott Leary was an American freestyle swimmer who competed in the 1904 Summer Olympics in St. Louis, Missouri. He won a silver medal in the 50-yard freestyle and a bronze in the 100-yard freestyle. Leary is widely acclaimed for helping to introduce his use of the Australian crawl to American swimming spectators and competitors and for breaking the world record in the 100-yard swim in July, 1905, with a time of 60 seconds.",
+        "born": 1881,
         "highlights": [
-          "Irish television and radio presenter",
-          "Broadcasted on Irish television",
-          "Presented documentary Oi Ginger! in 2014"
+          "Won Olympic silver in 50-yard freestyle",
+          "Broke the 100-yard swim world record",
+          "Introduced the Australian crawl to Americans"
         ]
       },
       {
-        "name": "John Langdon Sibley",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/John_Langdon_Sibley_c._1858.jpg/330px-John_Langdon_Sibley_c._1858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "",
-        "extract": "John Langdon Sibley was the librarian of Harvard University from 1856 to 1877.",
-        "born": 1804,
+        "name": "Ethan Mbappé",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ethan_Mbapp%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "French footballer (born 2006)",
+        "extract": "Ethan Mbappé Lottin is a French professional footballer who plays as a right winger or midfielder for Ligue 1 club Lille.",
+        "born": 2006,
         "highlights": [
-          "Librarian of Harvard University from 1856 to 1877"
+          "French professional footballer",
+          "Plays as winger or midfielder for Lille"
         ]
       }
     ]
