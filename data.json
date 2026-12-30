@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T00:04:59.124Z",
+  "generatedAt": "2026-12-30T20:03:38.936Z",
   "weather": {
     "location": "New York City",
-    "tempC": 3.8,
-    "condition": "Drizzle",
-    "code": 53,
-    "highC": 6.8,
-    "lowC": 2.8,
-    "rainChance": 35
+    "tempC": 5.3,
+    "condition": "Snow",
+    "code": 73,
+    "highC": 6.6,
+    "lowC": -0.2,
+    "rainChance": 93
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,44 +15,44 @@
       {
         "keywords": [
           "World",
-          "Middle East"
+          "Ukraine Conflict"
         ],
-        "summary": "Hezbollah capitalized on the fall of Syria's Assad to loot weapons and recruit chemical weapons experts."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Foreign Policy"
-        ],
-        "summary": "The House will vote on a war powers resolution to limit presidential authority regarding military actions against Cuba."
+        "summary": "Russia launched a massive missile and drone attack across Ukraine as diplomatic pressure mounts for a negotiated settlement."
       },
       {
         "keywords": [
           "Business",
-          "Artificial Intelligence"
+          "Stock Market"
         ],
-        "summary": "Top artificial intelligence executives, including Elon Musk and Sam Altman, will face Congress as lawmakers push for stricter regulations."
+        "summary": "The Dow dropped over five hundred points following the release of Federal Reserve minutes that alarmed investors."
       },
       {
         "keywords": [
           "Tech",
-          "Apple"
+          "Artificial Intelligence"
         ],
-        "summary": "New details have emerged regarding future Apple hardware, including upcoming iPhone models."
+        "summary": "Rapid advancements in artificial intelligence are pushing some developers to abandon traditional software engineering entirely."
+      },
+      {
+        "keywords": [
+          "Business",
+          "Meta AI"
+        ],
+        "summary": "Meta AI Chief Alexandr Wang reportedly dismissed human intelligence while predicting that advanced systems will replace us."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Smart Gadgets"
+        ],
+        "summary": "Consumers experienced frequent hardware and software failures as smart device companies struggled with growing pains."
       },
       {
         "keywords": [
           "Sports",
-          "NBA"
+          "College Football"
         ],
-        "summary": "The Washington Wizards traded Anthony Davis to the Golden State Warriors in exchange for a package including Draymond Green."
-      },
-      {
-        "keywords": [
-          "Entertainment",
-          "Film"
-        ],
-        "summary": "Francesca Eastwood shared the final photograph she took of her father, legendary filmmaker Clint Eastwood."
+        "summary": "Analysts released final betting lines and predictions against the spread for the upcoming college football playoff quarterfinals."
       }
     ]
   },
@@ -62,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7393.4,
-        "changePct": -0.34465700764392654
+        "price": 7311.01,
+        "changePct": -1.114372277977648
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24936.332,
-        "changePct": -0.6149626374467381
+        "price": 24624.242,
+        "changePct": -1.251547340643364
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6296.88,
-        "changePct": 0.09919499446796799
+        "price": 6311.32,
+        "changePct": 0.22931991716531996
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10945.47,
-        "changePct": 0.0682940208447554
+        "price": 10948.63,
+        "changePct": 0.028870391129845085
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3562.5017,
-        "changePct": 0.24853182050092837
+        "price": 3583.569,
+        "changePct": 0.8413555563684835
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3912.007,
-        "changePct": 0.30893404076304515
+        "price": 3950.52,
+        "changePct": 0.9844818784833441
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22496.09,
-        "changePct": 0.5027799433065839
+        "price": 22723.81,
+        "changePct": 1.5199074322271788
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+        "joke": "My parents raised me as an only child, which really annoyed my younger brother.",
         "source": "JokeAPI"
       },
       {
-        "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
+        "joke": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "out-of-the-question",
-    "title": "Out of the question",
-    "glossZh": "“毫无可能” 或 “完全不可能”。",
-    "interpretationEn": "This phrase originated in the 18th century and was initially used to indicate that something could not be discussed because it was impossible. Over time, it evolved to describe things that are not possible or not feasible.",
-    "interpretationZh": "这个短语起源于 18 世纪，最初用于表示某件事无法进行讨论，因为它根本不可能实现。随着时间的推移，这个短语逐渐演变成用于描述那些不可能实现或不可行的事情。",
+    "id": "shape-up-or-ship-out",
+    "title": "Shape up or ship out",
+    "glossZh": "“改变表现或者被解雇” 或 “要么改进，要么走人”。",
+    "interpretationEn": "This phrase originates from naval terminology, where sailors were expected to improve their behavior or face being sent off the ship. In modern settings, it is commonly used in workplaces to imply that someone needs to improve their performance or risk being fired or removed from their position.",
+    "interpretationZh": "这个短语源自海军术语，原指水手必须提高表现否则会被赶下船。这一表达现在通常用于工作环境中，意指一个人需要改进表现，不然就可能面临解雇或者离开岗位。",
     "examples": [
       {
-        "en": "Having a picnic today is <em>out of the question</em> because of the rain.",
-        "zh": "由于下雨，今天去野餐是完全不可能的。"
+        "en": "The manager told the underperforming employee to <em>shape up or ship out</em>.",
+        "zh": "经理告诉表现不佳的员工要么改进，要么走人。"
       },
       {
-        "en": "Traveling abroad this year is <em>out of the question</em> given our budget.",
-        "zh": "鉴于我们的预算，今年出国旅行是完全不可能的。"
+        "en": "If you don’t start meeting deadlines, you’ll have to <em>shape up or ship out</em>.",
+        "zh": "如果你不能按时完成任务，你要么改进要么就得走人。"
       },
       {
-        "en": "Asking for another loan is <em>out of the question</em> after you just defaulted.",
-        "zh": "在你刚刚违约之后，再要求贷款是完全不可能的。"
+        "en": "<em>Shape up or ship out</em> is the new policy for all employees this year.",
+        "zh": "今年所有员工都要遵循 “要么改进，要么走人” 的新政策。"
       }
     ]
   },
@@ -146,37 +146,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Timité Bassori",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Timite_Bassori.jpg/330px-Timite_Bassori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Ivorian filmmaker, actor and writer",
-        "extract": "Timité Bassori is an Ivorian filmmaker, actor, and writer. His only feature-length film, The Woman with the Knife (1969), is considered a classic of African cinema.",
-        "born": 1933,
+        "name": "Vladimir Bukovsky",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Vladimir_Bukovsky_1987_%283x4_cropped%29.jpg/330px-Vladimir_Bukovsky_1987_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Russian-British human rights activist (1942–2019)",
+        "extract": "Vladimir Konstantinovich Bukovsky was a Soviet and Russian human rights activist and writer. From the late 1950s to the mid-1970s, he was a prominent figure in the Soviet dissident movement, well known at home and abroad. He spent a total of twelve years in the psychiatric prison-hospitals, labour camps, and prisons of the Soviet Union during Brezhnev's rule.",
+        "born": 1942,
         "highlights": [
-          "Ivorian filmmaker, actor, and writer",
-          "Directed the classic film The Woman with the Knife"
+          "Soviet and Russian human rights activist",
+          "Prominent figure in the dissident movement",
+          "Spent twelve years in Soviet prisons and camps"
         ]
       },
       {
-        "name": "Helge Ingstad",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/ae/Helge_Ingstad_%281932%29.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Norwegian explorer (1899–2001)",
-        "extract": "Helge Marcus Ingstad was a Norwegian explorer. In 1960, after mapping some Norse settlements, Ingstad and his wife archaeologist Anne Stine Ingstad found remnants of a Viking settlement in L'Anse aux Meadows in the province of Newfoundland in Canada. They were thus the first to prove conclusively that the Icelandic/Greenlandic Norsemen such as Leif Erickson had found a way across the Atlantic Ocean to North America, roughly 500 years before Christopher Columbus and John Cabot. He also thought that the mysterious disappearance of the Greenland Norse Settlements in the 14th and 15th centuries could be explained by their emigration to North America.",
-        "born": 1899,
+        "name": "Clive Bunker",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Clive_Bunker.jpg/330px-Clive_Bunker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "English rock drummer",
+        "extract": "Clive William Bunker is an English rock drummer. He is best known as the original drummer of Jethro Tull, playing in the band from 1967 until 1971. Never a self-professed technical drummer, Bunker engaged with the essence of blues and rock 'n' roll, influenced by Ginger Baker and Mitch Mitchell. He was also inspired by Buddy Rich and The Hollies' Bobby Elliott.",
+        "born": 1946,
         "highlights": [
-          "Norwegian explorer who mapped Norse settlements",
-          "Discovered Viking settlement in L'Anse aux Meadows",
-          "Proved Norsemen reached North America before Columbus"
+          "English rock drummer",
+          "Original drummer of Jethro Tull from 1967 to 1971"
         ]
       },
       {
-        "name": "Randall Azofeifa",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Randall_Azofeifa.jpg/330px-Randall_Azofeifa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Costa Rican footballer (born 1984)",
-        "extract": "Randall Azofeifa Corrales is a Costa Rican former footballer who played as a midfielder.",
-        "born": 1984,
+        "name": "Elmira Minita Gordon",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/8/85/Elmira_Minita_Gordon.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Governor-General of Belize from 1981 to 1993",
+        "extract": "Dame Elmira Minita Gordon was a Belizean educator, psychologist and politician; she served as the first governor general of Belize from its independence in 1981 until 1993. She was the first Belizean to receive a doctorate in psychology. She is one of the few \"double dames\", having received damehoods in two separate orders: the Order of St Michael and St George and the Royal Victorian Order.",
+        "born": 1930,
         "highlights": [
-          "Costa Rican former professional footballer",
-          "Played as a midfielder"
+          "First governor general of Belize from 1981 to 1993",
+          "First Belizean to receive a psychology doctorate",
+          "Rare double dame in two separate orders"
         ]
       }
     ]
