@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T20:38:20.795Z",
+  "generatedAt": "2026-12-30T00:04:59.124Z",
   "weather": {
     "location": "New York City",
-    "tempC": 6,
+    "tempC": 3.8,
     "condition": "Drizzle",
     "code": 53,
     "highC": 6.8,
-    "lowC": 1.9,
+    "lowC": 2.8,
     "rainChance": 35
   },
   "hotTopics": {
@@ -14,45 +14,45 @@
     "topics": [
       {
         "keywords": [
-          "Business",
-          "AI Safety"
-        ],
-        "summary": "Tech leaders including Musk and Altman will testify before Congress on artificial intelligence safety regulations."
-      },
-      {
-        "keywords": [
           "World",
           "Middle East"
         ],
-        "summary": "Hezbollah exploited the fall of Syria's Assad to loot weapons and recruit chemical weapons experts."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Cybersecurity"
-        ],
-        "summary": "A hacker breached Google's systems and stole core source code for the Gemini AI model."
+        "summary": "Hezbollah capitalized on the fall of Syria's Assad to loot weapons and recruit chemical weapons experts."
       },
       {
         "keywords": [
           "US/Politics",
-          "Congress"
+          "Foreign Policy"
         ],
-        "summary": "House Democrats plan a war powers vote to challenge recent military strikes authorized by Donald Trump."
+        "summary": "The House will vote on a war powers resolution to limit presidential authority regarding military actions against Cuba."
       },
       {
         "keywords": [
-          "World",
-          "Vatican"
+          "Business",
+          "Artificial Intelligence"
         ],
-        "summary": "The Vatican confirmed that a chow chow puppy has officially joined the household of Pope Leo."
+        "summary": "Top artificial intelligence executives, including Elon Musk and Sam Altman, will face Congress as lawmakers push for stricter regulations."
+      },
+      {
+        "keywords": [
+          "Tech",
+          "Apple"
+        ],
+        "summary": "New details have emerged regarding future Apple hardware, including upcoming iPhone models."
+      },
+      {
+        "keywords": [
+          "Sports",
+          "NBA"
+        ],
+        "summary": "The Washington Wizards traded Anthony Davis to the Golden State Warriors in exchange for a package including Draymond Green."
       },
       {
         "keywords": [
           "Entertainment",
-          "Television"
+          "Film"
         ],
-        "summary": "Studio executive David Ellison praised the record-breaking debut performance of HBO's new Harry Potter series."
+        "summary": "Francesca Eastwood shared the final photograph she took of her father, legendary filmmaker Clint Eastwood."
       }
     ]
   },
@@ -62,15 +62,15 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7395.75,
-        "changePct": -0.3129814516031235
+        "price": 7393.4,
+        "changePct": -0.34465700764392654
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24939.527,
-        "changePct": -0.602228800153694
+        "price": 24936.332,
+        "changePct": -0.6149626374467381
       },
       {
         "region": "Europe",
@@ -112,33 +112,33 @@
   "joke": {
     "items": [
       {
-        "joke": "\"We messed up the keming again guys.\"",
+        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
+        "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "up-a-gum-tree",
-    "title": "Up a gum tree",
-    "glossZh": "“陷入困境” 或 “束手无策”。",
-    "interpretationEn": "This phrase originates from Australia and refers to animals trapped in a gum (<em>eucalyptus</em>) tree, feeling confused and unable to get down. Hence, “<em>up a gum tree</em>” is used metaphorically to describe people who are in trouble or stuck in a difficult situation with no solution in sight.",
-    "interpretationZh": "这个短语源自澳大利亚，特指在桉树（gum tree）上困住的小动物，当它们在树上时，会感到困惑和无法脱身。因此，用 “up a gum tree” 来比喻人们遇到了困难或陷入困境，无法找到解决的办法。",
+    "id": "out-of-the-question",
+    "title": "Out of the question",
+    "glossZh": "“毫无可能” 或 “完全不可能”。",
+    "interpretationEn": "This phrase originated in the 18th century and was initially used to indicate that something could not be discussed because it was impossible. Over time, it evolved to describe things that are not possible or not feasible.",
+    "interpretationZh": "这个短语起源于 18 世纪，最初用于表示某件事无法进行讨论，因为它根本不可能实现。随着时间的推移，这个短语逐渐演变成用于描述那些不可能实现或不可行的事情。",
     "examples": [
       {
-        "en": "After his car broke down in the middle of nowhere, he was really <em>up a gum tree</em>.",
-        "zh": "当他的车在偏僻的地方抛锚时，他真是陷入了困境。"
+        "en": "Having a picnic today is <em>out of the question</em> because of the rain.",
+        "zh": "由于下雨，今天去野餐是完全不可能的。"
       },
       {
-        "en": "When the project lost its funding, the whole team felt <em>up a gum tree</em>.",
-        "zh": "当项目失去资金支持时，整个团队都感到束手无策。"
+        "en": "Traveling abroad this year is <em>out of the question</em> given our budget.",
+        "zh": "鉴于我们的预算，今年出国旅行是完全不可能的。"
       },
       {
-        "en": "Without the right tools, the technician found himself <em>up a gum tree</em> trying to fix the problem.",
-        "zh": "没有合适的工具，这名技师发现自己在解决问题时束手无策。"
+        "en": "Asking for another loan is <em>out of the question</em> after you just defaulted.",
+        "zh": "在你刚刚违约之后，再要求贷款是完全不可能的。"
       }
     ]
   },
@@ -146,37 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Jane Levy",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jane_Levy_WonderCon_2013.jpg/330px-Jane_Levy_WonderCon_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American actress (born 1989)",
-        "extract": "Jane Colburn Levy is an American actress. After attending the Stella Adler Studio of Acting, she debuted as the original Mandy Milkovich on the Showtime comedy-drama Shameless (2011). Levy left Shameless following its first season to portray the lead of the ABC sitcom Suburgatory from 2011 to 2014.",
-        "born": 1989,
+        "name": "Timité Bassori",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Timite_Bassori.jpg/330px-Timite_Bassori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Ivorian filmmaker, actor and writer",
+        "extract": "Timité Bassori is an Ivorian filmmaker, actor, and writer. His only feature-length film, The Woman with the Knife (1969), is considered a classic of African cinema.",
+        "born": 1933,
         "highlights": [
-          "Played Mandy Milkovich on Shameless",
-          "Starred in the sitcom Suburgatory"
+          "Ivorian filmmaker, actor, and writer",
+          "Directed the classic film The Woman with the Knife"
         ]
       },
       {
-        "name": "Scott Leary",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/J_Scott_Leary_1906.png/330px-J_Scott_Leary_1906.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American swimmer (1881–1958)",
-        "extract": "John Scott Leary was an American freestyle swimmer who competed in the 1904 Summer Olympics in St. Louis, Missouri. He won a silver medal in the 50-yard freestyle and a bronze in the 100-yard freestyle. Leary is widely acclaimed for helping to introduce his use of the Australian crawl to American swimming spectators and competitors and for breaking the world record in the 100-yard swim in July, 1905, with a time of 60 seconds.",
-        "born": 1881,
+        "name": "Helge Ingstad",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/ae/Helge_Ingstad_%281932%29.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Norwegian explorer (1899–2001)",
+        "extract": "Helge Marcus Ingstad was a Norwegian explorer. In 1960, after mapping some Norse settlements, Ingstad and his wife archaeologist Anne Stine Ingstad found remnants of a Viking settlement in L'Anse aux Meadows in the province of Newfoundland in Canada. They were thus the first to prove conclusively that the Icelandic/Greenlandic Norsemen such as Leif Erickson had found a way across the Atlantic Ocean to North America, roughly 500 years before Christopher Columbus and John Cabot. He also thought that the mysterious disappearance of the Greenland Norse Settlements in the 14th and 15th centuries could be explained by their emigration to North America.",
+        "born": 1899,
         "highlights": [
-          "Won Olympic silver in 50-yard freestyle",
-          "Broke the 100-yard swim world record",
-          "Introduced the Australian crawl to Americans"
+          "Norwegian explorer who mapped Norse settlements",
+          "Discovered Viking settlement in L'Anse aux Meadows",
+          "Proved Norsemen reached North America before Columbus"
         ]
       },
       {
-        "name": "Ethan Mbappé",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ethan_Mbapp%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "French footballer (born 2006)",
-        "extract": "Ethan Mbappé Lottin is a French professional footballer who plays as a right winger or midfielder for Ligue 1 club Lille.",
-        "born": 2006,
+        "name": "Randall Azofeifa",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Randall_Azofeifa.jpg/330px-Randall_Azofeifa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Costa Rican footballer (born 1984)",
+        "extract": "Randall Azofeifa Corrales is a Costa Rican former footballer who played as a midfielder.",
+        "born": 1984,
         "highlights": [
-          "French professional footballer",
-          "Plays as winger or midfielder for Lille"
+          "Costa Rican former professional footballer",
+          "Played as a midfielder"
         ]
       }
     ]
