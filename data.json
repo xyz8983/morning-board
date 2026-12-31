@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T20:24:45.887Z",
+  "generatedAt": "2026-12-31T23:58:34.846Z",
   "weather": {
     "location": "New York City",
-    "tempC": 7.7,
+    "tempC": 2.9,
     "condition": "Overcast",
     "code": 3,
-    "highC": 7.7,
+    "highC": 8.4,
     "lowC": -0.9,
     "rainChance": 0
   },
@@ -15,44 +15,50 @@
       {
         "keywords": [
           "World",
-          "Ukraine War"
+          "Ukraine",
+          "Military"
         ],
-        "summary": "Ukraine claims strategic battlefield gains as Russian advances continue to stall."
+        "summary": "Ukraine launched its largest counteroffensive of the year, marking a critical turning point in the ongoing conflict."
+      },
+      {
+        "keywords": [
+          "US/Politics",
+          "Tariffs",
+          "Auto Industry"
+        ],
+        "summary": "President Trump announced a 35 percent tariff on Canadian cars and auto parts, threatening cross-border trade."
       },
       {
         "keywords": [
           "Business",
-          "Tariffs"
+          "Economy",
+          "Interest Rates"
         ],
-        "summary": "Trump announced unexpected copper tariffs, causing the Dow to drop 500 points in the final trading session of 2026."
-      },
-      {
-        "keywords": [
-          "US Politics",
-          "Cybersecurity"
-        ],
-        "summary": "Virginia declared a state of emergency and deployed the National Guard to respond to ongoing cyberattacks."
+        "summary": "The US benchmark yield is ending the year at a 25-year peak, signaling continued high borrowing costs."
       },
       {
         "keywords": [
           "Tech",
-          "Cybersecurity"
+          "Cybersecurity",
+          "Apple"
         ],
-        "summary": "Security researchers warn that hackers are actively weaponizing newly discovered iOS vulnerabilities."
+        "summary": "Security experts warn that millions of iPhones are currently vulnerable to hackers, requiring immediate user updates."
       },
       {
         "keywords": [
-          "Business",
-          "Entertainment"
+          "US/Politics",
+          "Diplomacy",
+          "UN"
         ],
-        "summary": "A24 expanded its theatrical footprint by purchasing a movie theater in Los Angeles."
+        "summary": "Donald Trump named Lee Zeldin as the new United States ambassador to the United Nations."
       },
       {
         "keywords": [
           "Sports",
-          "NFL"
+          "NFL",
+          "Ravens Bengals"
         ],
-        "summary": "The Falcons released James Pearce Jr. following a physical altercation that injured a teammate."
+        "summary": "Football pundits share critical predictions for the upcoming high-stakes matchup between the Ravens and Bengals."
       }
     ]
   },
@@ -62,15 +68,15 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7262.54,
-        "changePct": -0.9397880907434234
+        "price": 7265.61,
+        "changePct": -0.8979136431587782
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24483.623,
-        "changePct": -0.995539069474752
+        "price": 24493.168,
+        "changePct": -0.9569419394837351
       },
       {
         "region": "Europe",
@@ -112,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
         "source": "JokeAPI"
       },
       {
-        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+        "joke": "My husband and I were happy for 20 years. And then we met.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "there-are-clouds-on-the-horizon",
-    "title": "There are clouds on the horizon",
-    "glossZh": "“乌云压境” 或 “前景不妙”。",
-    "interpretationEn": "This phrase originates from the image of clouds appearing on the horizon, signifying an impending storm. Within this context, the phrase is used to describe signs of potential problems or difficulties in the future. It is often employed to convey concerns or foresight about potential issues or crises in the near future.",
-    "interpretationZh": "这个短语源自于乌云在地平线上出现的景象，意味着风暴即将来临。在此背景下，该短语被用来形容未来可能会出现问题或困难的迹象。它通常用于表达对未来某段时间内可能发生问题或危机的担忧或预感。",
+    "id": "get-it-through-your-head",
+    "title": "Get it through your head",
+    "glossZh": "“要记住” 或 “弄明白”。",
+    "interpretationEn": "This phrase is often used to emphasize that someone needs to understand a particular important concept or fact, especially when the person seems not to notice or accept the information. It carries a bit of a commanding tone and is frequently used to express a certain level of frustration with the other person’s repeated failure to comprehend.",
+    "interpretationZh": "这个短语通常用来强调一个人需要理解某个重要的概念或事实，尤其是在对方似乎没有注意到或接受这个信息的时候。它带有一点命令的语气，常常用于表达对对方反复不解的某种程度上的无奈。",
     "examples": [
       {
-        "en": "With the economy slowing down, there are clouds on the horizon for many businesses.",
-        "zh": "经济放缓意味着许多企业的前景不妙。"
+        "en": "You need to <em>get it through your head</em> that this is not a game!",
+        "zh": "你必须弄明白这不是一场游戏！"
       },
       {
-        "en": "The doctor’s serious tone made it clear that there are clouds on the horizon regarding his health.",
-        "zh": "医生严肃的语气显然预示着他的健康状况前景堪忧。"
+        "en": "Why can’t you <em>get it through your head</em> that you have to be on time?",
+        "zh": "为什么你就不能记住，你必须准时到达呢？"
       },
       {
-        "en": "Despite the current success, there are clouds on the horizon about the company’s future.",
-        "zh": "尽管目前很成功，但公司的未来前景不妙。"
+        "en": "<em>Get it through your head</em> that you need to study to pass the exam.",
+        "zh": "你要记住你需要学习才能通过考试。"
       }
     ]
   },
@@ -146,37 +152,38 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Gottfried August Bürger",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gottfried_August_B%C3%BCrger.jpg/330px-Gottfried_August_B%C3%BCrger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "German poet (1747–1794)",
-        "extract": "Gottfried August Bürger was a German poet. His most notable ballad, Lenore, found an audience beyond readers of the German language in an English and Russian adaptation and a French translation.",
-        "born": 1741,
+        "name": "The Rocket Summer",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bryce_The_Rocket_Summer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "Solo project of American singer-songwriter Bryce Avary",
+        "extract": "The Rocket Summer is the solo project of Bryce Avary, a multi-instrumentalist, singer-songwriter, and record producer based in Dallas–Fort Worth, Texas.",
+        "born": 1982,
         "highlights": [
-          "German poet known for the ballad Lenore"
+          "Solo project of Bryce Avary",
+          "Multi-instrumentalist, singer-songwriter, and producer",
+          "Based in Dallas-Fort Worth, Texas"
         ]
       },
       {
-        "name": "Jan Smit (singer)",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Jan_smit_wiki.jpg/330px-Jan_smit_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Musical artist",
-        "extract": "Jan Smit is a Dutch singer, television host, and actor. Smit mostly sings songs in the Dutch language, in a genre known as palingsound. In addition to his solo career, in 2015 Smit joined the schlager trio Klubbb3, and in 2017 the Toppers. As a TV presenter, he has worked on programs like the Beste Zangers and Sterren Muziekfeest op het Plein Since 1999, Smit has been serving as an ambassador for the SOS Children's Villages.",
-        "born": 1985,
+        "name": "Ludovic Blas",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Blas_asse_srfc_2425.png/330px-Blas_asse_srfc_2425.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Martiniquais footballer (born 1997)",
+        "extract": "Ludovic Régis Arsène Blas is a professional footballer who plays as a winger for Ligue 1 club Rennes. Born in mainland France, he represents Martinique internationally.",
+        "born": 1997,
         "highlights": [
-          "Dutch singer, television host, and actor",
-          "Member of Klubbb3 and the Toppers",
-          "Ambassador for the SOS Children's Villages"
+          "Professional footballer playing as a winger",
+          "Plays for Ligue 1 club Rennes",
+          "Represents Martinique internationally"
         ]
       },
       {
-        "name": "Jean-Pierre Rives",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Jean-Pierre_Rives_%281981%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "France international rugby union player (born 1952)",
-        "extract": "Jean-Pierre Rives is a French former rugby union player and visual artist.\n\"A cult figure in France\", according to the BBC, he came to epitomise the team's spirit and \"ultra-committed, guts-and-glory style of play\".\nHe won 59 caps for France – 34 of them as captain – and was inducted into the International Rugby Hall of Fame.\nAfter retiring from the sport, Rives concentrated entirely on his art.\nHe is both a painter and a sculptor, and exhibiting regularly at prominent public venues all over the globe. Rives was awarded the Order of the Legion of Honor and the National Order of Merit by the government of France.",
-        "born": 1952,
+        "name": "Eleonora Gonzaga, Duchess of Urbino",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Titian_-_Eleonora_Gonzaga_-_WGA22922.jpg/330px-Titian_-_Eleonora_Gonzaga_-_WGA22922.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Duchess of Urbino",
+        "extract": "Eleonora Gonzaga, Duchess of Urbino, also referred to colloquially as Leonora, was Duchess from 1509 till her death by marriage to Francesco Maria I della Rovere, duke of Urbino. The Duchess' recorded birthdate varies as either 31 December 1493, or 1492. Her date of death also varies as 1548, 1549, and 1570.",
+        "born": 1493,
         "highlights": [
-          "French former rugby union player and visual artist",
-          "Won 59 caps and captained the French team",
-          "Inducted into the International Rugby Hall of Fame"
+          "Duchess of Urbino from 1509",
+          "Married Francesco Maria I della Rovere"
         ]
       }
     ]
