@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T00:18:07.833Z",
+  "generatedAt": "2026-12-31T20:24:45.887Z",
   "weather": {
     "location": "New York City",
-    "tempC": 1.1,
-    "condition": "Snow",
-    "code": 73,
-    "highC": 7,
-    "lowC": -0.2,
-    "rainChance": 93
+    "tempC": 7.7,
+    "condition": "Overcast",
+    "code": 3,
+    "highC": 7.7,
+    "lowC": -0.9,
+    "rainChance": 0
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,44 @@
       {
         "keywords": [
           "World",
-          "Ukraine",
-          "Conflict"
+          "Ukraine War"
         ],
-        "summary": "Ukraine suffered a massive missile and drone strike just before a planned ceasefire, escalating regional tensions."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Cuba",
-          "Foreign Policy"
-        ],
-        "summary": "President Trump notified Congress of limited strikes on Cuba, prompting calls from the Pope for sincere dialogue."
+        "summary": "Ukraine claims strategic battlefield gains as Russian advances continue to stall."
       },
       {
         "keywords": [
           "Business",
-          "Economy",
-          "Federal Reserve"
+          "Tariffs"
         ],
-        "summary": "Federal Reserve minutes revealed a strong lean toward further rate hikes amid heightened inflation concerns."
+        "summary": "Trump announced unexpected copper tariffs, causing the Dow to drop 500 points in the final trading session of 2026."
+      },
+      {
+        "keywords": [
+          "US Politics",
+          "Cybersecurity"
+        ],
+        "summary": "Virginia declared a state of emergency and deployed the National Guard to respond to ongoing cyberattacks."
       },
       {
         "keywords": [
           "Tech",
-          "Sony",
-          "Artificial Intelligence"
+          "Cybersecurity"
         ],
-        "summary": "Sony updated its policy to use PlayStation player personal data for AI training, raising privacy concerns."
+        "summary": "Security researchers warn that hackers are actively weaponizing newly discovered iOS vulnerabilities."
       },
       {
         "keywords": [
-          "Entertainment",
-          "Film",
-          "Celebrity"
+          "Business",
+          "Entertainment"
         ],
-        "summary": "Dina Ruiz reflected on her marriage to Clint Eastwood as rare family photos emerged."
+        "summary": "A24 expanded its theatrical footprint by purchasing a movie theater in Los Angeles."
       },
       {
         "keywords": [
           "Sports",
-          "Football",
           "NFL"
         ],
-        "summary": "Packers player Zaire Franklin received a fine instead of a suspension following a controversial leg grab."
+        "summary": "The Falcons released James Pearce Jr. following a physical altercation that injured a teammate."
       }
     ]
   },
@@ -68,83 +62,83 @@
         "region": "US",
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7331.44,
-        "changePct": -0.8380447426082728
+        "price": 7262.54,
+        "changePct": -0.9397880907434234
       },
       {
         "region": "US",
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24729.818,
-        "changePct": -0.8281651046352737
+        "price": 24483.623,
+        "changePct": -0.995539069474752
       },
       {
         "region": "Europe",
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6311.32,
-        "changePct": 0.22931991716531996
+        "price": 6300.81,
+        "changePct": 0.062411861112174456
       },
       {
         "region": "Europe",
         "name": "FTSE 100",
         "symbol": "^FTSE",
-        "price": 10948.63,
-        "changePct": 0.028870391129845085
+        "price": 10960.29,
+        "changePct": 0.1064973425899101
       },
       {
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3583.569,
-        "changePct": 0.8413555563684835
+        "price": 3610.972,
+        "changePct": 1.360617543859655
       },
       {
         "region": "Asia",
         "name": "CSI 300",
         "symbol": "000300.SS",
-        "price": 3950.52,
-        "changePct": 0.9844818784833441
+        "price": 3985.797,
+        "changePct": 0.8929710519121545
       },
       {
         "region": "Asia",
         "name": "Hang Seng",
         "symbol": "^HSI",
-        "price": 22723.81,
-        "changePct": 1.5199074322271788
+        "price": 22773.48,
+        "changePct": 1.2330137223785502
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+        "joke": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "I'd tell you a joke about NAT but I would have to translate.",
+        "joke": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "red-flag",
-    "title": "Red flag",
-    "glossZh": "“红旗” 或 “危险信号”。",
-    "interpretationEn": "This phrase originates from the use of red flags in places like amusement parks or sporting arenas to signal danger or warning. Nowadays, the phrase is widely used in any context that requires vigilance and caution, indicating a potential problem or a warning that something might be wrong or harmful.",
-    "interpretationZh": "“<em>Red flag</em>” 的短语起源于游乐场或竞技场中用红旗表示危险或警告的做法。现在，这个短语广泛应用于任何需要警惕和注意的情况，用来指出潜在的问题或警告某事可能会有害或有危险。",
+    "id": "there-are-clouds-on-the-horizon",
+    "title": "There are clouds on the horizon",
+    "glossZh": "“乌云压境” 或 “前景不妙”。",
+    "interpretationEn": "This phrase originates from the image of clouds appearing on the horizon, signifying an impending storm. Within this context, the phrase is used to describe signs of potential problems or difficulties in the future. It is often employed to convey concerns or foresight about potential issues or crises in the near future.",
+    "interpretationZh": "这个短语源自于乌云在地平线上出现的景象，意味着风暴即将来临。在此背景下，该短语被用来形容未来可能会出现问题或困难的迹象。它通常用于表达对未来某段时间内可能发生问题或危机的担忧或预感。",
     "examples": [
       {
-        "en": "His sudden change in behavior was a major <em>red flag</em>.",
-        "zh": "他行为突然改变是一个重要的危险信号。"
+        "en": "With the economy slowing down, there are clouds on the horizon for many businesses.",
+        "zh": "经济放缓意味着许多企业的前景不妙。"
       },
       {
-        "en": "Poor financial records can be a significant <em>red flag</em> for investors.",
-        "zh": "不良的财务记录对投资者来说是一个显著的危险信号。"
+        "en": "The doctor’s serious tone made it clear that there are clouds on the horizon regarding his health.",
+        "zh": "医生严肃的语气显然预示着他的健康状况前景堪忧。"
       },
       {
-        "en": "If the job interview feels off, consider it a <em>red flag</em>.",
-        "zh": "如果面试感觉不对劲，视为一个危险信号。"
+        "en": "Despite the current success, there are clouds on the horizon about the company’s future.",
+        "zh": "尽管目前很成功，但公司的未来前景不妙。"
       }
     ]
   },
@@ -152,39 +146,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Kelvin Herrera",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kelvin_Herrera_on_May_25%2C_2012.jpg/330px-Kelvin_Herrera_on_May_25%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Dominican baseball player (born 1989)",
-        "extract": "Kelvin de Jesús Herrera Mercado is a Dominican former professional baseball pitcher. He played in Major League Baseball (MLB) for the Kansas City Royals from 2011 to 2018, Washington Nationals in 2018, and Chicago White Sox in 2019 and 2020. Herrera is a two-time MLB All-Star.",
-        "born": 1989,
+        "name": "Gottfried August Bürger",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gottfried_August_B%C3%BCrger.jpg/330px-Gottfried_August_B%C3%BCrger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "German poet (1747–1794)",
+        "extract": "Gottfried August Bürger was a German poet. His most notable ballad, Lenore, found an audience beyond readers of the German language in an English and Russian adaptation and a French translation.",
+        "born": 1741,
         "highlights": [
-          "Dominican former professional baseball pitcher",
-          "Played for MLB teams from 2011 to 2020",
-          "Two-time MLB All-Star"
+          "German poet known for the ballad Lenore"
         ]
       },
       {
-        "name": "George C. Marshall",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/General_George_C._Marshall%2C_official_military_photo%2C_1946_%28cropped%29%28c%29.JPEG/330px-General_George_C._Marshall%2C_official_military_photo%2C_1946_%28cropped%29%28c%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American politician and United States Army general (1880–1959)",
-        "extract": "George Catlett Marshall Jr. was an American military officer and diplomat. He rose through the United States Army to become Chief of Staff of the U.S. Army under presidents Franklin D. Roosevelt and Harry S. Truman, then served as Secretary of State and Secretary of Defense under Truman. Winston Churchill lauded Marshall as the \"organizer of victory\" for his leadership of the Allied victory in World War II. During the subsequent year, he unsuccessfully tried to prevent the continuation of the Chinese Civil War. As Secretary of State, Marshall advocated for a U.S. economic and political commitment to post-war European recovery, including the Marshall Plan that bore his name. In recognition of this work, he was awarded the Nobel Peace Prize in 1953, the only Army general ever to receive the honor.",
-        "born": 1880,
+        "name": "Jan Smit (singer)",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Jan_smit_wiki.jpg/330px-Jan_smit_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Musical artist",
+        "extract": "Jan Smit is a Dutch singer, television host, and actor. Smit mostly sings songs in the Dutch language, in a genre known as palingsound. In addition to his solo career, in 2015 Smit joined the schlager trio Klubbb3, and in 2017 the Toppers. As a TV presenter, he has worked on programs like the Beste Zangers and Sterren Muziekfeest op het Plein Since 1999, Smit has been serving as an ambassador for the SOS Children's Villages.",
+        "born": 1985,
         "highlights": [
-          "Chief of Staff of the U.S. Army",
-          "Served as U.S. Secretary of State and Defense",
-          "Awarded the Nobel Peace Prize in 1953"
+          "Dutch singer, television host, and actor",
+          "Member of Klubbb3 and the Toppers",
+          "Ambassador for the SOS Children's Villages"
         ]
       },
       {
-        "name": "Robert Goodwill",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Official_portrait_of_Rt_Hon_Robert_Goodwill_MP_crop_2.jpg/330px-Official_portrait_of_Rt_Hon_Robert_Goodwill_MP_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "British Conservative politician",
-        "extract": "Sir Robert Goodwill, PC is a British Conservative Party politician and farmer who served as a Member of Parliament (MP) for Scarborough and Whitby from 2005 to 2024. He was previously a Member of the European Parliament (MEP) for Yorkshire and the Humber. Goodwill served in Theresa May's government as Minister of State at the Home Office, the Department for Education, and the Department for Environment, Food and Rural Affairs.",
-        "born": 1956,
+        "name": "Jean-Pierre Rives",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Jean-Pierre_Rives_%281981%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "France international rugby union player (born 1952)",
+        "extract": "Jean-Pierre Rives is a French former rugby union player and visual artist.\n\"A cult figure in France\", according to the BBC, he came to epitomise the team's spirit and \"ultra-committed, guts-and-glory style of play\".\nHe won 59 caps for France – 34 of them as captain – and was inducted into the International Rugby Hall of Fame.\nAfter retiring from the sport, Rives concentrated entirely on his art.\nHe is both a painter and a sculptor, and exhibiting regularly at prominent public venues all over the globe. Rives was awarded the Order of the Legion of Honor and the National Order of Merit by the government of France.",
+        "born": 1952,
         "highlights": [
-          "British Conservative Party politician and farmer",
-          "MP for Scarborough and Whitby from 2005 to 2024",
-          "Served as Minister of State in multiple departments"
+          "French former rugby union player and visual artist",
+          "Won 59 caps and captained the French team",
+          "Inducted into the International Rugby Hall of Fame"
         ]
       }
     ]
