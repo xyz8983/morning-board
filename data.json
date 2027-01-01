@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T23:58:34.846Z",
+  "generatedAt": "2027-01-01T20:40:33.259Z",
   "weather": {
     "location": "New York City",
-    "tempC": 2.9,
+    "tempC": 5.9,
     "condition": "Overcast",
     "code": 3,
-    "highC": 8.4,
-    "lowC": -0.9,
-    "rainChance": 0
+    "highC": 6.7,
+    "lowC": -1.5,
+    "rainChance": 2
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Ukraine",
-          "Military"
+          "Smoking Ban",
+          "UK Law"
         ],
-        "summary": "Ukraine launched its largest counteroffensive of the year, marking a critical turning point in the ongoing conflict."
+        "summary": "Young people turning 18 in the UK will be permanently banned from ever buying cigarettes."
       },
       {
         "keywords": [
           "US/Politics",
-          "Tariffs",
-          "Auto Industry"
+          "Death Penalty",
+          "California"
         ],
-        "summary": "President Trump announced a 35 percent tariff on Canadian cars and auto parts, threatening cross-border trade."
+        "summary": "The California Supreme Court blocked Governor Newsom's bid to commute state death row sentences."
       },
       {
         "keywords": [
           "Business",
-          "Economy",
-          "Interest Rates"
+          "Nvidia",
+          "Stock Market"
         ],
-        "summary": "The US benchmark yield is ending the year at a 25-year peak, signaling continued high borrowing costs."
+        "summary": "Nvidia CEO Jensen Huang donated $126 million of company stock, signaling major philanthropic shifts."
       },
       {
         "keywords": [
           "Tech",
-          "Cybersecurity",
-          "Apple"
+          "Google",
+          "Pixel Phones"
         ],
-        "summary": "Security experts warn that millions of iPhones are currently vulnerable to hackers, requiring immediate user updates."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "Diplomacy",
-          "UN"
-        ],
-        "summary": "Donald Trump named Lee Zeldin as the new United States ambassador to the United Nations."
+        "summary": "Google is significantly increasing Pixel 11 prices by up to $350 for upcoming models."
       },
       {
         "keywords": [
           "Sports",
-          "NFL",
-          "Ravens Bengals"
+          "Rose Bowl",
+          "College Football"
         ],
-        "summary": "Football pundits share critical predictions for the upcoming high-stakes matchup between the Ravens and Bengals."
+        "summary": "The Rose Bowl was postponed to Saturday due to severe flooding rains in Pasadena."
+      },
+      {
+        "keywords": [
+          "World",
+          "Kashmir",
+          "Avalanche"
+        ],
+        "summary": "Severe weather and deep snow are severely hampering rescue operations at an Indian Kashmir avalanche site."
       }
     ]
   },
@@ -97,7 +97,7 @@
         "name": "SSE Composite",
         "symbol": "000001.SS",
         "price": 3610.972,
-        "changePct": 1.360617543859655
+        "changePct": 0.7646564738514956
       },
       {
         "region": "Asia",
@@ -111,40 +111,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22773.48,
-        "changePct": 1.2330137223785502
+        "changePct": 0.21862540596203228
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "My wife is really mad at the fact that I have no sense of direction.\nSo I packed up my stuff and right.",
+        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "My husband and I were happy for 20 years. And then we met.",
+        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "get-it-through-your-head",
-    "title": "Get it through your head",
-    "glossZh": "“要记住” 或 “弄明白”。",
-    "interpretationEn": "This phrase is often used to emphasize that someone needs to understand a particular important concept or fact, especially when the person seems not to notice or accept the information. It carries a bit of a commanding tone and is frequently used to express a certain level of frustration with the other person’s repeated failure to comprehend.",
-    "interpretationZh": "这个短语通常用来强调一个人需要理解某个重要的概念或事实，尤其是在对方似乎没有注意到或接受这个信息的时候。它带有一点命令的语气，常常用于表达对对方反复不解的某种程度上的无奈。",
+    "id": "pull-out-all-the-stops",
+    "title": "Pull out all the stops",
+    "glossZh": "“竭尽全力” 或 “不遗余力”。",
+    "interpretationEn": "This phrase originates from playing the pipe organ. There are many “<em>stops</em>” or controls on a pipe organ that can be pulled out to produce different sound effects. To “<em>pull out all the stops</em>” means to make the organ produce the fullest and richest sound possible. In contemporary usage, it means to do everything possible to achieve something or to go all-out.",
+    "interpretationZh": "这个短语源自管风琴的演奏。在演奏管风琴时，有许多 “拉杆” 或 “制音器”，可以控制不同的音响效果。把所有的制音器都拉出来，意思就是使管风琴发出最大和最丰富的声音。在现代用法中，“pull out all the stops” 意味着尽一切可能去完成某事或达到某个目标。",
     "examples": [
       {
-        "en": "You need to <em>get it through your head</em> that this is not a game!",
-        "zh": "你必须弄明白这不是一场游戏！"
+        "en": "We need to <em>pull out all the stops</em> to finish this project on time.",
+        "zh": "我们需要竭尽全力按时完成这个项目。"
       },
       {
-        "en": "Why can’t you <em>get it through your head</em> that you have to be on time?",
-        "zh": "为什么你就不能记住，你必须准时到达呢？"
+        "en": "For their wedding, they really <em>pulled out all the stops</em>.",
+        "zh": "为了他们的婚礼，他们真的不遗余力。"
       },
       {
-        "en": "<em>Get it through your head</em> that you need to study to pass the exam.",
-        "zh": "你要记住你需要学习才能通过考试。"
+        "en": "The company <em>pulled out all the stops</em> to impress the new clients.",
+        "zh": "公司竭尽全力给新客户留下深刻印象。"
       }
     ]
   },
@@ -152,38 +152,35 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "The Rocket Summer",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bryce_The_Rocket_Summer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "Solo project of American singer-songwriter Bryce Avary",
-        "extract": "The Rocket Summer is the solo project of Bryce Avary, a multi-instrumentalist, singer-songwriter, and record producer based in Dallas–Fort Worth, Texas.",
-        "born": 1982,
+        "name": "Anton Melik",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Anton_Melik_1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "",
+        "extract": "Anton Melik was a Slovene geographer.",
+        "born": 1890,
         "highlights": [
-          "Solo project of Bryce Avary",
-          "Multi-instrumentalist, singer-songwriter, and producer",
-          "Based in Dallas-Fort Worth, Texas"
+          "Slovene geographer"
         ]
       },
       {
-        "name": "Ludovic Blas",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Blas_asse_srfc_2425.png/330px-Blas_asse_srfc_2425.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Martiniquais footballer (born 1997)",
-        "extract": "Ludovic Régis Arsène Blas is a professional footballer who plays as a winger for Ligue 1 club Rennes. Born in mainland France, he represents Martinique internationally.",
-        "born": 1997,
+        "name": "Edward Joseph Hunkeler",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hunkeler.jpg/330px-Hunkeler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American prelate (1894–1970)",
+        "extract": "Edward Joseph Hunkeler was an American prelate of the Roman Catholic Church who served as bishop of the Diocese of Grand Island in Nebraska (1945–1951), and bishop and archbishop of the Archdiocese of Kansas City in Kansas (1951–1969).",
+        "born": 1894,
         "highlights": [
-          "Professional footballer playing as a winger",
-          "Plays for Ligue 1 club Rennes",
-          "Represents Martinique internationally"
+          "Bishop of Grand Island, Nebraska",
+          "Archbishop of Kansas City, Kansas"
         ]
       },
       {
-        "name": "Eleonora Gonzaga, Duchess of Urbino",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Titian_-_Eleonora_Gonzaga_-_WGA22922.jpg/330px-Titian_-_Eleonora_Gonzaga_-_WGA22922.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Duchess of Urbino",
-        "extract": "Eleonora Gonzaga, Duchess of Urbino, also referred to colloquially as Leonora, was Duchess from 1509 till her death by marriage to Francesco Maria I della Rovere, duke of Urbino. The Duchess' recorded birthdate varies as either 31 December 1493, or 1492. Her date of death also varies as 1548, 1549, and 1570.",
-        "born": 1493,
+        "name": "Larry L. King",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/LLK..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "bio": "American journalist (1929–2012)",
+        "extract": "Lawrence Leo King was an American playwright, journalist, and novelist, best remembered for his 1978 Tony Award-nominated play The Best Little Whorehouse in Texas, which became a long-running production on Broadway and was later turned into a feature film starring Burt Reynolds, Charles Durning, and Dolly Parton.",
+        "born": 1929,
         "highlights": [
-          "Duchess of Urbino from 1509",
-          "Married Francesco Maria I della Rovere"
+          "Playwright, journalist, and novelist",
+          "Wrote The Best Little Whorehouse in Texas"
         ]
       }
     ]
