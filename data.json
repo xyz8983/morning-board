@@ -1,66 +1,13 @@
 {
-  "generatedAt": "2027-01-02T00:26:40.668Z",
+  "generatedAt": "2027-01-02T18:51:28.602Z",
   "weather": {
     "location": "New York City",
-    "tempC": 1.9,
-    "condition": "Overcast",
-    "code": 3,
-    "highC": 6.7,
-    "lowC": -1.5,
-    "rainChance": 3
-  },
-  "hotTopics": {
-    "headline": "Today's news",
-    "topics": [
-      {
-        "keywords": [
-          "World",
-          "Middle East",
-          "Conflict"
-        ],
-        "summary": "The U.S. and Israel launched major military strikes against Iran, significantly escalating regional tensions."
-      },
-      {
-        "keywords": [
-          "World",
-          "UK",
-          "Public Health"
-        ],
-        "summary": "The UK enacted a generational smoking ban preventing anyone turning 18 this year from ever legally buying cigarettes."
-      },
-      {
-        "keywords": [
-          "US/Politics",
-          "California",
-          "Death Penalty"
-        ],
-        "summary": "California Governor Newsom commuted 167 death sentences before leaving office, seeking broader state-level judicial changes."
-      },
-      {
-        "keywords": [
-          "Business",
-          "Nvidia",
-          "Wall Street"
-        ],
-        "summary": "Nvidia shares hit low forward earnings valuations as Wall Street investor interest begins to cool."
-      },
-      {
-        "keywords": [
-          "Tech",
-          "Google",
-          "Hardware"
-        ],
-        "summary": "Google increased prices for the upcoming Pixel 11 lineup by up to 350 dollars due to rising component costs."
-      },
-      {
-        "keywords": [
-          "Sports",
-          "College Football",
-          "Rose Bowl"
-        ],
-        "summary": "Severe flooding and heavy rainfall forced the postponement of the Rose Bowl quarterfinal game to January 2."
-      }
-    ]
+    "tempC": 4.5,
+    "condition": "Snow",
+    "code": 73,
+    "highC": 4.9,
+    "lowC": -0.7,
+    "rainChance": 26
   },
   "market": {
     "indices": [
@@ -96,8 +43,8 @@
         "region": "Asia",
         "name": "SSE Composite",
         "symbol": "000001.SS",
-        "price": 3610.972,
-        "changePct": 0.7646564738514956
+        "price": 3610.9717,
+        "changePct": 0.7646874682404572
       },
       {
         "region": "Asia",
@@ -111,40 +58,40 @@
         "name": "Hang Seng",
         "symbol": "^HSI",
         "price": 22773.48,
-        "changePct": 0.21862540596203228
+        "changePct": 0.2185813030473246
       }
     ]
   },
   "joke": {
     "items": [
       {
-        "joke": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+        "joke": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
         "source": "JokeAPI"
       },
       {
-        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+        "joke": "I was reading a great book about an immortal dog the other day. It was impossible to put down.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "down-to-the-wire",
-    "title": "Down to the wire",
-    "glossZh": "“到最后一刻” 或 “直到最后一秒”。",
-    "interpretationEn": "This idiom originates from horse racing. In the past, the finish line in horse races was marked by a wire or string, and the results often weren’t clear until the horses crossed this line. Therefore, “down to the wire” is used to describe situations where things are decided at the last moment or are too close to call until the end.",
-    "interpretationZh": "这个短语来源于赛马比赛。最早在赛马比赛中，终点线通常会有一条线或绳子，当马匹冲向终点时，比赛结果往往在最后一刻揭晓。因此，“down to the wire” 用来形容事情发生在最后时刻，胜负难分或结论悬而未决。",
+    "id": "all-set",
+    "title": "All set",
+    "glossZh": "“一切准备就绪” 或 “万事俱备”。",
+    "interpretationEn": "This phrase originates from various scenarios in life, such as before traveling, meetings, or events, used to indicate that everything is in order and ready to go. It is widely used in both casual and formal situations to show that preparations are complete and things can proceed or start.",
+    "interpretationZh": "这个短语起源于生活中的各种场景中，例如旅游、会议或活动之前，为了表示所有事情、物品已妥善完毕，准备工作已经完成。它广泛应用在各种日常和正式的情境中，指示准备工作已经完成，可以开始或继续接下来的活动。",
     "examples": [
       {
-        "en": "The election came <em>down to the wire</em> with results revealed just before midnight.",
-        "zh": "选举一直拖到最后一刻，结果在午夜前才揭晓。"
+        "en": "We’re <em>all set</em> for the trip. Did you pack your bag?",
+        "zh": "我们的旅行准备就绪。你把行李打包了吗？"
       },
       {
-        "en": "The project wasn’t finished until <em>down to the wire</em>.",
-        "zh": "这个项目一直到最后一秒才完成。"
+        "en": "The team is <em>all set</em> for the presentation tomorrow.",
+        "zh": "团队已经为明天的演示做好了准备。"
       },
       {
-        "en": "They played a great game, and it went <em>down to the wire</em>.",
-        "zh": "他们打了一场精彩的比赛，一直到最后一刻才见分晓。"
+        "en": "Dinner’s <em>all set</em>. Let’s eat.",
+        "zh": "晚餐准备就绪。我们开始吃吧。"
       }
     ]
   },
@@ -152,38 +99,25 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Piero di Cosimo",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Piero_di_Cosimo_-_Liberazione_di_Andromeda_-_Google_Art_Project.jpg/330px-Piero_di_Cosimo_-_Liberazione_di_Andromeda_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Italian painter (1462–1522)",
-        "extract": "Piero di Cosimo, also known as Piero di Lorenzo, was an Italian Renaissance painter, who continued to use an essentially Early Renaissance style into the 16th century.",
-        "born": 1462,
-        "highlights": [
-          "Italian Renaissance painter",
-          "Used Early Renaissance style into the 16th century"
-        ]
+        "name": "Bessarion",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Johannes_Bessarion_aport012.png/330px-Johannes_Bessarion_aport012.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Greek theologian and scholar (1403–1472)",
+        "extract": "Bessarion was a Byzantine Greek Renaissance humanist, theologian, Catholic cardinal and one of the famed Greek scholars who contributed to the revival of letters in the 15th century. He was educated by Gemistus Pletho in Neoplatonic philosophy and later served as the titular Latin Patriarch of Constantinople. He eventually was named a cardinal and was twice considered for the papacy.",
+        "born": 1403
       },
       {
-        "name": "Arshad Nadeem",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arshad_Nadeem_Budapest_2023_%28cropped%29.jpg/330px-Arshad_Nadeem_Budapest_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "Pakistani javelin thrower (born 1997)",
-        "extract": "Arshad Nadeem is a Pakistani javelin thrower. He is the reigning Olympic and Asian Athletics champion. His 92.97 metres (305.0 ft) throw at the 2024 Paris Olympics is an Olympic and Asian record, and it's also the sixth longest throw in the history of javelin throw, when considering only the best throw from each athlete.",
-        "born": 1997,
-        "highlights": [
-          "Pakistani javelin thrower",
-          "Reigning Olympic and Asian Athletics champion",
-          "Set an Olympic and Asian record at Paris 2024"
-        ]
+        "name": "Mattias Norström",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mattias_Norstrom_2009.jpg/330px-Mattias_Norstrom_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Swedish ice hockey player (born 1972)",
+        "extract": "Erik Johan Mattias \"Notan\" Norström is a Swedish former professional ice hockey defenceman, currently working for the AIK organization. Norström began his National Hockey League (NHL) career with the New York Rangers. However, he is most noted for his ten seasons as a member of the Los Angeles Kings for whom he served as team captain from 2001–2007; he was the team's first non-North American-born captain and would represent the Kings twice in the NHL All Star Game. Norström played the final season of his NHL career for the Dallas Stars.",
+        "born": 1972
       },
       {
-        "name": "Eric Whitacre",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ewcolor_cropped.jpg/330px-Ewcolor_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American composer (born 1970)",
-        "extract": "Eric Edward Whitacre is an American composer, conductor, and speaker best known for his choral music.",
-        "born": 1970,
-        "highlights": [
-          "American composer, conductor, and speaker",
-          "Best known for his choral music"
-        ]
+        "name": "Tex Rickard",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Rickard.jpg/330px-Tex_Rickard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American sports promoter",
+        "extract": "George Lewis \"Tex\" Rickard was an American businessman and boxing promoter who founded the New York Rangers of the National Hockey League (NHL), and built the third incarnation of Madison Square Garden in New York City. During the 1920s, he was the leading promoter of the day, and he has been compared to P. T. Barnum and Don King. Sports journalist Frank Deford wrote that Rickard \"first recognized the potential of the star system.\" Rickard also operated saloons, hotels, and casinos, all named Northern and located in Alaska, Nevada, and Canada.",
+        "born": 1870
       }
     ]
   }
