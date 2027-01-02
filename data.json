@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T20:40:33.259Z",
+  "generatedAt": "2027-01-02T00:26:40.668Z",
   "weather": {
     "location": "New York City",
-    "tempC": 5.9,
+    "tempC": 1.9,
     "condition": "Overcast",
     "code": 3,
     "highC": 6.7,
     "lowC": -1.5,
-    "rainChance": 2
+    "rainChance": 3
   },
   "hotTopics": {
     "headline": "Today's news",
@@ -15,50 +15,50 @@
       {
         "keywords": [
           "World",
-          "Smoking Ban",
-          "UK Law"
+          "Middle East",
+          "Conflict"
         ],
-        "summary": "Young people turning 18 in the UK will be permanently banned from ever buying cigarettes."
+        "summary": "The U.S. and Israel launched major military strikes against Iran, significantly escalating regional tensions."
+      },
+      {
+        "keywords": [
+          "World",
+          "UK",
+          "Public Health"
+        ],
+        "summary": "The UK enacted a generational smoking ban preventing anyone turning 18 this year from ever legally buying cigarettes."
       },
       {
         "keywords": [
           "US/Politics",
-          "Death Penalty",
-          "California"
+          "California",
+          "Death Penalty"
         ],
-        "summary": "The California Supreme Court blocked Governor Newsom's bid to commute state death row sentences."
+        "summary": "California Governor Newsom commuted 167 death sentences before leaving office, seeking broader state-level judicial changes."
       },
       {
         "keywords": [
           "Business",
           "Nvidia",
-          "Stock Market"
+          "Wall Street"
         ],
-        "summary": "Nvidia CEO Jensen Huang donated $126 million of company stock, signaling major philanthropic shifts."
+        "summary": "Nvidia shares hit low forward earnings valuations as Wall Street investor interest begins to cool."
       },
       {
         "keywords": [
           "Tech",
           "Google",
-          "Pixel Phones"
+          "Hardware"
         ],
-        "summary": "Google is significantly increasing Pixel 11 prices by up to $350 for upcoming models."
+        "summary": "Google increased prices for the upcoming Pixel 11 lineup by up to 350 dollars due to rising component costs."
       },
       {
         "keywords": [
           "Sports",
-          "Rose Bowl",
-          "College Football"
+          "College Football",
+          "Rose Bowl"
         ],
-        "summary": "The Rose Bowl was postponed to Saturday due to severe flooding rains in Pasadena."
-      },
-      {
-        "keywords": [
-          "World",
-          "Kashmir",
-          "Avalanche"
-        ],
-        "summary": "Severe weather and deep snow are severely hampering rescue operations at an Indian Kashmir avalanche site."
+        "summary": "Severe flooding and heavy rainfall forced the postponement of the Rose Bowl quarterfinal game to January 2."
       }
     ]
   },
@@ -118,33 +118,33 @@
   "joke": {
     "items": [
       {
-        "joke": "A neutron walks into a bar and asks for a price on a drink.\nThe barkeeper says: \"For you... no charge!\"",
+        "joke": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
         "source": "JokeAPI"
       },
       {
-        "joke": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+        "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
         "source": "JokeAPI"
       }
     ]
   },
   "idiom": {
-    "id": "pull-out-all-the-stops",
-    "title": "Pull out all the stops",
-    "glossZh": "“竭尽全力” 或 “不遗余力”。",
-    "interpretationEn": "This phrase originates from playing the pipe organ. There are many “<em>stops</em>” or controls on a pipe organ that can be pulled out to produce different sound effects. To “<em>pull out all the stops</em>” means to make the organ produce the fullest and richest sound possible. In contemporary usage, it means to do everything possible to achieve something or to go all-out.",
-    "interpretationZh": "这个短语源自管风琴的演奏。在演奏管风琴时，有许多 “拉杆” 或 “制音器”，可以控制不同的音响效果。把所有的制音器都拉出来，意思就是使管风琴发出最大和最丰富的声音。在现代用法中，“pull out all the stops” 意味着尽一切可能去完成某事或达到某个目标。",
+    "id": "down-to-the-wire",
+    "title": "Down to the wire",
+    "glossZh": "“到最后一刻” 或 “直到最后一秒”。",
+    "interpretationEn": "This idiom originates from horse racing. In the past, the finish line in horse races was marked by a wire or string, and the results often weren’t clear until the horses crossed this line. Therefore, “down to the wire” is used to describe situations where things are decided at the last moment or are too close to call until the end.",
+    "interpretationZh": "这个短语来源于赛马比赛。最早在赛马比赛中，终点线通常会有一条线或绳子，当马匹冲向终点时，比赛结果往往在最后一刻揭晓。因此，“down to the wire” 用来形容事情发生在最后时刻，胜负难分或结论悬而未决。",
     "examples": [
       {
-        "en": "We need to <em>pull out all the stops</em> to finish this project on time.",
-        "zh": "我们需要竭尽全力按时完成这个项目。"
+        "en": "The election came <em>down to the wire</em> with results revealed just before midnight.",
+        "zh": "选举一直拖到最后一刻，结果在午夜前才揭晓。"
       },
       {
-        "en": "For their wedding, they really <em>pulled out all the stops</em>.",
-        "zh": "为了他们的婚礼，他们真的不遗余力。"
+        "en": "The project wasn’t finished until <em>down to the wire</em>.",
+        "zh": "这个项目一直到最后一秒才完成。"
       },
       {
-        "en": "The company <em>pulled out all the stops</em> to impress the new clients.",
-        "zh": "公司竭尽全力给新客户留下深刻印象。"
+        "en": "They played a great game, and it went <em>down to the wire</em>.",
+        "zh": "他们打了一场精彩的比赛，一直到最后一刻才见分晓。"
       }
     ]
   },
@@ -152,35 +152,37 @@
     "headline": "Born today",
     "people": [
       {
-        "name": "Anton Melik",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Anton_Melik_1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "",
-        "extract": "Anton Melik was a Slovene geographer.",
-        "born": 1890,
+        "name": "Piero di Cosimo",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Piero_di_Cosimo_-_Liberazione_di_Andromeda_-_Google_Art_Project.jpg/330px-Piero_di_Cosimo_-_Liberazione_di_Andromeda_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Italian painter (1462–1522)",
+        "extract": "Piero di Cosimo, also known as Piero di Lorenzo, was an Italian Renaissance painter, who continued to use an essentially Early Renaissance style into the 16th century.",
+        "born": 1462,
         "highlights": [
-          "Slovene geographer"
+          "Italian Renaissance painter",
+          "Used Early Renaissance style into the 16th century"
         ]
       },
       {
-        "name": "Edward Joseph Hunkeler",
-        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hunkeler.jpg/330px-Hunkeler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "bio": "American prelate (1894–1970)",
-        "extract": "Edward Joseph Hunkeler was an American prelate of the Roman Catholic Church who served as bishop of the Diocese of Grand Island in Nebraska (1945–1951), and bishop and archbishop of the Archdiocese of Kansas City in Kansas (1951–1969).",
-        "born": 1894,
+        "name": "Arshad Nadeem",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arshad_Nadeem_Budapest_2023_%28cropped%29.jpg/330px-Arshad_Nadeem_Budapest_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "Pakistani javelin thrower (born 1997)",
+        "extract": "Arshad Nadeem is a Pakistani javelin thrower. He is the reigning Olympic and Asian Athletics champion. His 92.97 metres (305.0 ft) throw at the 2024 Paris Olympics is an Olympic and Asian record, and it's also the sixth longest throw in the history of javelin throw, when considering only the best throw from each athlete.",
+        "born": 1997,
         "highlights": [
-          "Bishop of Grand Island, Nebraska",
-          "Archbishop of Kansas City, Kansas"
+          "Pakistani javelin thrower",
+          "Reigning Olympic and Asian Athletics champion",
+          "Set an Olympic and Asian record at Paris 2024"
         ]
       },
       {
-        "name": "Larry L. King",
-        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/LLK..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "bio": "American journalist (1929–2012)",
-        "extract": "Lawrence Leo King was an American playwright, journalist, and novelist, best remembered for his 1978 Tony Award-nominated play The Best Little Whorehouse in Texas, which became a long-running production on Broadway and was later turned into a feature film starring Burt Reynolds, Charles Durning, and Dolly Parton.",
-        "born": 1929,
+        "name": "Eric Whitacre",
+        "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ewcolor_cropped.jpg/330px-Ewcolor_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "bio": "American composer (born 1970)",
+        "extract": "Eric Edward Whitacre is an American composer, conductor, and speaker best known for his choral music.",
+        "born": 1970,
         "highlights": [
-          "Playwright, journalist, and novelist",
-          "Wrote The Best Little Whorehouse in Texas"
+          "American composer, conductor, and speaker",
+          "Best known for his choral music"
         ]
       }
     ]
